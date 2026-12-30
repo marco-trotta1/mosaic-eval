@@ -20,12 +20,26 @@ Use Python 3.11 or later. Start Ollama and install the model you want to test.
 The runner uses only the Python standard library. It connects to the local server.
 
 ```sh
-python3 -m unittest discover -s tests -v
 python3 -m mosaic.run llama3.2:3b scratch/llama.jsonl --seeds 2401 2402
 ```
 
 Use the exact installed model tag. Omit `--seeds` for the 16 pilot seeds.
 Repeat the command to resume an interrupted log. Keep separate logs for different models or settings.
+
+## Score a run
+
+The audit uses the standard library. The plots and tests use the pinned dependencies.
+
+```sh
+python3 -m mosaic.audit scratch/llama.jsonl
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python -m unittest discover -s tests -v
+.venv/bin/python -m mosaic.report scratch/llama.jsonl --out scratch/summary
+```
+
+Pass multiple log paths before `--out` to compare models on the same seeds.
+The [data guide](docs/data.md) explains the raw logs and the generated tables.
 
 ## Citation
 
