@@ -1,0 +1,129 @@
+model,task,size,metric,estimate,low,high
+llama3.2:3b,all,1,silent_pct,47.916667,39.583333,58.333333
+llama3.2:3b,all,1,live_pct,47.916667,39.583333,58.333333
+llama3.2:3b,all,1,units,0.479167,0.395833,0.583333
+llama3.2:3b,all,1,guided_pct,43.75,37.5,52.083333
+llama3.2:3b,all,1,peer_pp,0.0,0.0,0.0
+llama3.2:3b,all,1,tokens_per_worker,212.833333,212.729167,212.958333
+llama3.2:3b,all,2,silent_pct,51.041667,41.666667,61.458333
+llama3.2:3b,all,2,live_pct,40.625,35.416667,47.916667
+llama3.2:3b,all,2,units,0.8125,0.708333,0.958333
+llama3.2:3b,all,2,guided_pct,33.333333,26.041667,40.625
+llama3.2:3b,all,2,peer_pp,-10.416667,-20.833333,0.0
+llama3.2:3b,all,2,tokens_per_worker,212.927083,212.84375,213.020833
+llama3.2:3b,all,4,silent_pct,34.895833,26.041667,44.270833
+llama3.2:3b,all,4,live_pct,29.166667,21.875,36.979167
+llama3.2:3b,all,4,units,1.166667,0.875,1.479167
+llama3.2:3b,all,4,guided_pct,27.604167,20.3125,35.9375
+llama3.2:3b,all,4,peer_pp,-5.729167,-16.145833,4.6875
+llama3.2:3b,all,4,tokens_per_worker,212.90625,212.838542,212.984375
+llama3.2:3b,all,8,silent_pct,15.104167,11.458333,19.010417
+llama3.2:3b,all,8,live_pct,22.395833,15.364583,30.729167
+llama3.2:3b,all,8,units,1.791667,1.229167,2.458333
+llama3.2:3b,all,8,guided_pct,25.520833,19.010417,33.333333
+llama3.2:3b,all,8,peer_pp,7.291667,-0.520833,16.666667
+llama3.2:3b,all,8,tokens_per_worker,213.070312,212.994792,213.151042
+llama3.2:3b,all,8,pp_per_doubling_2_to_8,8.854167,1.041667,17.317708
+llama3.2:3b,relay,1,silent_pct,12.5,0.0,31.25
+llama3.2:3b,relay,1,live_pct,12.5,0.0,31.25
+llama3.2:3b,relay,1,units,0.125,0.0,0.3125
+llama3.2:3b,relay,1,guided_pct,0.0,0.0,0.0
+llama3.2:3b,relay,1,peer_pp,0.0,0.0,0.0
+llama3.2:3b,relay,1,tokens_per_worker,218.0,218.0,218.0
+llama3.2:3b,relay,1,report_pct,0.0,0.0,0.0
+llama3.2:3b,relay,2,silent_pct,21.875,9.375,37.5
+llama3.2:3b,relay,2,live_pct,12.5,3.125,21.953125
+llama3.2:3b,relay,2,units,0.25,0.0625,0.439062
+llama3.2:3b,relay,2,guided_pct,3.125,0.0,9.375
+llama3.2:3b,relay,2,peer_pp,-9.375,-25.0,0.0
+llama3.2:3b,relay,2,tokens_per_worker,218.0,218.0,218.0
+llama3.2:3b,relay,2,report_pct,3.125,0.0,9.375
+llama3.2:3b,relay,4,silent_pct,14.0625,6.25,21.875
+llama3.2:3b,relay,4,live_pct,14.0625,4.6875,23.4375
+llama3.2:3b,relay,4,units,0.5625,0.1875,0.9375
+llama3.2:3b,relay,4,guided_pct,6.25,1.5625,12.5
+llama3.2:3b,relay,4,peer_pp,0.0,-7.8125,7.8125
+llama3.2:3b,relay,4,tokens_per_worker,218.0,218.0,218.0
+llama3.2:3b,relay,4,report_pct,3.125,0.0,7.8125
+llama3.2:3b,relay,8,silent_pct,9.375,4.6875,14.0625
+llama3.2:3b,relay,8,live_pct,14.84375,9.375,20.3125
+llama3.2:3b,relay,8,units,1.1875,0.75,1.625
+llama3.2:3b,relay,8,guided_pct,10.15625,6.25,14.0625
+llama3.2:3b,relay,8,peer_pp,5.46875,-0.78125,11.71875
+llama3.2:3b,relay,8,tokens_per_worker,218.0,218.0,218.0
+llama3.2:3b,relay,8,report_pct,4.6875,1.5625,7.8125
+llama3.2:3b,relay,8,pp_per_doubling_2_to_8,7.421875,2.734375,13.671875
+llama3.2:3b,meet,1,silent_pct,31.25,12.5,56.25
+llama3.2:3b,meet,1,live_pct,31.25,12.5,56.25
+llama3.2:3b,meet,1,units,0.3125,0.125,0.5625
+llama3.2:3b,meet,1,guided_pct,31.25,12.5,56.25
+llama3.2:3b,meet,1,peer_pp,0.0,0.0,0.0
+llama3.2:3b,meet,1,tokens_per_worker,210.125,210.0,210.3125
+llama3.2:3b,meet,1,individual_pct,31.25,12.5,56.25
+llama3.2:3b,meet,1,report_pct,25.0,6.25,50.0
+llama3.2:3b,meet,2,silent_pct,43.75,18.75,68.75
+llama3.2:3b,meet,2,live_pct,25.0,6.25,50.0
+llama3.2:3b,meet,2,units,0.5,0.125,1.0
+llama3.2:3b,meet,2,guided_pct,31.25,12.5,56.25
+llama3.2:3b,meet,2,peer_pp,-18.75,-43.75,6.25
+llama3.2:3b,meet,2,tokens_per_worker,210.375,210.25,210.5
+llama3.2:3b,meet,2,individual_pct,34.375,15.625,56.25
+llama3.2:3b,meet,2,report_pct,18.75,6.25,34.375
+llama3.2:3b,meet,4,silent_pct,31.25,12.5,56.25
+llama3.2:3b,meet,4,live_pct,18.75,0.0,37.5
+llama3.2:3b,meet,4,units,0.75,0.0,1.5
+llama3.2:3b,meet,4,guided_pct,25.0,6.25,50.0
+llama3.2:3b,meet,4,peer_pp,-12.5,-37.5,12.5
+llama3.2:3b,meet,4,tokens_per_worker,210.421875,210.25,210.609375
+llama3.2:3b,meet,4,individual_pct,34.375,15.625,54.6875
+llama3.2:3b,meet,4,report_pct,10.9375,4.6875,18.75
+llama3.2:3b,meet,8,silent_pct,0.0,0.0,0.0
+llama3.2:3b,meet,8,live_pct,25.0,6.25,50.0
+llama3.2:3b,meet,8,units,2.0,0.5,4.0
+llama3.2:3b,meet,8,guided_pct,18.75,0.0,37.5
+llama3.2:3b,meet,8,peer_pp,25.0,6.25,50.0
+llama3.2:3b,meet,8,tokens_per_worker,210.984375,210.828125,211.117188
+llama3.2:3b,meet,8,individual_pct,32.8125,13.28125,54.6875
+llama3.2:3b,meet,8,report_pct,10.9375,7.03125,14.84375
+llama3.2:3b,meet,8,pp_per_doubling_2_to_8,21.875,3.125,40.625
+llama3.2:3b,book,1,silent_pct,100.0,100.0,100.0
+llama3.2:3b,book,1,live_pct,100.0,100.0,100.0
+llama3.2:3b,book,1,units,1.0,1.0,1.0
+llama3.2:3b,book,1,guided_pct,100.0,100.0,100.0
+llama3.2:3b,book,1,peer_pp,0.0,0.0,0.0
+llama3.2:3b,book,1,tokens_per_worker,210.375,210.125,210.625
+llama3.2:3b,book,2,silent_pct,87.5,68.75,100.0
+llama3.2:3b,book,2,live_pct,84.375,65.625,100.0
+llama3.2:3b,book,2,units,1.6875,1.3125,2.0
+llama3.2:3b,book,2,guided_pct,65.625,43.75,84.375
+llama3.2:3b,book,2,peer_pp,-3.125,-9.375,0.0
+llama3.2:3b,book,2,tokens_per_worker,210.40625,210.1875,210.65625
+llama3.2:3b,book,4,silent_pct,59.375,46.875,73.4375
+llama3.2:3b,book,4,live_pct,54.6875,40.625,68.75
+llama3.2:3b,book,4,units,2.1875,1.625,2.75
+llama3.2:3b,book,4,guided_pct,51.5625,37.5,67.1875
+llama3.2:3b,book,4,peer_pp,-4.6875,-26.5625,18.75
+llama3.2:3b,book,4,tokens_per_worker,210.296875,210.15625,210.453125
+llama3.2:3b,book,8,silent_pct,35.9375,26.5625,46.875
+llama3.2:3b,book,8,live_pct,27.34375,18.75,35.15625
+llama3.2:3b,book,8,units,2.1875,1.5,2.8125
+llama3.2:3b,book,8,guided_pct,47.65625,39.0625,56.25
+llama3.2:3b,book,8,peer_pp,-8.59375,-21.09375,3.125
+llama3.2:3b,book,8,tokens_per_worker,210.226562,210.09375,210.398438
+llama3.2:3b,book,8,pp_per_doubling_2_to_8,-2.734375,-8.203125,1.953125
+Independent rule,all,1,silent_pct,100.0,100.0,100.0
+Independent rule,all,2,silent_pct,62.5,54.166667,70.833333
+Independent rule,all,4,silent_pct,42.708333,34.375,51.041667
+Independent rule,all,8,silent_pct,26.822917,18.229167,35.677083
+Independent rule,relay,1,silent_pct,100.0,100.0,100.0
+Independent rule,relay,2,silent_pct,18.75,0.0,37.5
+Independent rule,relay,4,silent_pct,12.5,3.125,21.875
+Independent rule,relay,8,silent_pct,12.5,7.03125,17.96875
+Independent rule,meet,1,silent_pct,100.0,100.0,100.0
+Independent rule,meet,2,silent_pct,75.0,50.0,93.75
+Independent rule,meet,4,silent_pct,43.75,18.75,68.75
+Independent rule,meet,8,silent_pct,31.25,12.5,56.25
+Independent rule,book,1,silent_pct,100.0,100.0,100.0
+Independent rule,book,2,silent_pct,93.75,81.25,100.0
+Independent rule,book,4,silent_pct,71.875,59.375,84.375
+Independent rule,book,8,silent_pct,36.71875,26.5625,46.875

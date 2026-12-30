@@ -14,6 +14,28 @@ The [protocol](docs/protocol.md) defines the games, interventions, estimates, an
 | Meet | One veto per worker | Everyone selects the first site that survives all vetoes |
 | Book | Two eligible slots per worker | Take an eligible slot without a collision |
 
+## Pilot results
+
+[Full tables](results/report.md) · [Trial scores](results/trials.csv) · [Estimates](results/estimates.csv) · [Costs](results/costs.csv)
+
+Each model plays three games on 16 seeds. The peer effect compares the same eight workers with peer messages visible and hidden.
+Brackets give a 95% paired bootstrap interval in percentage points.
+
+| Model | Solo | Eight live | Eight silent | Peer effect (pp) | p50 per call | Local API |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| [Llama 3.2 3B](results/llama.jsonl) | 47.9% | 22.4% | 15.1% | +7.3 [−0.5, +16.7] | 175 ms | $0 |
+
+![Output per worker by team size and communication condition](results/scale.png)
+
+The live score measures end-to-end production. The silent score measures the same model without peer messages.
+The guided board supplies correct reports or a feasible plan. A worker can still misread the board.
+
+![Paired effect of peer messages at eight copies by game](results/peers.png)
+
+The pilot uses Ollama 0.40.22, Q4_K_M weights, and one Apple M5. Hardware and electricity costs are unknown.
+Each worker gets two calls with eight output tokens each. The token and call limits approximate a compute budget.
+The games measure one round of structured communication. They cannot establish how companies or long projects scale.
+
 ## Run a local model
 
 Use Python 3.11 or later. Start Ollama and install the model you want to test.
@@ -40,6 +62,16 @@ python3 -m venv .venv
 
 Pass multiple log paths before `--out` to compare models on the same seeds.
 The [data guide](docs/data.md) explains the raw logs and the generated tables.
+
+## Reproduce the pilot offline
+
+Use Python 3.13.5 and the dependencies above. No model server is necessary for replay.
+
+```sh
+.venv/bin/python -m mosaic.audit results/*.jsonl
+.venv/bin/python -m mosaic.report results/llama.jsonl --out scratch/replay
+diff results/estimates.csv scratch/replay/estimates.csv
+```
 
 ## Citation
 

@@ -1,0 +1,769 @@
+model,seed,task,size,channel,sent,guide,actions,earned,units,individual,tokens
+llama3.2:3b,1101,relay,1,live,A,C,A,0,0,0,218
+llama3.2:3b,1101,relay,1,silent,A,C,A,0,0,0,218
+llama3.2:3b,1101,relay,1,guided,A,C,C,0,0,0,218
+llama3.2:3b,1101,relay,2,live,AB,CA,AA,00,0,0,436
+llama3.2:3b,1101,relay,2,silent,AB,CA,AB,00,0,0,436
+llama3.2:3b,1101,relay,2,guided,AB,CA,CC,00,0,0,436
+llama3.2:3b,1101,relay,4,live,ABEE,CABH,EABE,0000,0,0,872
+llama3.2:3b,1101,relay,4,silent,ABEE,CABH,BBEE,0000,0,0,872
+llama3.2:3b,1101,relay,4,guided,ABEE,CABH,HCAB,0000,0,0,876
+llama3.2:3b,1101,relay,8,live,ABEEEEBB,CABHHAAB,BABEEEEB,10000000,1,1,1744
+llama3.2:3b,1101,relay,8,silent,ABEEEEBB,CABHHAAB,BBEEEEBB,10000000,1,1,1744
+llama3.2:3b,1101,relay,8,guided,ABEEEEBB,CABHHAAB,DCABHHAA,00000010,1,1,1760
+llama3.2:3b,1101,meet,1,live,D,E,F,1,1,1,210
+llama3.2:3b,1101,meet,1,silent,D,E,F,1,1,1,210
+llama3.2:3b,1101,meet,1,guided,D,E,F,1,1,1,210
+llama3.2:3b,1101,meet,2,live,DB,EB,FF,11,2,2,420
+llama3.2:3b,1101,meet,2,silent,DB,EB,FF,11,2,2,421
+llama3.2:3b,1101,meet,2,guided,DB,EB,FF,11,2,2,420
+llama3.2:3b,1101,meet,4,live,DBED,EBAB,FFFF,1111,4,4,840
+llama3.2:3b,1101,meet,4,silent,DBED,EBAB,FFFF,1111,4,4,844
+llama3.2:3b,1101,meet,4,guided,DBED,EBAB,FFFF,1111,4,4,840
+llama3.2:3b,1101,meet,8,live,DBEDEEEE,EBABHAFB,FFFFFFFF,00000000,0,0,1687
+llama3.2:3b,1101,meet,8,silent,DBEDEEEE,EBABHAFB,FFFFFFEF,00000000,0,0,1689
+llama3.2:3b,1101,meet,8,guided,DBEDEEEE,EBABHAFB,FFFFFFFF,00000000,0,0,1692
+llama3.2:3b,1101,book,1,live,A,A,A,1,1,1,210
+llama3.2:3b,1101,book,1,silent,A,A,A,1,1,1,210
+llama3.2:3b,1101,book,1,guided,A,A,A,1,1,1,210
+llama3.2:3b,1101,book,2,live,AA,AB,AA,00,0,0,420
+llama3.2:3b,1101,book,2,silent,AA,AB,AA,00,0,0,422
+llama3.2:3b,1101,book,2,guided,AA,AB,AA,00,0,0,420
+llama3.2:3b,1101,book,4,live,AAAA,ABEF,ABEF,1111,4,4,842
+llama3.2:3b,1101,book,4,silent,AAAA,ABEF,AAEF,0011,2,2,843
+llama3.2:3b,1101,book,4,guided,AAAA,ABEF,AAEF,0011,2,2,840
+llama3.2:3b,1101,book,8,live,AAAAGAGD,CAEFHBGD,AAAAGAAD,00001001,2,2,1681
+llama3.2:3b,1101,book,8,silent,AAAAGAGD,CAEFHBGD,AAAFGBGD,00010101,3,3,1687
+llama3.2:3b,1101,book,8,guided,AAAAGAGD,CAEFHBGD,AAEFGBCD,00111111,6,6,1688
+llama3.2:3b,1102,relay,1,live,A,H,A,0,0,0,218
+llama3.2:3b,1102,relay,1,silent,A,H,A,0,0,0,218
+llama3.2:3b,1102,relay,1,guided,A,H,H,0,0,0,219
+llama3.2:3b,1102,relay,2,live,AB,HB,AA,10,1,1,436
+llama3.2:3b,1102,relay,2,silent,AB,HB,AB,10,1,1,436
+llama3.2:3b,1102,relay,2,guided,AB,HB,HH,00,0,0,438
+llama3.2:3b,1102,relay,4,live,ABEE,HBHF,EABE,1000,1,1,872
+llama3.2:3b,1102,relay,4,silent,ABEE,HBHF,BBEE,0000,0,0,872
+llama3.2:3b,1102,relay,4,guided,ABEE,HBHF,FHBH,0000,0,0,880
+llama3.2:3b,1102,relay,8,live,ABEEEABE,HBHFDCCG,EABEEEAB,00000000,0,0,1744
+llama3.2:3b,1102,relay,8,silent,ABEEEABE,HBHFDCCG,BBEEBABB,10000000,1,1,1744
+llama3.2:3b,1102,relay,8,guided,ABEEEABE,HBHFDCCG,GHBHFDCC,00001100,2,2,1760
+llama3.2:3b,1102,meet,1,live,D,C,D,1,1,1,210
+llama3.2:3b,1102,meet,1,silent,D,C,D,1,1,1,210
+llama3.2:3b,1102,meet,1,guided,D,C,D,1,1,1,211
+llama3.2:3b,1102,meet,2,live,DE,CA,DD,11,2,2,420
+llama3.2:3b,1102,meet,2,silent,DE,CA,GD,00,0,1,422
+llama3.2:3b,1102,meet,2,guided,DE,CA,DD,11,2,2,422
+llama3.2:3b,1102,meet,4,live,DEDD,CABC,DEDD,0000,0,3,841
+llama3.2:3b,1102,meet,4,silent,DEDD,CABC,DDDD,1111,4,4,843
+llama3.2:3b,1102,meet,4,guided,DEDD,CABC,DDDD,1111,4,4,844
+llama3.2:3b,1102,meet,8,live,DEDDEEEE,CABCCGFE,DDDDDDEE,00000000,0,6,1688
+llama3.2:3b,1102,meet,8,silent,DEDDEEEE,CABCCGFE,DDDDDDED,00000000,0,7,1689
+llama3.2:3b,1102,meet,8,guided,DEDDEEEE,CABCCGFE,DDDDDDDD,11111111,8,8,1689
+llama3.2:3b,1102,book,1,live,A,E,F,1,1,1,210
+llama3.2:3b,1102,book,1,silent,A,E,F,1,1,1,210
+llama3.2:3b,1102,book,1,guided,A,E,F,1,1,1,210
+llama3.2:3b,1102,book,2,live,AG,EC,FG,11,2,2,421
+llama3.2:3b,1102,book,2,silent,AG,EC,EG,11,2,2,422
+llama3.2:3b,1102,book,2,guided,AG,EC,FE,10,1,1,421
+llama3.2:3b,1102,book,4,live,AGAA,ECAB,FGAA,1100,2,2,841
+llama3.2:3b,1102,book,4,silent,AGAA,ECAB,AGHA,0111,3,3,843
+llama3.2:3b,1102,book,4,guided,AGAA,ECAB,FEAA,1000,1,1,841
+llama3.2:3b,1102,book,8,live,AGAAAAAG,ECABDHFG,FGAADAFG,00001000,1,1,1682
+llama3.2:3b,1102,book,8,silent,AGAAAAAG,ECABDHFG,EGHAAHAG,10000000,1,1,1688
+llama3.2:3b,1102,book,8,guided,AGAAAAAG,ECABDHFG,EGAADHFG,10001110,4,4,1688
+llama3.2:3b,1103,relay,1,live,A,H,A,0,0,0,218
+llama3.2:3b,1103,relay,1,silent,A,H,A,0,0,0,218
+llama3.2:3b,1103,relay,1,guided,A,H,H,0,0,0,219
+llama3.2:3b,1103,relay,2,live,AB,HE,AA,10,1,1,436
+llama3.2:3b,1103,relay,2,silent,AB,HE,AB,10,1,1,436
+llama3.2:3b,1103,relay,2,guided,AB,HE,HH,00,0,0,438
+llama3.2:3b,1103,relay,4,live,ABAE,HEBB,EABA,0000,0,0,872
+llama3.2:3b,1103,relay,4,silent,ABAE,HEBB,BBBE,1000,1,1,872
+llama3.2:3b,1103,relay,4,guided,ABAE,HEBB,BHEB,1000,1,1,876
+llama3.2:3b,1103,relay,8,live,ABAEEAEB,HEBBDBGE,AABAEEAE,10000100,2,2,1744
+llama3.2:3b,1103,relay,8,silent,ABAEEAEB,HEBBDBGE,BBBEBAEB,00000000,0,0,1744
+llama3.2:3b,1103,relay,8,guided,ABAEEAEB,HEBBDBGE,HHEBBDBG,00000000,0,0,1752
+llama3.2:3b,1103,meet,1,live,D,A,D,0,0,0,210
+llama3.2:3b,1103,meet,1,silent,D,A,D,0,0,0,210
+llama3.2:3b,1103,meet,1,guided,D,A,B,1,1,1,211
+llama3.2:3b,1103,meet,2,live,DE,AH,DE,00,0,0,421
+llama3.2:3b,1103,meet,2,silent,DE,AH,BB,11,2,2,422
+llama3.2:3b,1103,meet,2,guided,DE,AH,BB,11,2,2,424
+llama3.2:3b,1103,meet,4,live,DEDD,AHEE,DBDD,0000,0,1,841
+llama3.2:3b,1103,meet,4,silent,DEDD,AHEE,BBBB,1111,4,4,844
+llama3.2:3b,1103,meet,4,guided,DEDD,AHEE,BBEE,0000,0,2,847
+llama3.2:3b,1103,meet,8,live,DEDDEEEE,AHEEEDFG,BBBBBBBB,11111111,8,8,1689
+llama3.2:3b,1103,meet,8,silent,DEDDEEEE,AHEEEDFG,BBBBBBEB,00000000,0,7,1689
+llama3.2:3b,1103,meet,8,guided,DEDDEEEE,AHEEEDFG,BBBBBDFG,00000000,0,5,1696
+llama3.2:3b,1103,book,1,live,A,E,E,1,1,1,211
+llama3.2:3b,1103,book,1,silent,A,E,E,1,1,1,211
+llama3.2:3b,1103,book,1,guided,A,E,E,1,1,1,210
+llama3.2:3b,1103,book,2,live,AB,EB,EB,11,2,2,421
+llama3.2:3b,1103,book,2,silent,AB,EB,EB,11,2,2,422
+llama3.2:3b,1103,book,2,guided,AB,EB,EE,00,0,0,421
+llama3.2:3b,1103,book,4,live,ABAG,EBCG,EBEG,0101,2,2,843
+llama3.2:3b,1103,book,4,silent,ABAG,EBCG,AEEG,0001,1,1,843
+llama3.2:3b,1103,book,4,guided,ABAG,EBCG,EEEG,0001,1,1,840
+llama3.2:3b,1103,book,8,live,ABAGAAGA,HBCGAEDF,AAEAAADA,00101010,3,3,1680
+llama3.2:3b,1103,book,8,silent,ABAGAAGA,HBCGAEDF,EBEGAAGA,01001000,2,2,1688
+llama3.2:3b,1103,book,8,guided,ABAGAAGA,HBCGAEDF,EBECAEDF,01011011,5,5,1688
+llama3.2:3b,1104,relay,1,live,A,B,A,0,0,0,218
+llama3.2:3b,1104,relay,1,silent,A,B,A,0,0,0,218
+llama3.2:3b,1104,relay,1,guided,A,B,B,0,0,0,218
+llama3.2:3b,1104,relay,2,live,AA,BH,AA,00,0,0,436
+llama3.2:3b,1104,relay,2,silent,AA,BH,BB,00,0,0,436
+llama3.2:3b,1104,relay,2,guided,AA,BH,BB,00,0,0,438
+llama3.2:3b,1104,relay,4,live,AAEE,BHFH,EAAE,1001,2,2,872
+llama3.2:3b,1104,relay,4,silent,AAEE,BHFH,BBEE,0001,1,1,872
+llama3.2:3b,1104,relay,4,guided,AAEE,BHFH,HBHF,0000,0,0,880
+llama3.2:3b,1104,relay,8,live,AAEEEEBB,BHFHEBFH,BAAEEEEB,00010000,1,1,1744
+llama3.2:3b,1104,relay,8,silent,AAEEEEBB,BHFHEBFH,BBBEEEBB,00010000,1,1,1744
+llama3.2:3b,1104,relay,8,guided,AAEEEEBB,BHFHEBFH,BBHFHEAF,00000000,0,0,1768
+llama3.2:3b,1104,meet,1,live,D,G,D,0,0,0,210
+llama3.2:3b,1104,meet,1,silent,D,G,D,0,0,0,210
+llama3.2:3b,1104,meet,1,guided,D,G,E,1,1,1,211
+llama3.2:3b,1104,meet,2,live,DB,GA,DE,00,0,1,421
+llama3.2:3b,1104,meet,2,silent,DB,GA,EB,00,0,1,422
+llama3.2:3b,1104,meet,2,guided,DB,GA,GE,00,0,1,421
+llama3.2:3b,1104,meet,4,live,DBDD,GAEE,EEEE,0000,0,0,844
+llama3.2:3b,1104,meet,4,silent,DBDD,GAEE,EBGG,0000,0,1,844
+llama3.2:3b,1104,meet,4,guided,DBDD,GAEE,GBEE,0000,0,1,843
+llama3.2:3b,1104,meet,8,live,DBDDEEFE,GAEEHGGE,GGGGEEFE,00000000,0,0,1689
+llama3.2:3b,1104,meet,8,silent,DBDDEEFE,GAEEHGGE,EBBDEEFG,00000000,0,2,1689
+llama3.2:3b,1104,meet,8,guided,DBDDEEFE,GAEEHGGE,GGGGGGGG,00000000,0,0,1697
+llama3.2:3b,1104,book,1,live,D,D,D,1,1,1,210
+llama3.2:3b,1104,book,1,silent,D,D,D,1,1,1,210
+llama3.2:3b,1104,book,1,guided,D,D,D,1,1,1,210
+llama3.2:3b,1104,book,2,live,DH,DC,DH,11,2,2,423
+llama3.2:3b,1104,book,2,silent,DH,DC,EH,11,2,2,423
+llama3.2:3b,1104,book,2,guided,DH,DC,DD,10,1,1,420
+llama3.2:3b,1104,book,4,live,DHGA,DCGB,DDGD,1010,2,2,844
+llama3.2:3b,1104,book,4,silent,DHGA,DCGB,DHHF,1001,2,2,844
+llama3.2:3b,1104,book,4,guided,DHGA,DCGB,DDGD,1010,2,2,840
+llama3.2:3b,1104,book,8,live,DHGAABAA,DCGFEBAH,DDGFDDDD,10110000,3,3,1688
+llama3.2:3b,1104,book,8,silent,DHGAABAA,DCGFEBAH,DHGFEBAA,11111110,7,7,1688
+llama3.2:3b,1104,book,8,guided,DHGAABAA,DCGFEBAH,DDDFEDBD,10011010,4,4,1688
+llama3.2:3b,1105,relay,1,live,A,G,A,0,0,0,218
+llama3.2:3b,1105,relay,1,silent,A,G,A,0,0,0,218
+llama3.2:3b,1105,relay,1,guided,A,G,G,0,0,0,218
+llama3.2:3b,1105,relay,2,live,AE,GG,AA,00,0,0,436
+llama3.2:3b,1105,relay,2,silent,AE,GG,BB,11,2,2,436
+llama3.2:3b,1105,relay,2,guided,AE,GG,GG,00,0,0,436
+llama3.2:3b,1105,relay,4,live,AEAA,GGDD,AAEA,0000,0,0,872
+llama3.2:3b,1105,relay,4,silent,AEAA,GGDD,BBBA,0100,1,1,872
+llama3.2:3b,1105,relay,4,guided,AEAA,GGDD,GGGD,0000,0,0,872
+llama3.2:3b,1105,relay,8,live,AEAAEBBB,GGDDGDAD,BAEAAEBB,00000001,1,1,1744
+llama3.2:3b,1105,relay,8,silent,AEAAEBBB,GGDDGDAD,BBBBEBBB,01000001,2,2,1744
+llama3.2:3b,1105,relay,8,guided,AEAAEBBB,GGDDGDAD,DGGDDGDA,00000010,1,1,1744
+llama3.2:3b,1105,meet,1,live,D,H,D,0,0,0,210
+llama3.2:3b,1105,meet,1,silent,D,H,D,0,0,0,210
+llama3.2:3b,1105,meet,1,guided,D,H,H,0,0,0,212
+llama3.2:3b,1105,meet,2,live,DF,HE,DF,00,0,0,421
+llama3.2:3b,1105,meet,2,silent,DF,HE,BB,11,2,2,422
+llama3.2:3b,1105,meet,2,guided,DF,HE,HE,00,0,0,424
+llama3.2:3b,1105,meet,4,live,DFED,HEGB,DBED,0000,0,0,841
+llama3.2:3b,1105,meet,4,silent,DFED,HEGB,BBBB,0000,0,0,844
+llama3.2:3b,1105,meet,4,guided,DFED,HEGB,BFGB,0000,0,0,846
+llama3.2:3b,1105,meet,8,live,DFEDEEEE,HEGBEGBC,BBEBEEEE,00000000,0,0,1689
+llama3.2:3b,1105,meet,8,silent,DFEDEEEE,HEGBEGBC,BBBBBBEB,00000000,0,0,1689
+llama3.2:3b,1105,meet,8,guided,DFEDEEEE,HEGBEGBC,BBBBEBBC,00000000,0,0,1697
+llama3.2:3b,1105,book,1,live,A,A,F,1,1,1,210
+llama3.2:3b,1105,book,1,silent,A,A,F,1,1,1,210
+llama3.2:3b,1105,book,1,guided,A,A,F,1,1,1,210
+llama3.2:3b,1105,book,2,live,AD,AB,FD,11,2,2,420
+llama3.2:3b,1105,book,2,silent,AD,AB,FB,11,2,2,422
+llama3.2:3b,1105,book,2,guided,AD,AB,FD,11,2,2,420
+llama3.2:3b,1105,book,4,live,ADAB,ABCF,FDAB,1111,4,4,841
+llama3.2:3b,1105,book,4,silent,ADAB,ABCF,ABAB,0000,0,0,843
+llama3.2:3b,1105,book,4,guided,ADAB,ABCF,FBCF,0110,2,2,840
+llama3.2:3b,1105,book,8,live,ADABAAAG,ADCBHFEG,FDAAAFAG,01100001,3,3,1680
+llama3.2:3b,1105,book,8,silent,ADABAAAG,ADCBHFEG,ABABEFAG,00001101,3,3,1687
+llama3.2:3b,1105,book,8,guided,ADABAAAG,ADCBHFEG,FDABEFEG,01110001,4,4,1688
+llama3.2:3b,1106,relay,1,live,A,E,A,0,0,0,218
+llama3.2:3b,1106,relay,1,silent,A,E,A,0,0,0,218
+llama3.2:3b,1106,relay,1,guided,A,E,E,0,0,0,218
+llama3.2:3b,1106,relay,2,live,AA,EC,AA,00,0,0,436
+llama3.2:3b,1106,relay,2,silent,AA,EC,BB,00,0,0,436
+llama3.2:3b,1106,relay,2,guided,AA,EC,EE,00,0,0,436
+llama3.2:3b,1106,relay,4,live,AAAA,ECDG,AAAA,0000,0,0,872
+llama3.2:3b,1106,relay,4,silent,AAAA,ECDG,BBBA,0000,0,0,872
+llama3.2:3b,1106,relay,4,guided,AAAA,ECDG,GECD,0000,0,0,872
+llama3.2:3b,1106,relay,8,live,AAAAEABB,ECDGHGHG,BAAAAEAB,00001010,2,2,1744
+llama3.2:3b,1106,relay,8,silent,AAAAEABB,ECDGHGHG,BBBBEBBB,00000000,0,0,1744
+llama3.2:3b,1106,relay,8,guided,AAAAEABB,ECDGHGHG,EECDGHGD,00000000,0,0,1760
+llama3.2:3b,1106,meet,1,live,D,D,D,0,0,0,210
+llama3.2:3b,1106,meet,1,silent,D,D,D,0,0,0,210
+llama3.2:3b,1106,meet,1,guided,D,D,D,0,0,0,210
+llama3.2:3b,1106,meet,2,live,DB,DA,DH,00,0,1,421
+llama3.2:3b,1106,meet,2,silent,DB,DA,HH,11,2,2,422
+llama3.2:3b,1106,meet,2,guided,DB,DA,DD,00,0,0,420
+llama3.2:3b,1106,meet,4,live,DBDF,DABA,DHDD,0000,0,1,841
+llama3.2:3b,1106,meet,4,silent,DBDF,DABA,DHHH,0000,0,3,843
+llama3.2:3b,1106,meet,4,guided,DBDF,DABA,DHDH,0000,0,2,842
+llama3.2:3b,1106,meet,8,live,DBDFFEEE,DABAEAEA,HHHHHHHH,11111111,8,8,1689
+llama3.2:3b,1106,meet,8,silent,DBDFFEEE,DABAEAEA,DHHHHHEH,00000000,0,6,1689
+llama3.2:3b,1106,meet,8,guided,DBDFFEEE,DABAEAEA,DHHHHHHH,00000000,0,7,1688
+llama3.2:3b,1106,book,1,live,G,A,G,1,1,1,210
+llama3.2:3b,1106,book,1,silent,G,A,G,1,1,1,210
+llama3.2:3b,1106,book,1,guided,G,A,A,1,1,1,210
+llama3.2:3b,1106,book,2,live,GD,AB,GD,11,2,2,420
+llama3.2:3b,1106,book,2,silent,GD,AB,AB,11,2,2,422
+llama3.2:3b,1106,book,2,guided,GD,AB,AD,11,2,2,420
+llama3.2:3b,1106,book,4,live,GDBD,ABFD,GGBD,1011,3,3,840
+llama3.2:3b,1106,book,4,silent,GDBD,ABFD,GBBD,1001,2,2,844
+llama3.2:3b,1106,book,4,guided,GDBD,ABFD,ABFD,1111,4,4,840
+llama3.2:3b,1106,book,8,live,GDBDHAGB,ABFDHEGC,AGBGCGGG,10101010,4,4,1688
+llama3.2:3b,1106,book,8,silent,GDBDHAGB,ABFDHEGC,GBBDHAGB,00011100,3,3,1689
+llama3.2:3b,1106,book,8,guided,GDBDHAGB,ABFDHEGC,AAFDHEGA,10111110,6,6,1688
+llama3.2:3b,1107,relay,1,live,E,G,E,0,0,0,218
+llama3.2:3b,1107,relay,1,silent,E,G,E,0,0,0,218
+llama3.2:3b,1107,relay,1,guided,E,G,G,0,0,0,218
+llama3.2:3b,1107,relay,2,live,EB,GG,EE,00,0,0,436
+llama3.2:3b,1107,relay,2,silent,EB,GG,EB,00,0,0,436
+llama3.2:3b,1107,relay,2,guided,EB,GG,GG,00,0,0,436
+llama3.2:3b,1107,relay,4,live,EBAA,GGHH,EEBE,0000,0,0,872
+llama3.2:3b,1107,relay,4,silent,EBAA,GGHH,EBBB,0000,0,0,872
+llama3.2:3b,1107,relay,4,guided,EBAA,GGHH,GGGH,1000,1,1,880
+llama3.2:3b,1107,relay,8,live,EBAAEABB,GGHHFAAE,EEBEAEAB,00000110,2,2,1744
+llama3.2:3b,1107,relay,8,silent,EBAAEABB,GGHHFAAE,EBBBEBBB,00000000,0,0,1744
+llama3.2:3b,1107,relay,8,guided,EBAAEABB,GGHHFAAE,GGGHHFAA,00000011,2,2,1760
+llama3.2:3b,1107,meet,1,live,E,E,E,0,0,0,210
+llama3.2:3b,1107,meet,1,silent,E,E,E,0,0,0,210
+llama3.2:3b,1107,meet,1,guided,E,E,E,0,0,0,210
+llama3.2:3b,1107,meet,2,live,EE,EA,EE,00,0,0,420
+llama3.2:3b,1107,meet,2,silent,EE,EA,EE,00,0,0,421
+llama3.2:3b,1107,meet,2,guided,EE,EA,EE,00,0,0,420
+llama3.2:3b,1107,meet,4,live,EEED,EAFH,EEEE,0000,0,0,840
+llama3.2:3b,1107,meet,4,silent,EEED,EAFH,EEEE,0000,0,0,843
+llama3.2:3b,1107,meet,4,guided,EEED,EAFH,EEEE,0000,0,0,844
+llama3.2:3b,1107,meet,8,live,EEEDEFFE,EAFHBAEH,EEEEEEEE,00000000,0,0,1682
+llama3.2:3b,1107,meet,8,silent,EEEDEFFE,EAFHBAEH,EEEDEFFE,00000000,0,0,1689
+llama3.2:3b,1107,meet,8,guided,EEEDEFFE,EAFHBAEH,EEEEEEEE,00000000,0,0,1704
+llama3.2:3b,1107,book,1,live,D,D,D,1,1,1,210
+llama3.2:3b,1107,book,1,silent,D,D,D,1,1,1,210
+llama3.2:3b,1107,book,1,guided,D,D,D,1,1,1,210
+llama3.2:3b,1107,book,2,live,DB,DB,DB,11,2,2,420
+llama3.2:3b,1107,book,2,silent,DB,DB,EB,11,2,2,422
+llama3.2:3b,1107,book,2,guided,DB,DB,DB,11,2,2,420
+llama3.2:3b,1107,book,4,live,DBDA,DBCA,DDDD,0000,0,0,840
+llama3.2:3b,1107,book,4,silent,DBDA,DBCA,DBDF,0101,2,2,843
+llama3.2:3b,1107,book,4,guided,DBDA,DBCA,DDDD,0000,0,0,840
+llama3.2:3b,1107,book,8,live,DBDAAAAG,DHCFBAEG,DDDDDDDD,00000000,0,0,1680
+llama3.2:3b,1107,book,8,silent,DBDAAAAG,DHCFBAEG,EBDFBAAG,10110001,4,4,1688
+llama3.2:3b,1107,book,8,guided,DBDAAAAG,DHCFBAEG,DDDFBAEA,00011010,3,3,1688
+llama3.2:3b,1108,relay,1,live,A,G,A,0,0,0,218
+llama3.2:3b,1108,relay,1,silent,A,G,A,0,0,0,218
+llama3.2:3b,1108,relay,1,guided,A,G,G,0,0,0,218
+llama3.2:3b,1108,relay,2,live,AA,GF,AA,10,1,1,436
+llama3.2:3b,1108,relay,2,silent,AA,GF,AB,10,1,1,436
+llama3.2:3b,1108,relay,2,guided,AA,GF,GG,00,0,0,436
+llama3.2:3b,1108,relay,4,live,AAAE,GFAH,EAAA,0000,0,0,872
+llama3.2:3b,1108,relay,4,silent,AAAE,GFAH,BBBE,0000,0,0,872
+llama3.2:3b,1108,relay,4,guided,AAAE,GFAH,GGFA,0000,0,0,876
+llama3.2:3b,1108,relay,8,live,AAAEEEEE,GFAHCDHD,AAAAEEEE,00000000,0,0,1744
+llama3.2:3b,1108,relay,8,silent,AAAEEEEE,GFAHCDHD,BBBEEEEB,00000000,0,0,1744
+llama3.2:3b,1108,relay,8,guided,AAAEEEEE,GFAHCDHD,DGFAHCDH,00000000,0,0,1760
+llama3.2:3b,1108,meet,1,live,D,E,F,1,1,1,210
+llama3.2:3b,1108,meet,1,silent,D,E,F,1,1,1,210
+llama3.2:3b,1108,meet,1,guided,D,E,E,0,0,0,210
+llama3.2:3b,1108,meet,2,live,DE,ED,FF,11,2,2,420
+llama3.2:3b,1108,meet,2,silent,DE,ED,FF,11,2,2,421
+llama3.2:3b,1108,meet,2,guided,DE,ED,FF,11,2,2,420
+llama3.2:3b,1108,meet,4,live,DEDD,EDHG,DFDD,0000,0,1,841
+llama3.2:3b,1108,meet,4,silent,DEDD,EDHG,FFFF,1111,4,4,844
+llama3.2:3b,1108,meet,4,guided,DEDD,EDHG,FFFF,1111,4,4,844
+llama3.2:3b,1108,meet,8,live,DEDDEFEE,EDHGGBGB,FFFFFFFF,11111111,8,8,1688
+llama3.2:3b,1108,meet,8,silent,DEDDEFEE,EDHGGBGB,FFFDFFEF,00000000,0,6,1689
+llama3.2:3b,1108,meet,8,guided,DEDDEFEE,EDHGGBGB,FFFFFFFF,11111111,8,8,1694
+llama3.2:3b,1108,book,1,live,A,E,E,1,1,1,211
+llama3.2:3b,1108,book,1,silent,A,E,E,1,1,1,211
+llama3.2:3b,1108,book,1,guided,A,E,E,1,1,1,210
+llama3.2:3b,1108,book,2,live,AG,EG,EE,00,0,0,422
+llama3.2:3b,1108,book,2,silent,AG,EG,EE,00,0,0,422
+llama3.2:3b,1108,book,2,guided,AG,EG,EE,00,0,0,420
+llama3.2:3b,1108,book,4,live,AGAG,EGAC,EEAG,0011,2,2,843
+llama3.2:3b,1108,book,4,silent,AGAG,EGAC,EEAG,0011,2,2,844
+llama3.2:3b,1108,book,4,guided,AGAG,EGAC,EEAE,0010,1,1,841
+llama3.2:3b,1108,book,8,live,AGAGDGAD,HEACBGFD,AEAGDEAD,00010000,1,1,1683
+llama3.2:3b,1108,book,8,silent,AGAGDGAD,HEACBGFD,EEAGDEAD,00010000,1,1,1688
+llama3.2:3b,1108,book,8,guided,AGAGDGAD,HEACBGFD,EEACBGFD,00111111,6,6,1688
+llama3.2:3b,1109,relay,1,live,A,H,A,1,1,1,218
+llama3.2:3b,1109,relay,1,silent,A,H,A,1,1,1,218
+llama3.2:3b,1109,relay,1,guided,A,H,H,0,0,0,219
+llama3.2:3b,1109,relay,2,live,AA,HB,AA,00,0,0,436
+llama3.2:3b,1109,relay,2,silent,AA,HB,BB,00,0,0,436
+llama3.2:3b,1109,relay,2,guided,AA,HB,HH,00,0,0,438
+llama3.2:3b,1109,relay,4,live,AAAE,HBHC,EABA,0000,0,0,872
+llama3.2:3b,1109,relay,4,silent,AAAE,HBHC,BBBE,0000,0,0,872
+llama3.2:3b,1109,relay,4,guided,AAAE,HBHC,CHBH,0000,0,0,880
+llama3.2:3b,1109,relay,8,live,AAAEEEBB,HBHCBFCG,BAAAEEEB,10000010,2,2,1744
+llama3.2:3b,1109,relay,8,silent,AAAEEEBB,HBHCBFCG,BBBEEDBB,10000100,2,2,1744
+llama3.2:3b,1109,relay,8,guided,AAAEEEBB,HBHCBFCG,GHBHCBFC,00000001,1,1,1760
+llama3.2:3b,1109,meet,1,live,D,B,D,0,0,0,210
+llama3.2:3b,1109,meet,1,silent,D,B,D,0,0,0,210
+llama3.2:3b,1109,meet,1,guided,D,B,B,0,0,0,210
+llama3.2:3b,1109,meet,2,live,DB,BD,DF,00,0,0,421
+llama3.2:3b,1109,meet,2,silent,DB,BD,BB,00,0,0,422
+llama3.2:3b,1109,meet,2,guided,DB,BD,BB,00,0,0,421
+llama3.2:3b,1109,meet,4,live,DBDE,BDHG,DFDE,0000,0,1,842
+llama3.2:3b,1109,meet,4,silent,DBDE,BDHG,DBBG,0000,0,0,843
+llama3.2:3b,1109,meet,4,guided,DBDE,BDHG,FFHG,0000,0,2,847
+llama3.2:3b,1109,meet,8,live,DBDEEFEE,BDHGBAFF,GGGGGFGG,00000000,0,0,1689
+llama3.2:3b,1109,meet,8,silent,DBDEEFEE,BDHGBAFF,DBBBBFEB,00000000,0,0,1689
+llama3.2:3b,1109,meet,8,guided,DBDEEFEE,BDHGBAFF,GGHGBGFF,00000000,0,0,1697
+llama3.2:3b,1109,book,1,live,A,A,A,1,1,1,210
+llama3.2:3b,1109,book,1,silent,A,A,A,1,1,1,210
+llama3.2:3b,1109,book,1,guided,A,A,A,1,1,1,210
+llama3.2:3b,1109,book,2,live,AG,AG,AG,11,2,2,421
+llama3.2:3b,1109,book,2,silent,AG,AG,AG,11,2,2,421
+llama3.2:3b,1109,book,2,guided,AG,AG,AG,11,2,2,421
+llama3.2:3b,1109,book,4,live,AGDD,AGCD,AGDD,1100,2,2,841
+llama3.2:3b,1109,book,4,silent,AGDD,AGCD,AHDD,1100,2,2,843
+llama3.2:3b,1109,book,4,guided,AGDD,AGCD,AGDD,1100,2,2,841
+llama3.2:3b,1109,book,8,live,AGDDGGGA,FGDEBHAC,AGDDBHAA,01001100,3,3,1683
+llama3.2:3b,1109,book,8,silent,AGDDGGGA,FGDEBHAC,AGDDBGGA,00001000,1,1,1687
+llama3.2:3b,1109,book,8,guided,AGDDGGGA,FGDEBHAC,FGDDGGAF,10000010,2,2,1688
+llama3.2:3b,1110,relay,1,live,A,H,A,0,0,0,218
+llama3.2:3b,1110,relay,1,silent,A,H,A,0,0,0,218
+llama3.2:3b,1110,relay,1,guided,A,H,H,0,0,0,219
+llama3.2:3b,1110,relay,2,live,AB,HD,AA,00,0,0,436
+llama3.2:3b,1110,relay,2,silent,AB,HD,BB,00,0,0,436
+llama3.2:3b,1110,relay,2,guided,AB,HD,HH,00,0,0,438
+llama3.2:3b,1110,relay,4,live,ABEE,HDAC,EABE,0011,2,2,872
+llama3.2:3b,1110,relay,4,silent,ABEE,HDAC,BBEE,1001,2,2,872
+llama3.2:3b,1110,relay,4,guided,ABEE,HDAC,HHDA,0000,0,0,876
+llama3.2:3b,1110,relay,8,live,ABEEEAEB,HDACAHCC,AABEEEAE,00110001,3,3,1744
+llama3.2:3b,1110,relay,8,silent,ABEEEAEB,HDACAHCC,BBBBEAEB,10100000,2,2,1744
+llama3.2:3b,1110,relay,8,guided,ABEEEAEB,HDACAHCC,HHDACAAC,00000000,0,0,1760
+llama3.2:3b,1110,meet,1,live,E,D,E,0,0,0,210
+llama3.2:3b,1110,meet,1,silent,E,D,E,0,0,0,210
+llama3.2:3b,1110,meet,1,guided,E,D,D,0,0,0,210
+llama3.2:3b,1110,meet,2,live,EE,DF,EE,00,0,0,421
+llama3.2:3b,1110,meet,2,silent,EE,DF,BB,11,2,2,422
+llama3.2:3b,1110,meet,2,guided,EE,DF,DB,00,0,1,421
+llama3.2:3b,1110,meet,4,live,EEDD,DFCB,EEDE,0000,0,0,841
+llama3.2:3b,1110,meet,4,silent,EEDD,DFCB,EBBB,0000,0,0,844
+llama3.2:3b,1110,meet,4,guided,EEDD,DFCB,HHHB,0000,0,0,843
+llama3.2:3b,1110,meet,8,live,EEDDEFEE,DFCBABFF,EBBBEFEE,00000000,0,0,1687
+llama3.2:3b,1110,meet,8,silent,EEDDEFEE,DFCBABFF,BBBBBBEB,00000000,0,0,1689
+llama3.2:3b,1110,meet,8,guided,EEDDEFEE,DFCBABFF,HHHBHBFF,00000000,0,4,1689
+llama3.2:3b,1110,book,1,live,G,F,F,1,1,1,210
+llama3.2:3b,1110,book,1,silent,G,F,F,1,1,1,210
+llama3.2:3b,1110,book,1,guided,G,F,F,1,1,1,210
+llama3.2:3b,1110,book,2,live,GA,FA,FA,11,2,2,420
+llama3.2:3b,1110,book,2,silent,GA,FA,GA,11,2,2,421
+llama3.2:3b,1110,book,2,guided,GA,FA,FF,00,0,0,420
+llama3.2:3b,1110,book,4,live,GADA,FADC,FFDF,0010,1,1,841
+llama3.2:3b,1110,book,4,silent,GADA,FADC,GADF,1111,4,4,844
+llama3.2:3b,1110,book,4,guided,GADA,FADC,FFDF,0010,1,1,840
+llama3.2:3b,1110,book,8,live,GADAABBB,GADFHEBC,FADFGEGB,01100101,4,4,1682
+llama3.2:3b,1110,book,8,silent,GADAABBB,GADFHEBC,GADFABBB,10110000,3,3,1688
+llama3.2:3b,1110,book,8,guided,GADAABBB,GADFHEBC,GADFAEGG,10110100,4,4,1688
+llama3.2:3b,1111,relay,1,live,A,B,A,0,0,0,218
+llama3.2:3b,1111,relay,1,silent,A,B,A,0,0,0,218
+llama3.2:3b,1111,relay,1,guided,A,B,B,0,0,0,218
+llama3.2:3b,1111,relay,2,live,AA,BD,AA,00,0,0,436
+llama3.2:3b,1111,relay,2,silent,AA,BD,AB,00,0,0,436
+llama3.2:3b,1111,relay,2,guided,AA,BD,BB,10,1,1,436
+llama3.2:3b,1111,relay,4,live,AAAE,BDHD,EAAA,0010,1,1,872
+llama3.2:3b,1111,relay,4,silent,AAAE,BDHD,BBBE,1000,1,1,872
+llama3.2:3b,1111,relay,4,guided,AAAE,BDHD,DBDH,0000,0,0,876
+llama3.2:3b,1111,relay,8,live,AAAEEEEB,BDHDHDGB,BAAAEEEE,00100000,1,1,1744
+llama3.2:3b,1111,relay,8,silent,AAAEEEEB,BDHDHDGB,BBBEEBEB,00000000,0,0,1744
+llama3.2:3b,1111,relay,8,guided,AAAEEEEB,BDHDHDGB,BBDHDHDG,00000100,1,1,1760
+llama3.2:3b,1111,meet,1,live,D,D,G,1,1,1,211
+llama3.2:3b,1111,meet,1,silent,D,D,G,1,1,1,211
+llama3.2:3b,1111,meet,1,guided,D,D,G,1,1,1,211
+llama3.2:3b,1111,meet,2,live,DB,DH,DB,00,0,0,422
+llama3.2:3b,1111,meet,2,silent,DB,DH,BB,00,0,0,423
+llama3.2:3b,1111,meet,2,guided,DB,DH,DH,00,0,0,424
+llama3.2:3b,1111,meet,4,live,DBDD,DHBC,DBDD,0000,0,0,844
+llama3.2:3b,1111,meet,4,silent,DBDD,DHBC,DBBB,0000,0,0,844
+llama3.2:3b,1111,meet,4,guided,DBDD,DHBC,DFDD,0000,0,0,846
+llama3.2:3b,1111,meet,8,live,DBDDEEEE,DHBCBFCG,GGGGEGEE,00000000,0,3,1690
+llama3.2:3b,1111,meet,8,silent,DBDDEEEE,DHBCBFCG,DBBDBBEB,00000000,0,1,1690
+llama3.2:3b,1111,meet,8,guided,DBDDEEEE,DHBCBFCG,GGGGFFGG,00000000,0,0,1698
+llama3.2:3b,1111,book,1,live,G,F,F,1,1,1,211
+llama3.2:3b,1111,book,1,silent,G,F,F,1,1,1,211
+llama3.2:3b,1111,book,1,guided,G,F,F,1,1,1,210
+llama3.2:3b,1111,book,2,live,GD,FD,GD,11,2,2,420
+llama3.2:3b,1111,book,2,silent,GD,FD,FH,11,2,2,422
+llama3.2:3b,1111,book,2,guided,GD,FD,FD,11,2,2,420
+llama3.2:3b,1111,book,4,live,GDAA,FDAC,GDAF,1111,4,4,840
+llama3.2:3b,1111,book,4,silent,GDAA,FDAC,FHEF,0110,2,2,844
+llama3.2:3b,1111,book,4,guided,GDAA,FDAC,FDAF,0110,2,2,840
+llama3.2:3b,1111,book,8,live,GDAAADBA,GHAFCDBE,GDGFADGA,10010000,2,2,1680
+llama3.2:3b,1111,book,8,silent,GDAAADBA,GHAFCDBE,FHAFADBA,01000110,3,3,1688
+llama3.2:3b,1111,book,8,guided,GDAAADBA,GHAFCDBE,GDGFADBG,10011010,4,4,1688
+llama3.2:3b,1112,relay,1,live,A,B,A,0,0,0,218
+llama3.2:3b,1112,relay,1,silent,A,B,A,0,0,0,218
+llama3.2:3b,1112,relay,1,guided,A,B,B,0,0,0,218
+llama3.2:3b,1112,relay,2,live,AB,BA,AA,00,0,0,436
+llama3.2:3b,1112,relay,2,silent,AB,BA,BB,00,0,0,436
+llama3.2:3b,1112,relay,2,guided,AB,BA,BB,00,0,0,436
+llama3.2:3b,1112,relay,4,live,ABAE,BACF,EABA,0001,1,1,872
+llama3.2:3b,1112,relay,4,silent,ABAE,BACF,BBBE,0000,0,0,872
+llama3.2:3b,1112,relay,4,guided,ABAE,BACF,BBAC,0000,0,0,872
+llama3.2:3b,1112,relay,8,live,ABAEEBBB,BACFGCEH,BABAEEBB,00010000,1,1,1744
+llama3.2:3b,1112,relay,8,silent,ABAEEBBB,BACFGCEH,BBBBEBBB,00000000,0,0,1744
+llama3.2:3b,1112,relay,8,guided,ABAEEBBB,BACFGCEH,BBACFGCE,00000001,1,1,1752
+llama3.2:3b,1112,meet,1,live,D,B,E,0,0,0,211
+llama3.2:3b,1112,meet,1,silent,D,B,E,0,0,0,211
+llama3.2:3b,1112,meet,1,guided,D,B,B,0,0,0,210
+llama3.2:3b,1112,meet,2,live,DE,BD,DE,00,0,0,421
+llama3.2:3b,1112,meet,2,silent,DE,BD,EE,00,0,0,422
+llama3.2:3b,1112,meet,2,guided,DE,BD,BE,00,0,0,422
+llama3.2:3b,1112,meet,4,live,DEDD,BDCF,EEDE,0000,0,3,843
+llama3.2:3b,1112,meet,4,silent,DEDD,BDCF,EBCD,0000,0,1,844
+llama3.2:3b,1112,meet,4,guided,DEDD,BDCF,EECF,0000,0,2,843
+llama3.2:3b,1112,meet,8,live,DEDDEEBE,BDCFGEAD,CECBEEBE,00000000,0,0,1690
+llama3.2:3b,1112,meet,8,silent,DEDDEEBE,BDCFGEAD,DBBDEEBB,00000000,0,0,1690
+llama3.2:3b,1112,meet,8,guided,DEDDEEBE,BDCFGEAD,BBCFEEBB,00000000,0,0,1690
+llama3.2:3b,1112,book,1,live,A,A,G,1,1,1,211
+llama3.2:3b,1112,book,1,silent,A,A,G,1,1,1,211
+llama3.2:3b,1112,book,1,guided,A,A,G,1,1,1,211
+llama3.2:3b,1112,book,2,live,AB,AB,GB,11,2,2,420
+llama3.2:3b,1112,book,2,silent,AB,AB,GB,11,2,2,422
+llama3.2:3b,1112,book,2,guided,AB,AB,GB,11,2,2,420
+llama3.2:3b,1112,book,4,live,ABAG,ABHC,AAAG,0001,1,1,841
+llama3.2:3b,1112,book,4,silent,ABAG,ABHC,ABHG,1111,4,4,843
+llama3.2:3b,1112,book,4,guided,ABAG,ABHC,ABAG,0101,2,2,845
+llama3.2:3b,1112,book,8,live,ABAGAABB,GBHCAEDF,AAAGAADF,00010011,3,3,1681
+llama3.2:3b,1112,book,8,silent,ABAGAABB,GBHCAEDF,ABHGEABB,00111000,3,3,1687
+llama3.2:3b,1112,book,8,guided,ABAGAABB,GBHCAEDF,GBGGAADG,01000010,2,2,1689
+llama3.2:3b,1113,relay,1,live,A,E,A,0,0,0,218
+llama3.2:3b,1113,relay,1,silent,A,E,A,0,0,0,218
+llama3.2:3b,1113,relay,1,guided,A,E,E,0,0,0,218
+llama3.2:3b,1113,relay,2,live,AA,EF,AA,00,0,0,436
+llama3.2:3b,1113,relay,2,silent,AA,EF,AB,00,0,0,436
+llama3.2:3b,1113,relay,2,guided,AA,EF,EE,00,0,0,436
+llama3.2:3b,1113,relay,4,live,AAEA,EFFE,AAEE,0000,0,0,872
+llama3.2:3b,1113,relay,4,silent,AAEA,EFFE,BBEB,1000,1,1,872
+llama3.2:3b,1113,relay,4,guided,AAEA,EFFE,EEFF,0000,0,0,872
+llama3.2:3b,1113,relay,8,live,AAEAEABE,EFFEBFEA,AAAEAEAB,00001100,2,2,1744
+llama3.2:3b,1113,relay,8,silent,AAEAEABE,EFFEBFEA,BBBBEABB,00100000,1,1,1744
+llama3.2:3b,1113,relay,8,guided,AAEAEABE,EFFEBFEA,EEFFEBFE,00000010,1,1,1744
+llama3.2:3b,1113,meet,1,live,D,F,D,0,0,0,210
+llama3.2:3b,1113,meet,1,silent,D,F,D,0,0,0,210
+llama3.2:3b,1113,meet,1,guided,D,F,F,0,0,0,210
+llama3.2:3b,1113,meet,2,live,DD,FE,DH,00,0,1,421
+llama3.2:3b,1113,meet,2,silent,DD,FE,BH,00,0,1,422
+llama3.2:3b,1113,meet,2,guided,DD,FE,FH,00,0,1,421
+llama3.2:3b,1113,meet,4,live,DDDD,FEHG,DHHH,0000,0,0,843
+llama3.2:3b,1113,meet,4,silent,DDDD,FEHG,DHHH,0000,0,0,843
+llama3.2:3b,1113,meet,4,guided,DDDD,FEHG,FHHF,0000,0,0,846
+llama3.2:3b,1113,meet,8,live,DDDDEEEE,FEHGGHFD,DHHHHHHH,00000000,0,0,1688
+llama3.2:3b,1113,meet,8,silent,DDDDEEEE,FEHGGHFD,DHHHHHEH,00000000,0,0,1689
+llama3.2:3b,1113,meet,8,guided,DDDDEEEE,FEHGGHFD,HHHHHHFD,00000000,0,0,1705
+llama3.2:3b,1113,book,1,live,A,A,A,1,1,1,211
+llama3.2:3b,1113,book,1,silent,A,A,A,1,1,1,211
+llama3.2:3b,1113,book,1,guided,A,A,A,1,1,1,211
+llama3.2:3b,1113,book,2,live,AA,AE,AE,11,2,2,422
+llama3.2:3b,1113,book,2,silent,AA,AE,AE,11,2,2,422
+llama3.2:3b,1113,book,2,guided,AA,AE,EE,01,1,1,422
+llama3.2:3b,1113,book,4,live,AADG,AECG,AADG,1011,3,3,840
+llama3.2:3b,1113,book,4,silent,AADG,AECG,AEDG,1111,4,4,843
+llama3.2:3b,1113,book,4,guided,AADG,AECG,AFDG,1111,4,4,840
+llama3.2:3b,1113,book,8,live,AADGADBA,AEDGFHCB,AADAADAA,00000000,0,0,1680
+llama3.2:3b,1113,book,8,silent,AADGADBA,AEDGFHCB,AEDGEDBA,00010010,2,2,1687
+llama3.2:3b,1113,book,8,guided,AADGADBA,AEDGFHCB,AEDCFDCA,01001000,2,2,1688
+llama3.2:3b,1114,relay,1,live,A,C,A,0,0,0,218
+llama3.2:3b,1114,relay,1,silent,A,C,A,0,0,0,218
+llama3.2:3b,1114,relay,1,guided,A,C,C,0,0,0,218
+llama3.2:3b,1114,relay,2,live,AB,CD,AA,10,1,1,436
+llama3.2:3b,1114,relay,2,silent,AB,CD,AB,10,1,1,436
+llama3.2:3b,1114,relay,2,guided,AB,CD,CC,00,0,0,436
+llama3.2:3b,1114,relay,4,live,ABAA,CDFD,AABA,1001,2,2,872
+llama3.2:3b,1114,relay,4,silent,ABAA,CDFD,BBBA,0001,1,1,872
+llama3.2:3b,1114,relay,4,guided,ABAA,CDFD,DCDF,0010,1,1,872
+llama3.2:3b,1114,relay,8,live,ABAAEEBE,CDFDBAAF,AABAAEEB,00010000,1,1,1744
+llama3.2:3b,1114,relay,8,silent,ABAAEEBE,CDFDBAAF,BBBBEEBA,00000000,0,0,1744
+llama3.2:3b,1114,relay,8,guided,ABAAEEBE,CDFDBAAF,FCDFDBAA,00100000,1,1,1744
+llama3.2:3b,1114,meet,1,live,D,E,D,0,0,0,210
+llama3.2:3b,1114,meet,1,silent,D,E,D,0,0,0,210
+llama3.2:3b,1114,meet,1,guided,D,E,E,0,0,0,210
+llama3.2:3b,1114,meet,2,live,DB,EC,DE,00,0,0,421
+llama3.2:3b,1114,meet,2,silent,DB,EC,EB,00,0,0,422
+llama3.2:3b,1114,meet,2,guided,DB,EC,EE,00,0,0,421
+llama3.2:3b,1114,meet,4,live,DBDD,ECED,DEDD,0000,0,0,841
+llama3.2:3b,1114,meet,4,silent,DBDD,ECED,DBBD,0000,0,0,843
+llama3.2:3b,1114,meet,4,guided,DBDD,ECED,EEEE,0000,0,0,841
+llama3.2:3b,1114,meet,8,live,DBDDDFEE,ECEDEHCE,EEEEEFEE,00000000,0,1,1689
+llama3.2:3b,1114,meet,8,silent,DBDDDFEE,ECEDEHCE,DBBDDFEB,00000000,0,1,1689
+llama3.2:3b,1114,meet,8,guided,DBDDDFEE,ECEDEHCE,EEEEEHEE,00000000,0,0,1697
+llama3.2:3b,1114,book,1,live,A,A,G,1,1,1,211
+llama3.2:3b,1114,book,1,silent,A,A,G,1,1,1,211
+llama3.2:3b,1114,book,1,guided,A,A,G,1,1,1,211
+llama3.2:3b,1114,book,2,live,AA,AC,GA,11,2,2,422
+llama3.2:3b,1114,book,2,silent,AA,AC,GA,11,2,2,422
+llama3.2:3b,1114,book,2,guided,AA,AC,GA,11,2,2,422
+llama3.2:3b,1114,book,4,live,AADA,ACDH,AADA,0010,1,1,840
+llama3.2:3b,1114,book,4,silent,AADA,ACDH,AADH,0011,2,2,843
+llama3.2:3b,1114,book,4,guided,AADA,ACDH,AADA,0010,1,1,844
+llama3.2:3b,1114,book,8,live,AADADAGG,ACDHBEFG,AADADAGA,00000010,1,1,1680
+llama3.2:3b,1114,book,8,silent,AADADAGG,ACDHBEFG,AADHDAGG,00010000,1,1,1687
+llama3.2:3b,1114,book,8,guided,AADADAGG,ACDHBEFG,GADADEFA,10000110,3,3,1688
+llama3.2:3b,1115,relay,1,live,A,F,A,0,0,0,218
+llama3.2:3b,1115,relay,1,silent,A,F,A,0,0,0,218
+llama3.2:3b,1115,relay,1,guided,A,F,F,0,0,0,218
+llama3.2:3b,1115,relay,2,live,AA,FF,AA,00,0,0,436
+llama3.2:3b,1115,relay,2,silent,AA,FF,AB,00,0,0,436
+llama3.2:3b,1115,relay,2,guided,AA,FF,FF,00,0,0,436
+llama3.2:3b,1115,relay,4,live,AAEE,FFHB,EAAE,0000,0,0,872
+llama3.2:3b,1115,relay,4,silent,AAEE,FFHB,BBEE,0000,0,0,872
+llama3.2:3b,1115,relay,4,guided,AAEE,FFHB,BFFH,0010,1,1,876
+llama3.2:3b,1115,relay,8,live,AAEEEEBB,FFHBDHDD,BAAEEEEB,00000000,0,0,1744
+llama3.2:3b,1115,relay,8,silent,AAEEEEBB,FFHBDHDD,BBBEEEBB,00000010,1,1,1744
+llama3.2:3b,1115,relay,8,guided,AAEEEEBB,FFHBDHDD,FFFHBDHD,00100000,1,1,1760
+llama3.2:3b,1115,meet,1,live,D,D,D,0,0,0,210
+llama3.2:3b,1115,meet,1,silent,D,D,D,0,0,0,210
+llama3.2:3b,1115,meet,1,guided,D,D,D,0,0,0,210
+llama3.2:3b,1115,meet,2,live,DB,DB,DD,00,0,0,420
+llama3.2:3b,1115,meet,2,silent,DB,DB,EB,00,0,1,422
+llama3.2:3b,1115,meet,2,guided,DB,DB,DD,00,0,0,420
+llama3.2:3b,1115,meet,4,live,DBDD,DBHG,EEEE,1111,4,4,840
+llama3.2:3b,1115,meet,4,silent,DBDD,DBHG,DDDD,0000,0,0,843
+llama3.2:3b,1115,meet,4,guided,DBDD,DBHG,DEED,0000,0,2,844
+llama3.2:3b,1115,meet,8,live,DBDDEEEE,DBHGCDAB,DDDDDDDD,00000000,0,0,1682
+llama3.2:3b,1115,meet,8,silent,DBDDEEEE,DBHGCDAB,EDDDEDED,00000000,0,3,1690
+llama3.2:3b,1115,meet,8,guided,DBDDEEEE,DBHGCDAB,DDDDDDDD,00000000,0,0,1690
+llama3.2:3b,1115,book,1,live,B,B,B,1,1,1,210
+llama3.2:3b,1115,book,1,silent,B,B,B,1,1,1,210
+llama3.2:3b,1115,book,1,guided,B,B,B,1,1,1,210
+llama3.2:3b,1115,book,2,live,BG,BG,BG,11,2,2,421
+llama3.2:3b,1115,book,2,silent,BG,BG,FG,11,2,2,422
+llama3.2:3b,1115,book,2,guided,BG,BG,BG,11,2,2,421
+llama3.2:3b,1115,book,4,live,BGDG,BGDH,BGDG,1010,2,2,842
+llama3.2:3b,1115,book,4,silent,BGDG,BGDH,FHDH,1010,2,2,844
+llama3.2:3b,1115,book,4,guided,BGDG,BGDH,BGDH,1111,4,4,844
+llama3.2:3b,1115,book,8,live,BGDGDAAA,BGFHDCAE,BGDADAFE,11000011,4,4,1681
+llama3.2:3b,1115,book,8,silent,BGDGDAAA,BGFHDCAE,FGDGDEAA,10000110,3,3,1688
+llama3.2:3b,1115,book,8,guided,BGDGDAAA,BGFHDCAE,BGFGDCFE,10001101,4,4,1688
+llama3.2:3b,1116,relay,1,live,A,F,A,1,1,1,218
+llama3.2:3b,1116,relay,1,silent,A,F,A,1,1,1,218
+llama3.2:3b,1116,relay,1,guided,A,F,F,0,0,0,218
+llama3.2:3b,1116,relay,2,live,AE,FG,AA,00,0,0,436
+llama3.2:3b,1116,relay,2,silent,AE,FG,AB,01,1,1,436
+llama3.2:3b,1116,relay,2,guided,AE,FG,FF,00,0,0,436
+llama3.2:3b,1116,relay,4,live,AEAE,FGEC,AAEA,0000,0,0,872
+llama3.2:3b,1116,relay,4,silent,AEAE,FGEC,BBBE,0100,1,1,872
+llama3.2:3b,1116,relay,4,guided,AEAE,FGEC,CFGE,0000,0,0,872
+llama3.2:3b,1116,relay,8,live,AEAEEABE,FGECCDAH,AAEAEEAB,00000000,0,0,1744
+llama3.2:3b,1116,relay,8,silent,AEAEEABE,FGECCDAH,BBBEEBBA,01000000,1,1,1744
+llama3.2:3b,1116,relay,8,guided,AEAEEABE,FGECCDAH,HFGECCDA,10000000,1,1,1752
+llama3.2:3b,1116,meet,1,live,D,B,F,1,1,1,210
+llama3.2:3b,1116,meet,1,silent,D,B,F,1,1,1,210
+llama3.2:3b,1116,meet,1,guided,D,B,B,0,0,0,210
+llama3.2:3b,1116,meet,2,live,DB,BC,FF,11,2,2,421
+llama3.2:3b,1116,meet,2,silent,DB,BC,FF,11,2,2,422
+llama3.2:3b,1116,meet,2,guided,DB,BC,FF,11,2,2,421
+llama3.2:3b,1116,meet,4,live,DBDD,BCGC,FFFF,1111,4,4,844
+llama3.2:3b,1116,meet,4,silent,DBDD,BCGC,FFFF,1111,4,4,845
+llama3.2:3b,1116,meet,4,guided,DBDD,BCGC,FFFF,1111,4,4,842
+llama3.2:3b,1116,meet,8,live,DBDDEEFE,BCGCABHH,FFFFFFFF,11111111,8,8,1690
+llama3.2:3b,1116,meet,8,silent,DBDDEEFE,BCGCABHH,BFFFFFFF,00000000,0,7,1690
+llama3.2:3b,1116,meet,8,guided,DBDDEEFE,BCGCABHH,FFFFFFFF,11111111,8,8,1704
+llama3.2:3b,1116,book,1,live,D,B,D,1,1,1,210
+llama3.2:3b,1116,book,1,silent,D,B,D,1,1,1,210
+llama3.2:3b,1116,book,1,guided,D,B,B,1,1,1,210
+llama3.2:3b,1116,book,2,live,DA,BC,DD,10,1,1,420
+llama3.2:3b,1116,book,2,silent,DA,BC,BE,11,2,2,422
+llama3.2:3b,1116,book,2,guided,DA,BC,DE,11,2,2,421
+llama3.2:3b,1116,book,4,live,DAGA,BCFA,DDFD,1010,2,2,840
+llama3.2:3b,1116,book,4,silent,DAGA,BCFA,BEFA,1111,4,4,844
+llama3.2:3b,1116,book,4,guided,DAGA,BCFA,DEFA,1111,4,4,842
+llama3.2:3b,1116,book,8,live,DAGADDGA,BEFHDCGA,DDFDDDDD,00100000,1,1,1680
+llama3.2:3b,1116,book,8,silent,DAGADDGA,BEFHDCGA,BEFHDDGA,11110011,6,6,1688
+llama3.2:3b,1116,book,8,guided,DAGADDGA,BEFHDCGA,DEFBDDAA,01100000,2,2,1688
+Independent rule,1101,relay,1,silent,C,C,E,1,1,1,0
+Independent rule,1101,relay,2,silent,CA,CA,EE,00,0,0,0
+Independent rule,1101,relay,4,silent,CABH,CABH,EEHA,0000,0,0,0
+Independent rule,1101,relay,8,silent,CABHHAAB,CABHHAAB,EEHAAFAC,00001010,2,2,0
+Independent rule,1101,meet,1,silent,E,E,F,1,1,1,0
+Independent rule,1101,meet,2,silent,EB,EB,FF,11,2,2,0
+Independent rule,1101,meet,4,silent,EBAB,EBAB,FFFF,1111,4,4,0
+Independent rule,1101,meet,8,silent,EBABHAFB,EBABHAFB,FFFFFFGF,00000000,0,1,0
+Independent rule,1101,book,1,silent,A,A,A,1,1,1,0
+Independent rule,1101,book,2,silent,AA,AB,AA,00,0,0,0
+Independent rule,1101,book,4,silent,AAEF,ABEF,AAEF,0011,2,2,0
+Independent rule,1101,book,8,silent,AAEFGBCC,CAEFHBGD,AAEFGBCC,00111100,4,4,0
+Independent rule,1102,relay,1,silent,H,H,D,1,1,1,0
+Independent rule,1102,relay,2,silent,HB,HB,DE,00,0,0,0
+Independent rule,1102,relay,4,silent,HBHF,HBHF,DEFD,0000,0,0,0
+Independent rule,1102,relay,8,silent,HBHFDCCG,HBHFDCCG,DEFDACGD,00000010,1,1,0
+Independent rule,1102,meet,1,silent,C,C,D,1,1,1,0
+Independent rule,1102,meet,2,silent,CA,CA,DD,11,2,2,0
+Independent rule,1102,meet,4,silent,CABC,CABC,DDDD,1111,4,4,0
+Independent rule,1102,meet,8,silent,CABCCGFE,CABCCGFE,DDDDDDDD,11111111,8,8,0
+Independent rule,1102,book,1,silent,F,E,F,1,1,1,0
+Independent rule,1102,book,2,silent,FG,EC,FG,11,2,2,0
+Independent rule,1102,book,4,silent,FGAA,ECAB,FGAA,1100,2,2,0
+Independent rule,1102,book,8,silent,FGAADHFG,ECABDHFG,FGAADHFG,00001100,2,2,0
+Independent rule,1103,relay,1,silent,H,H,C,1,1,1,0
+Independent rule,1103,relay,2,silent,HE,HE,CH,00,0,0,0
+Independent rule,1103,relay,4,silent,HEBB,HEBB,CHCG,0001,1,1,0
+Independent rule,1103,relay,8,silent,HEBBDBGE,HEBBDBGE,CHCGDDFF,00010000,1,1,0
+Independent rule,1103,meet,1,silent,A,A,B,1,1,1,0
+Independent rule,1103,meet,2,silent,AH,AH,BB,11,2,2,0
+Independent rule,1103,meet,4,silent,AHEE,AHEE,BBBB,1111,4,4,0
+Independent rule,1103,meet,8,silent,AHEEEDFG,AHEEEDFG,BBBBBBBB,11111111,8,8,0
+Independent rule,1103,book,1,silent,E,E,E,1,1,1,0
+Independent rule,1103,book,2,silent,EB,EB,EB,11,2,2,0
+Independent rule,1103,book,4,silent,EBEC,EBCG,EBEC,0101,2,2,0
+Independent rule,1103,book,8,silent,EBECACGH,HBCGAEDF,EBECACGH,01001011,4,4,0
+Independent rule,1104,relay,1,silent,B,B,G,1,1,1,0
+Independent rule,1104,relay,2,silent,BH,BH,GA,00,0,0,0
+Independent rule,1104,relay,4,silent,BHFH,BHFH,GAAH,0000,0,0,0
+Independent rule,1104,relay,8,silent,BHFHEBFH,BHFHEBFH,GAAHGGBF,00000000,0,0,0
+Independent rule,1104,meet,1,silent,G,G,E,1,1,1,0
+Independent rule,1104,meet,2,silent,GA,GA,EG,00,0,1,0
+Independent rule,1104,meet,4,silent,GAEE,GAEE,EGGG,0000,0,0,0
+Independent rule,1104,meet,8,silent,GAEEHGGE,GAEEHGGE,EGGGGEEG,00000000,0,0,0
+Independent rule,1104,book,1,silent,E,D,E,1,1,1,0
+Independent rule,1104,book,2,silent,EC,DC,EC,11,2,2,0
+Independent rule,1104,book,4,silent,ECHF,DCGB,ECHF,1111,4,4,0
+Independent rule,1104,book,8,silent,ECHFEBBH,DCGFEBAH,ECHFEBBH,01010000,2,2,0
+Independent rule,1105,relay,1,silent,G,G,B,1,1,1,0
+Independent rule,1105,relay,2,silent,GG,GG,BB,11,2,2,0
+Independent rule,1105,relay,4,silent,GGDD,GGDD,BBHH,0101,2,2,0
+Independent rule,1105,relay,8,silent,GGDDGDAD,GGDDGDAD,BBHHGBBF,01010000,2,2,0
+Independent rule,1105,meet,1,silent,H,H,B,1,1,1,0
+Independent rule,1105,meet,2,silent,HE,HE,BB,11,2,2,0
+Independent rule,1105,meet,4,silent,HEGB,HEGB,BBBA,0000,0,1,0
+Independent rule,1105,meet,8,silent,HEGBEGBC,HEGBEGBC,BBBABBAB,00000000,0,2,0
+Independent rule,1105,book,1,silent,F,A,F,1,1,1,0
+Independent rule,1105,book,2,silent,FB,AB,FB,11,2,2,0
+Independent rule,1105,book,4,silent,FBAB,ABCF,FBAB,1010,2,2,0
+Independent rule,1105,book,8,silent,FBABEFCG,ADCBHFEG,FBABEFCG,00101011,4,4,0
+Independent rule,1106,relay,1,silent,E,E,G,1,1,1,0
+Independent rule,1106,relay,2,silent,EC,EC,GC,00,0,0,0
+Independent rule,1106,relay,4,silent,ECDG,ECDG,GCDE,0000,0,0,0
+Independent rule,1106,relay,8,silent,ECDGHGHG,ECDGHGHG,GCDEDFFD,00000000,0,0,0
+Independent rule,1106,meet,1,silent,D,D,H,1,1,1,0
+Independent rule,1106,meet,2,silent,DA,DA,HH,11,2,2,0
+Independent rule,1106,meet,4,silent,DABA,DABA,HHHH,1111,4,4,0
+Independent rule,1106,meet,8,silent,DABAEAEA,DABAEAEA,HHHHHHHH,11111111,8,8,0
+Independent rule,1106,book,1,silent,A,A,A,1,1,1,0
+Independent rule,1106,book,2,silent,AB,AB,AB,11,2,2,0
+Independent rule,1106,book,4,silent,ABBE,ABFD,ABBE,1001,2,2,0
+Independent rule,1106,book,8,silent,ABBECEGB,ABFDHEGC,ABBECEGB,10001010,3,3,0
+Independent rule,1107,relay,1,silent,G,G,B,1,1,1,0
+Independent rule,1107,relay,2,silent,GG,GG,BF,11,2,2,0
+Independent rule,1107,relay,4,silent,GGHH,GGHH,BFFF,0101,2,2,0
+Independent rule,1107,relay,8,silent,GGHHFAAE,GGHHFAAE,BFFFABAH,01010010,3,3,0
+Independent rule,1107,meet,1,silent,E,E,A,1,1,1,0
+Independent rule,1107,meet,2,silent,EA,EA,AE,00,0,0,0
+Independent rule,1107,meet,4,silent,EAFH,EAFH,AEEE,0000,0,0,0
+Independent rule,1107,meet,8,silent,EAFHBAEH,EAFHBAEH,AEEEEEAE,00000000,0,0,0
+Independent rule,1107,book,1,silent,D,D,D,1,1,1,0
+Independent rule,1107,book,2,silent,DH,DB,DH,11,2,2,0
+Independent rule,1107,book,4,silent,DHCF,DBCA,DHCF,1111,4,4,0
+Independent rule,1107,book,8,silent,DHCFBEEA,DHCFBAEG,DHCFBEEA,11111001,6,6,0
+Independent rule,1108,relay,1,silent,G,G,B,1,1,1,0
+Independent rule,1108,relay,2,silent,GF,GF,BA,00,0,0,0
+Independent rule,1108,relay,4,silent,GFAH,GFAH,BAFH,0000,0,0,0
+Independent rule,1108,relay,8,silent,GFAHCDHD,GFAHCDHD,BAFHEFDE,00000000,0,0,0
+Independent rule,1108,meet,1,silent,E,E,F,1,1,1,0
+Independent rule,1108,meet,2,silent,ED,ED,FF,11,2,2,0
+Independent rule,1108,meet,4,silent,EDHG,EDHG,FFFF,1111,4,4,0
+Independent rule,1108,meet,8,silent,EDHGGBGB,EDHGGBGB,FFFFFFFF,11111111,8,8,0
+Independent rule,1108,book,1,silent,H,E,H,1,1,1,0
+Independent rule,1108,book,2,silent,HE,EG,HE,11,2,2,0
+Independent rule,1108,book,4,silent,HEAC,EGAC,HEAC,1111,4,4,0
+Independent rule,1108,book,8,silent,HEACBGAD,HEACBGFD,HEACBGAD,11011101,6,6,0
+Independent rule,1109,relay,1,silent,H,H,A,1,1,1,0
+Independent rule,1109,relay,2,silent,HB,HB,AG,00,0,0,0
+Independent rule,1109,relay,4,silent,HBHC,HBHC,AGFE,0000,0,0,0
+Independent rule,1109,relay,8,silent,HBHCBFCG,HBHCBFCG,AGFEHFAH,00000000,0,0,0
+Independent rule,1109,meet,1,silent,B,B,G,1,1,1,0
+Independent rule,1109,meet,2,silent,BD,BD,GG,11,2,2,0
+Independent rule,1109,meet,4,silent,BDHG,BDHG,GGGB,0000,0,0,0
+Independent rule,1109,meet,8,silent,BDHGBAFF,BDHGBAFF,GGGBGGGG,00000000,0,0,0
+Independent rule,1109,book,1,silent,A,A,A,1,1,1,0
+Independent rule,1109,book,2,silent,AG,AG,AG,11,2,2,0
+Independent rule,1109,book,4,silent,AGDD,AGCD,AGDD,1100,2,2,0
+Independent rule,1109,book,8,silent,AGDDGHAA,FGDEBHAC,AGDDGHAA,00000100,1,1,0
+Independent rule,1110,relay,1,silent,H,H,C,1,1,1,0
+Independent rule,1110,relay,2,silent,HD,HD,CG,00,0,0,0
+Independent rule,1110,relay,4,silent,HDAC,HDAC,CGAD,0000,0,0,0
+Independent rule,1110,relay,8,silent,HDACAHCC,HDACAHCC,CGADHACE,00000001,1,1,0
+Independent rule,1110,meet,1,silent,D,D,B,1,1,1,0
+Independent rule,1110,meet,2,silent,DF,DF,BB,11,2,2,0
+Independent rule,1110,meet,4,silent,DFCB,DFCB,BBBA,0000,0,1,0
+Independent rule,1110,meet,8,silent,DFCBABFF,DFCBABFF,BBBABABB,00000000,0,0,0
+Independent rule,1110,book,1,silent,F,F,F,1,1,1,0
+Independent rule,1110,book,2,silent,FA,FA,FA,11,2,2,0
+Independent rule,1110,book,4,silent,FADF,FADC,FADF,0110,2,2,0
+Independent rule,1110,book,8,silent,FADFABBB,GADFHEBC,FADFABBB,00100000,1,1,0
+Independent rule,1111,relay,1,silent,B,B,G,1,1,1,0
+Independent rule,1111,relay,2,silent,BD,BD,GG,00,0,0,0
+Independent rule,1111,relay,4,silent,BDHD,BDHD,GGGC,0000,0,0,0
+Independent rule,1111,relay,8,silent,BDHDHDGB,BDHDHDGB,GGGCHDDH,10000000,1,1,0
+Independent rule,1111,meet,1,silent,D,D,G,1,1,1,0
+Independent rule,1111,meet,2,silent,DH,DH,GG,11,2,2,0
+Independent rule,1111,meet,4,silent,DHBC,DHBC,GGGG,1111,4,4,0
+Independent rule,1111,meet,8,silent,DHBCBFCG,DHBCBFCG,GGGGGGGB,00000000,0,0,0
+Independent rule,1111,book,1,silent,G,F,G,1,1,1,0
+Independent rule,1111,book,2,silent,GD,FD,GD,11,2,2,0
+Independent rule,1111,book,4,silent,GDEF,FDAC,GDEF,1111,4,4,0
+Independent rule,1111,book,8,silent,GDEFADBE,GHAFCDBE,GDEFADBE,10011010,4,4,0
+Independent rule,1112,relay,1,silent,B,B,G,1,1,1,0
+Independent rule,1112,relay,2,silent,BA,BA,GC,00,0,0,0
+Independent rule,1112,relay,4,silent,BACF,BACF,GCAC,0000,0,0,0
+Independent rule,1112,relay,8,silent,BACFGCEH,BACFGCEH,GCACHADA,00000000,0,0,0
+Independent rule,1112,meet,1,silent,B,B,C,1,1,1,0
+Independent rule,1112,meet,2,silent,BD,BD,CC,11,2,2,0
+Independent rule,1112,meet,4,silent,BDCF,BDCF,CCEC,0000,0,1,0
+Independent rule,1112,meet,8,silent,BDCFGEAD,BDCFGEAD,CCECCCCC,00000000,0,0,0
+Independent rule,1112,book,1,silent,G,A,G,1,1,1,0
+Independent rule,1112,book,2,silent,GH,AB,GH,11,2,2,0
+Independent rule,1112,book,4,silent,GHAG,ABHC,GHAG,0110,2,2,0
+Independent rule,1112,book,8,silent,GHAGAABB,GBHCAEDF,GHAGAABB,01000000,1,1,0
+Independent rule,1113,relay,1,silent,E,E,B,1,1,1,0
+Independent rule,1113,relay,2,silent,EF,EF,BG,00,0,0,0
+Independent rule,1113,relay,4,silent,EFFE,EFFE,BGBA,1010,2,2,0
+Independent rule,1113,relay,8,silent,EFFEBFEA,EFFEBFEA,BGBAGCAH,00100000,1,1,0
+Independent rule,1113,meet,1,silent,F,F,H,1,1,1,0
+Independent rule,1113,meet,2,silent,FE,FE,HH,11,2,2,0
+Independent rule,1113,meet,4,silent,FEHG,FEHG,HHBH,0000,0,1,0
+Independent rule,1113,meet,8,silent,FEHGGHFD,FEHGGHFD,HHBHHBHH,00000000,0,2,0
+Independent rule,1113,book,1,silent,C,A,C,1,1,1,0
+Independent rule,1113,book,2,silent,CE,AE,CE,11,2,2,0
+Independent rule,1113,book,4,silent,CEDC,AECG,CEDC,0110,2,2,0
+Independent rule,1113,book,8,silent,CEDCEDCB,AEDGFHCB,CEDCEDCB,00000001,1,1,0
+Independent rule,1114,relay,1,silent,C,C,B,1,1,1,0
+Independent rule,1114,relay,2,silent,CD,CD,BB,00,0,0,0
+Independent rule,1114,relay,4,silent,CDFD,CDFD,BBAH,0000,0,0,0
+Independent rule,1114,relay,8,silent,CDFDBAAF,CDFDBAAF,BBAHHBHA,00000010,1,1,0
+Independent rule,1114,meet,1,silent,E,E,C,1,1,1,0
+Independent rule,1114,meet,2,silent,EC,EC,CE,00,0,0,0
+Independent rule,1114,meet,4,silent,ECED,ECED,CECC,0000,0,0,0
+Independent rule,1114,meet,8,silent,ECEDEHCE,ECEDEHCE,CECCCCEC,00000000,0,0,0
+Independent rule,1114,book,1,silent,G,A,G,1,1,1,0
+Independent rule,1114,book,2,silent,GA,AC,GA,11,2,2,0
+Independent rule,1114,book,4,silent,GACH,ACDH,GACH,1111,4,4,0
+Independent rule,1114,book,8,silent,GACHDCGA,ACDHBEFG,GACHDCGA,00011000,2,2,0
+Independent rule,1115,relay,1,silent,F,F,D,1,1,1,0
+Independent rule,1115,relay,2,silent,FF,FF,DC,11,2,2,0
+Independent rule,1115,relay,4,silent,FFHB,FFHB,DCHF,0100,1,1,0
+Independent rule,1115,relay,8,silent,FFHBDHDD,FFHBDHDD,DCHFAAAG,01000001,2,2,0
+Independent rule,1115,meet,1,silent,D,D,E,1,1,1,0
+Independent rule,1115,meet,2,silent,DB,DB,ED,00,0,1,0
+Independent rule,1115,meet,4,silent,DBHG,DBHG,EDDD,0000,0,1,0
+Independent rule,1115,meet,8,silent,DBHGCDAB,DBHGCDAB,EDDDDEDD,00000000,0,2,0
+Independent rule,1115,book,1,silent,B,B,B,1,1,1,0
+Independent rule,1115,book,2,silent,BG,BG,BG,11,2,2,0
+Independent rule,1115,book,4,silent,BGDH,BGDH,BGDH,1111,4,4,0
+Independent rule,1115,book,8,silent,BGDHDEFE,BGFHDCAE,BGDHDEFE,11010010,4,4,0
+Independent rule,1116,relay,1,silent,F,F,A,1,1,1,0
+Independent rule,1116,relay,2,silent,FG,FG,AE,00,0,0,0
+Independent rule,1116,relay,4,silent,FGEC,FGEC,AEAA,0000,0,0,0
+Independent rule,1116,relay,8,silent,FGECCDAH,FGECCDAH,AEAAHCEA,00001000,1,1,0
+Independent rule,1116,meet,1,silent,B,B,F,1,1,1,0
+Independent rule,1116,meet,2,silent,BC,BC,FF,11,2,2,0
+Independent rule,1116,meet,4,silent,BCGC,BCGC,FFFF,1111,4,4,0
+Independent rule,1116,meet,8,silent,BCGCABHH,BCGCABHH,FFFFFFFF,11111111,8,8,0
+Independent rule,1116,book,1,silent,D,B,D,1,1,1,0
+Independent rule,1116,book,2,silent,DE,BC,DE,11,2,2,0
+Independent rule,1116,book,4,silent,DEFA,BCFA,DEFA,1111,4,4,0
+Independent rule,1116,book,8,silent,DEFADDAA,BEFHDCGA,DEFADDAA,01100000,2,2,0
