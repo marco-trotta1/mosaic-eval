@@ -1,6 +1,6 @@
 """Three production problems with exact, small action spaces."""
 
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from enum import StrEnum
 from itertools import product
 from random import Random
@@ -35,6 +35,15 @@ class World:
     docks: tuple[str, ...]
     links: str
     quota: int
+    changed: int = -1
+    original: Ledger | None = None
+
+    def before(self):
+        if self.original is None:
+            return self
+        cards = list(self.ledgers)
+        cards[self.changed] = self.original
+        return replace(self,ledgers=tuple(cards),original=None,changed=-1)
 
     @property
     def key(self):
@@ -96,7 +105,7 @@ def greedy(w, *, size):
     return "".join("A" if a > b else "B" for a, b in (c.values for c in w.ledgers[:size]))
 
 
-def generate(task: Task, *, seed: int):
+def generate(task: Task, *, seed: int, revision=False):
     """Sample a four-worker conflict. Reuse its prefixes for the scale test."""
     rng = Random(f"mosaic-exchange-v1/{task}/{seed}")
     while True:
@@ -114,10 +123,26 @@ def generate(task: Task, *, seed: int):
         totals = [sum(payout(w, p)) for p in plans(4)]
         # Exclude trivial private solutions. The threshold does not use model outcomes.
         if max(totals) - sum(payout(w, greedy(w, size=4))) >= 3 and totals.count(max(totals)) == 1:
-            return w
+            if not revision:
+                return w
+            new = best(w,size=4)
+            for _ in range(32):
+                i = rng.randrange(4)
+                a,b = rng.sample(range(1,10),2)
+                fa,fb = rng.choices(range(1,8),k=2)
+                case = replace(w,changed=i,original=Ledger(a+fa,fa,b+fb,fb))
+                before = case.before()
+                old = best(before,size=4)
+                if old[i]==new[i] or sum(x!=y for x,y in zip(old,new,strict=True))<2:
+                    continue
+                if sum(payout(w,old)) > max(totals)-3:
+                    continue
+                old_scores = [sum(payout(before,p)) for p in plans(4)]
+                if old_scores.count(max(old_scores)) == 1:
+                    return case
 
 
 def suite(split):
     offsets = {"dev": (51000, 2), "test": (62000, 36)}
     start, count = offsets[split]
-    return [generate(task, seed=start+1000*j+i) for i in range(count) for j, task in enumerate(Task)]
+    return [generate(task, seed=start+1000*j+i, revision=True) for i in range(count) for j, task in enumerate(Task)]
