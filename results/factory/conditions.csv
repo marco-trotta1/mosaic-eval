@@ -1,0 +1,201 @@
+model,frame,group,flip_probability,uniform_rosters,uniform_counts
+llama3.2:3b,formula,1,0,0.0,0.0
+llama3.2:3b,formula,1,0.1,0.0,0.0
+llama3.2:3b,formula,1,0.25,0.0,0.0
+llama3.2:3b,formula,1,0.5,0.0,0.0
+llama3.2:3b,formula,1,1,0.0,0.0
+llama3.2:3b,example,1,0,0.0,0.0
+llama3.2:3b,example,1,0.1,0.0,0.0
+llama3.2:3b,example,1,0.25,0.0,0.0
+llama3.2:3b,example,1,0.5,0.0,0.0
+llama3.2:3b,example,1,1,0.0,0.0
+gemma3:12b,formula,1,0,0.0,0.0
+gemma3:12b,formula,1,0.1,0.0,0.0
+gemma3:12b,formula,1,0.25,0.0,0.0
+gemma3:12b,formula,1,0.5,0.0,0.0
+gemma3:12b,formula,1,1,0.0,0.0
+gemma3:12b,example,1,0,0.0,0.0
+gemma3:12b,example,1,0.1,0.0,0.0
+gemma3:12b,example,1,0.25,0.0,0.0
+gemma3:12b,example,1,0.5,0.0,0.0
+gemma3:12b,example,1,1,0.0,0.0
+qwen3:14b,formula,1,0,0.0,0.0
+qwen3:14b,formula,1,0.1,0.0,0.0
+qwen3:14b,formula,1,0.25,0.0,0.0
+qwen3:14b,formula,1,0.5,0.0,0.0
+qwen3:14b,formula,1,1,0.0,0.0
+qwen3:14b,example,1,0,0.0,0.0
+qwen3:14b,example,1,0.1,0.0,0.0
+qwen3:14b,example,1,0.25,0.0,0.0
+qwen3:14b,example,1,0.5,0.0,0.0
+qwen3:14b,example,1,1,0.0,0.0
+Specialist,formula,1,0,93.7890625,65.41666667
+Specialist,formula,1,0.1,93.7890625,65.41666667
+Specialist,formula,1,0.25,93.7890625,65.41666667
+Specialist,formula,1,0.5,93.7890625,65.41666667
+Specialist,formula,1,1,93.7890625,65.41666667
+Specialist,example,1,0,93.7890625,65.41666667
+Specialist,example,1,0.1,93.7890625,65.41666667
+Specialist,example,1,0.25,93.7890625,65.41666667
+Specialist,example,1,0.5,93.7890625,65.41666667
+Specialist,example,1,1,93.7890625,65.41666667
+Group optimum,formula,1,0,93.7890625,65.41666667
+Group optimum,formula,1,0.1,93.7890625,65.41666667
+Group optimum,formula,1,0.25,93.7890625,65.41666667
+Group optimum,formula,1,0.5,93.7890625,65.41666667
+Group optimum,formula,1,1,93.7890625,65.41666667
+Group optimum,example,1,0,93.7890625,65.41666667
+Group optimum,example,1,0.1,93.7890625,65.41666667
+Group optimum,example,1,0.25,93.7890625,65.41666667
+Group optimum,example,1,0.5,93.7890625,65.41666667
+Group optimum,example,1,1,93.7890625,65.41666667
+llama3.2:3b,formula,2,0,56.18091804,40.51706495
+llama3.2:3b,formula,2,0.1,58.71555729,45.98701144
+llama3.2:3b,formula,2,0.25,62.07524811,52.8554637
+llama3.2:3b,formula,2,0.5,66.50384525,60.09549508
+llama3.2:3b,formula,2,1,70.92094494,52.26729025
+llama3.2:3b,example,2,0,0.0,0.0
+llama3.2:3b,example,2,0.1,0.0,0.0
+llama3.2:3b,example,2,0.25,0.0,0.0
+llama3.2:3b,example,2,0.5,0.0,0.0
+llama3.2:3b,example,2,1,0.0,0.0
+gemma3:12b,formula,2,0,0.0,0.0
+gemma3:12b,formula,2,0.1,0.0,0.0
+gemma3:12b,formula,2,0.25,0.0,0.0
+gemma3:12b,formula,2,0.5,0.0,0.0
+gemma3:12b,formula,2,1,0.0,0.0
+gemma3:12b,example,2,0,0.0,0.0
+gemma3:12b,example,2,0.1,0.0,0.0
+gemma3:12b,example,2,0.25,0.0,0.0
+gemma3:12b,example,2,0.5,0.0,0.0
+gemma3:12b,example,2,1,0.0,0.0
+qwen3:14b,formula,2,0,0.0,0.0
+qwen3:14b,formula,2,0.1,0.0,0.0
+qwen3:14b,formula,2,0.25,0.0,0.0
+qwen3:14b,formula,2,0.5,0.0,0.0
+qwen3:14b,formula,2,1,0.0,0.0
+qwen3:14b,example,2,0,0.0,0.0
+qwen3:14b,example,2,0.1,0.0,0.0
+qwen3:14b,example,2,0.25,0.0,0.0
+qwen3:14b,example,2,0.5,0.0,0.0
+qwen3:14b,example,2,1,0.0,0.0
+Specialist,formula,2,0,93.7890625,65.41666667
+Specialist,formula,2,0.1,93.7890625,65.41666667
+Specialist,formula,2,0.25,93.7890625,65.41666667
+Specialist,formula,2,0.5,93.7890625,65.41666667
+Specialist,formula,2,1,93.7890625,65.41666667
+Specialist,example,2,0,93.7890625,65.41666667
+Specialist,example,2,0.1,93.7890625,65.41666667
+Specialist,example,2,0.25,93.7890625,65.41666667
+Specialist,example,2,0.5,93.7890625,65.41666667
+Specialist,example,2,1,93.7890625,65.41666667
+Group optimum,formula,2,0,93.87910657,96.46659205
+Group optimum,formula,2,0.1,91.53669759,93.02886778
+Group optimum,formula,2,0.25,87.99953145,87.24222534
+Group optimum,formula,2,0.5,82.04104335,75.9853657
+Group optimum,formula,2,1,69.88412889,47.86007907
+Group optimum,example,2,0,93.87910657,96.46659205
+Group optimum,example,2,0.1,91.53669759,93.02886778
+Group optimum,example,2,0.25,87.99953145,87.24222534
+Group optimum,example,2,0.5,82.04104335,75.9853657
+Group optimum,example,2,1,69.88412889,47.86007907
+llama3.2:3b,formula,4,0,80.80788352,58.48226311
+llama3.2:3b,formula,4,0.1,83.40044029,65.46405351
+llama3.2:3b,formula,4,0.25,86.16759818,69.29144569
+llama3.2:3b,formula,4,0.5,87.91606946,69.91960471
+llama3.2:3b,formula,4,1,80.80788352,58.48226311
+llama3.2:3b,example,4,0,0.0,0.0
+llama3.2:3b,example,4,0.1,0.0,0.0
+llama3.2:3b,example,4,0.25,0.0,0.0
+llama3.2:3b,example,4,0.5,0.0,0.0
+llama3.2:3b,example,4,1,0.0,0.0
+gemma3:12b,formula,4,0,0.0,0.0
+gemma3:12b,formula,4,0.1,0.0,0.0
+gemma3:12b,formula,4,0.25,0.0,0.0
+gemma3:12b,formula,4,0.5,0.0,0.0
+gemma3:12b,formula,4,1,0.0,0.0
+gemma3:12b,example,4,0,0.0,0.0
+gemma3:12b,example,4,0.1,0.0,0.0
+gemma3:12b,example,4,0.25,0.0,0.0
+gemma3:12b,example,4,0.5,0.0,0.0
+gemma3:12b,example,4,1,0.0,0.0
+qwen3:14b,formula,4,0,0.0,0.0
+qwen3:14b,formula,4,0.1,0.0,0.0
+qwen3:14b,formula,4,0.25,0.0,0.0
+qwen3:14b,formula,4,0.5,0.0,0.0
+qwen3:14b,formula,4,1,0.0,0.0
+qwen3:14b,example,4,0,0.0,0.0
+qwen3:14b,example,4,0.1,0.0,0.0
+qwen3:14b,example,4,0.25,0.0,0.0
+qwen3:14b,example,4,0.5,0.0,0.0
+qwen3:14b,example,4,1,0.0,0.0
+Specialist,formula,4,0,93.7890625,65.41666667
+Specialist,formula,4,0.1,93.7890625,65.41666667
+Specialist,formula,4,0.25,93.7890625,65.41666667
+Specialist,formula,4,0.5,93.7890625,65.41666667
+Specialist,formula,4,1,93.7890625,65.41666667
+Specialist,example,4,0,93.7890625,65.41666667
+Specialist,example,4,0.1,93.7890625,65.41666667
+Specialist,example,4,0.25,93.7890625,65.41666667
+Specialist,example,4,0.5,93.7890625,65.41666667
+Specialist,example,4,1,93.7890625,65.41666667
+Group optimum,formula,4,0,97.19277511,98.2676706
+Group optimum,formula,4,0.1,94.41029559,94.45573004
+Group optimum,formula,4,0.25,90.15435057,87.13803526
+Group optimum,formula,4,0.5,82.88430209,72.00361077
+Group optimum,formula,4,1,67.93556834,43.8681779
+Group optimum,example,4,0,97.19277511,98.2676706
+Group optimum,example,4,0.1,94.41029559,94.45573004
+Group optimum,example,4,0.25,90.15435057,87.13803526
+Group optimum,example,4,0.5,82.88430209,72.00361077
+Group optimum,example,4,1,67.93556834,43.8681779
+llama3.2:3b,formula,8,0,21.34765625,21.12103175
+llama3.2:3b,formula,8,0.1,20.11505446,18.16053736
+llama3.2:3b,formula,8,0.25,18.37609949,14.60245061
+llama3.2:3b,formula,8,0.5,15.41916694,14.15257445
+llama3.2:3b,formula,8,1,8.16062518,12.8040478
+llama3.2:3b,example,8,0,0.0,0.0
+llama3.2:3b,example,8,0.1,0.0,0.0
+llama3.2:3b,example,8,0.25,0.0,0.0
+llama3.2:3b,example,8,0.5,0.0,0.0
+llama3.2:3b,example,8,1,0.0,0.0
+gemma3:12b,formula,8,0,0.0,0.0
+gemma3:12b,formula,8,0.1,0.0,0.0
+gemma3:12b,formula,8,0.25,0.0,0.0
+gemma3:12b,formula,8,0.5,0.0,0.0
+gemma3:12b,formula,8,1,0.0,0.0
+gemma3:12b,example,8,0,0.0,0.0
+gemma3:12b,example,8,0.1,0.0,0.0
+gemma3:12b,example,8,0.25,0.0,0.0
+gemma3:12b,example,8,0.5,0.0,0.0
+gemma3:12b,example,8,1,0.0,0.0
+qwen3:14b,formula,8,0,0.0,0.0
+qwen3:14b,formula,8,0.1,0.0,0.0
+qwen3:14b,formula,8,0.25,0.0,0.0
+qwen3:14b,formula,8,0.5,0.0,0.0
+qwen3:14b,formula,8,1,0.0,0.0
+qwen3:14b,example,8,0,0.0,0.0
+qwen3:14b,example,8,0.1,0.0,0.0
+qwen3:14b,example,8,0.25,0.0,0.0
+qwen3:14b,example,8,0.5,0.0,0.0
+qwen3:14b,example,8,1,0.0,0.0
+Specialist,formula,8,0,93.7890625,65.41666667
+Specialist,formula,8,0.1,93.7890625,65.41666667
+Specialist,formula,8,0.25,93.7890625,65.41666667
+Specialist,formula,8,0.5,93.7890625,65.41666667
+Specialist,formula,8,1,93.7890625,65.41666667
+Specialist,example,8,0,93.7890625,65.41666667
+Specialist,example,8,0.1,93.7890625,65.41666667
+Specialist,example,8,0.25,93.7890625,65.41666667
+Specialist,example,8,0.5,93.7890625,65.41666667
+Specialist,example,8,1,93.7890625,65.41666667
+Group optimum,formula,8,0,100.0,100.0
+Group optimum,formula,8,0.1,97.59068573,95.24103813
+Group optimum,formula,8,0.25,93.89374594,85.12918609
+Group optimum,formula,8,0.5,87.36019264,66.93431966
+Group optimum,formula,8,1,72.38521515,43.93144526
+Group optimum,example,8,0,100.0,100.0
+Group optimum,example,8,0.1,97.59068573,95.24103813
+Group optimum,example,8,0.25,93.89374594,85.12918609
+Group optimum,example,8,0.5,87.36019264,66.93431966
+Group optimum,example,8,1,72.38521515,43.93144526

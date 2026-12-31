@@ -8,7 +8,8 @@ from statistics import mean
 from mosaic.plots import BLUE, GOLD, GRID, INK, TEAL, page, plt
 from mosaic.report import write_csv
 
-from .analysis import LOCAL, RATES, SPECIALIST, audit, evaluate
+from .analysis import CEILING, LOCAL, RATES, SPECIALIST, audit, evaluate, production
+import numpy as np
 from .game import PODS
 
 
@@ -23,7 +24,7 @@ def export(policies, path):
     path.write_text(json.dumps(dict(prompts=prompts, actions=actions), sort_keys=True, indent=2) + "\n")
 
 
-def analyze(rows, *, mixtures, usage, out):
+def analyze(rows, *, mixtures, usage, policies, out):
     models = [row["model"] for row in usage]
     labels = models + [SPECIALIST, LOCAL]
 
@@ -72,6 +73,19 @@ def analyze(rows, *, mixtures, usage, out):
             mix = mean(r["score"] for r in mixtures if r["left"] == left and r["right"] == right)
             best = max(score(left), score(right))
             lines.append(f"| {left} + {right} | {mix:.2f} | {best:.2f} | {mix - best:+.2f} |")
+    split = np.array([[[0, 0, 0, 0, 1, 1, 1, 1]]])
+    blind = float((100 * production(split)[:, 0] / CEILING).mean())
+    lines += ["", "## Exploratory check for fixed choices", "",
+              "We added this control after observing repeated letters. It does not change the primary estimates.",
+              f"A blind assignment of seats 1–4 to A and 5–8 to B scores {blind:.2f}% across all 256 rosters.",
+              "This rule ignores both skill and reports. Any fixed four–four split has the same mean by symmetry.",
+              "If two models always choose opposite jobs, an even mixture reproduces that blind rule.",
+              "A gain over homogeneous teams alone cannot demonstrate information use.", "",
+              "| Model | Prompt | A | B | Invalid |", "| --- | --- | ---: | ---: | ---: |"]
+    for name, policy in policies.items():
+        for frame in ("formula", "example"):
+            choices = [v for s, v in policy.items() if s.frame == frame]
+            lines.append(f"| {name} | {frame} | {choices.count('A')} | {choices.count('B')} | {choices.count('?')} |")
     lines += ["", "## Measurement limits", "",
               "Each model supplies 200 primary decisions. The runner repeats 40 calls to check stability.",
               "The table counts actual calls, including the repeats. Hardware and electricity costs are unknown.", "",
@@ -126,7 +140,7 @@ def build(*, logs, out, web):
     write_csv(out / "costs.csv", usage)
     if mixtures:
         write_csv(out / "mixtures.csv", mixtures)
-    analyze(rows, mixtures=mixtures, usage=usage, out=out)
+    analyze(rows, mixtures=mixtures, usage=usage, policies=policies, out=out)
     if web:
         export(policies, web)
     print(json.dumps(usage, indent=2))

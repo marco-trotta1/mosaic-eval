@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Factory · Mosaic Eval</title>
+  <meta name="description" content="Replay the recorded decisions of eight model copies on one production line.">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header>
+    <a class="wordmark" href="./"><svg width="31" height="31" viewBox="0 0 32 32" aria-hidden="true"><path fill="#086962" d="M0 0h15v15H0zM17 17h15v15H17z"/><path fill="#1c2c37" d="M0 17h15v15H0z"/><path fill="#b64b27" d="M17 0h15v15H17z"/></svg>Mosaic Eval</a>
+    <nav>
+      <a href="https://github.com/marco-trotta1/mosaic-eval/blob/main/docs/factory.md">Study plan</a>
+      <a href="https://github.com/marco-trotta1/mosaic-eval/blob/main/results/factory/report.md">Results</a>
+      <a href="https://github.com/marco-trotta1/mosaic-eval">GitHub</a>
+    </nav>
+  </header>
+  <main>
+    <section class="intro">
+      <div><span class="kicker">Study 02 &nbsp; / &nbsp; Factory replay</span>
+        <h1>Can eight workers<br>act as one?</h1></div>
+      <div><p>Each worker makes two units in their specialty or one in the other job. The team needs both jobs.</p>
+        <p>Try different groups or mix two models. Each choice comes from a recorded response.</p></div>
+    </section>
+    <div id="status" aria-live="polite">Loading the decision tables…</div>
+    <div id="experiment" hidden>
+      <section class="controls" aria-label="Experiment controls">
+        <div class="teams"><h2>Odd seats</h2><ui-segmented-control aria-label="Odd seats" id="model"></ui-segmented-control></div>
+        <div class="teams"><h2>Even seats</h2><ui-segmented-control aria-label="Even seats" id="partner"></ui-segmented-control></div>
+        <div><h2>Group size</h2><ui-segmented-control aria-label="Group size" id="group"></ui-segmented-control></div>
+        <div><h2>Skill reports</h2><ui-segmented-control aria-label="Skill reports" id="noise"></ui-segmented-control></div>
+        <div><h2>Prompt</h2><ui-segmented-control aria-label="Prompt frame" id="frame"></ui-segmented-control></div>
+      </section>
+      <section class="board">
+        <div class="bar"><h2>Worker specialties</h2><ui-button id="reset"><button>Reset roster</button></ui-button></div>
+        <p>Choose a tile to switch that worker’s specialty. <span id="sharing"></span></p>
+        <div id="seats"></div>
+        <div class="summary" aria-live="polite">
+          <div><h2>Job A</h2><div class="blocks" id="unitsA"></div><span id="countA"></span></div>
+          <div><h2>Job B</h2><div class="blocks" id="unitsB"></div><span id="countB"></span></div>
+          <div class="score"><h2>Share of best output</h2><strong id="percent"></strong><span id="output"></span></div>
+        </div>
+      </section>
+      <div class="lower">
+        <section><h2>Eight copies of one model</h2>
+          <div id="comparison"></div>
+          <p>Two models that always choose opposite jobs can score well together without reading a single report.</p>
+          <p>The score uses the harmonic mean of A and B. The best output checks all 256 possible assignments.</p>
+          <p>Each worker knows their own skill. A flipped report shows the opposite skill to peers in the same group.</p>
+        </section>
+        <section><h2>Inspect a worker’s decision</h2>
+          <ui-segmented-control id="inspect" aria-label="Inspect worker"></ui-segmented-control>
+          <p id="prompt"></p><b id="reply"></b>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer>One roster at a time · <a href="https://github.com/marco-trotta1/mosaic-eval/tree/main/results/factory">Download the recorded decisions</a></footer>
+</body>
+</html>

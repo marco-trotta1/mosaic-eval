@@ -2,6 +2,8 @@
 
 **Does a model produce more useful work when it can hear its peers?**
 
+[Replay eight workers](https://marco-trotta1.github.io/mosaic-eval/) · [Pilot results](results/report.md) · [Factory results](results/factory/report.md) · [Run the evaluation](#run-a-local-model)
+
 Mosaic measures teams of 1, 2, 4, and 8 copies of one language model.
 It compares their decisions with peer messages visible, hidden, or replaced by correct reports or a feasible plan.
 
@@ -52,6 +54,29 @@ Eight workers choose between two complementary jobs. The team earns the harmonic
 The scorer compares each team's choices with the best of all 256 possible assignments.
 Each model supplies 200 decisions and 40 repeat checks. The scorer reuses the decisions across all rosters and report masks.
 
+**A mixed team can look coordinated while ignoring everyone.**
+Gemma chose A on 200 of 200 primary prompts. Qwen chose B on 200 of 200.
+Each homogeneous team earned zero. Four copies of each model reached 80.34% of the optimum.
+A fixed four-A, four-B rule reached exactly the same 80.34% without reading a report.
+
+| Policy | Accurate reports | Random reports | Difference (pp) | p50 per call | Local API |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| [Llama 3.2 3B](results/factory/llama.jsonl) | 10.67% | 7.71% | +2.96 | 143 ms | $0 |
+| [Gemma 3 12B](results/factory/gemma.jsonl) | 0.00% | 0.00% | 0.00 | 828 ms | $0 |
+| [Qwen3 14B](results/factory/qwen.jsonl) | 0.00% | 0.00% | 0.00 | 570 ms | $0 |
+| Always choose the specialty | 93.79% | 93.79% | 0.00 | | |
+| Optimize within the group | 100.00% | 87.36% | +12.64 | | |
+
+Each score averages all 256 rosters under two prompts at full visibility.
+These finite means have no roster sampling error for the recorded decisions.
+Llama's effect was +5.93 points with the formula and 0.00 with the example. Treat these as results for these specific prompts.
+The [full report](results/factory/report.md) includes all model pairs, a second roster distribution, and the repeat checks.
+
+[Try the replay](https://marco-trotta1.github.io/mosaic-eval/). Change the skill reports, then inspect the decisions for individual workers.
+The page reads the saved responses. It makes no model calls.
+
+![Factory scores by visibility and report accuracy](results/factory/factory.png)
+
 ## Run a local model
 
 Use Python 3.11 or later. Start Ollama and install the model you want to test.
@@ -81,7 +106,7 @@ python3 -m venv .venv
 Pass multiple log paths before `--out` to compare models on the same seeds.
 The [data guide](docs/data.md) explains the raw logs and the generated tables.
 
-## Reproduce the pilot offline
+## Reproduce the results offline
 
 Use Python 3.13.5 and the dependencies above. No model server is necessary for replay.
 
@@ -95,4 +120,5 @@ diff results/estimates.csv scratch/replay/estimates.csv
 
 Alex Imas, Andrew Koh, and Shane Legg. [Organizing Intelligence](https://arxiv.org/abs/2611.05417). 2026. arXiv:2611.05417.
 
-This independent benchmark uses original games. The [MIT license](LICENSE) covers the repository. Model weights and the paper have separate terms.
+This independent benchmark uses original games. The [MIT license](LICENSE) covers our code. Model weights and the paper have separate terms.
+The [replay interface](web/README.md) bundles the UI SDK under the [Apache License 2.0](docs/ui-sdk-LICENSE.txt).

@@ -1,0 +1,19 @@
+{
+  "name": "mosaic-replay",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "tsc --strict --noEmit --skipLibCheck --target es2022 --module esnext --moduleResolution bundler main.ts",
+    "build": "npm run check && esbuild main.ts --bundle --minify --format=esm --outfile=../docs/app.js",
+    "test": "node test.mjs"
+  },
+  "dependencies": {
+    "@ui-sdk/core": "0.1.0-beta.26",
+    "@ui-sdk/web": "0.1.0-beta.26"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "playwright": "1.64.1",
+    "typescript": "5.9.3"
+  }
+}
