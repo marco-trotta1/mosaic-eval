@@ -16,7 +16,7 @@ h1 {font:normal clamp(44px,5.1vw,74px)/.99 Georgia,serif;letter-spacing:-.046em;
 p {color:var(--muted);margin:7px 0 14px;font-size:15px}
 .intro p {font-size:18px;max-width:41ch;line-height:1.45;margin:12px 0 0}
 h2 {margin:0 0 10px}
-.controls {display:grid;grid-template-columns:1fr 1fr 1fr;row-gap:20px;border-top:1px solid var(--line);padding:21px 0 28px;flex-wrap:wrap}
+.controls {display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:20px 10px;border-top:1px solid var(--line);padding:21px 0 28px;flex-wrap:wrap}
 #group ui-segmented-control-item {padding-inline:20px}
 ui-segmented-control {display:inline-flex;gap:2px;border:1px solid #78827e;padding:3px;border-radius:7px}
 ui-segmented-control-item,button {font-family:inherit;font-size:14px;font-weight:600;cursor:pointer;color:inherit}
@@ -58,6 +58,11 @@ meter::-webkit-meter-bar {border:none;background:#e1e5e2}
 meter::-webkit-meter-optimum-value {background:var(--green)}
 #prompt {margin-top:15px}
 footer {border-top:1px solid var(--line);padding:24px 0 42px;color:var(--muted);font-size:11px}
+.teams {grid-column:span 2}
+.teams ui-segmented-control {flex-wrap:wrap;max-width:100%}
+@media(max-width:1050px){
+ .controls {grid-template-columns:1fr 1fr}
+}
 @media(max-width:850px){
  .intro {gap:20px;grid-template-columns:1fr 1fr;padding:30px 0}
  .intro p {font-size:16px}
@@ -76,6 +81,8 @@ footer {border-top:1px solid var(--line);padding:24px 0 42px;color:var(--muted);
  .intro,.controls {grid-template-columns:1fr}
  .intro {gap:9px;padding:25px 0}
  .controls {display:flex;gap:16px}
+ .teams {width:100%;min-width:0}
+ .teams ui-segmented-control {display:grid;grid-template-columns:repeat(3,1fr)}
  .board {padding:14px}
  #seats {grid-template-columns:repeat(4,1fr);gap:14px 7px}
  .worker:nth-child(4)::before {display:none}
@@ -91,6 +98,6 @@ footer {border-top:1px solid var(--line);padding:24px 0 42px;color:var(--muted);
  h2 {font-size:11px}
 }
 
-@media(min-width:851px){.controls {grid-template-columns:auto auto auto;justify-content:space-between}.controls>div:nth-child(4){grid-column:1}.controls>div:nth-child(5){grid-column:2}}
+
 
 #treatment {font-weight:600;color:var(--green);margin:15px 0 0}

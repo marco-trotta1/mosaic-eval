@@ -1,6 +1,6 @@
 # Replay interface
 
-The static page uses the generated decision tables in [replay.json](../docs/replay.json).
+The static page opens the [one-letter comparison](../docs/frontier.json). It also keeps the [original JSON study](../docs/replay.json).
 The [Factory study](../docs/factory.md) defines how the page computes a worker's private view.
 The browser computes the optimum locally by checking all 256 assignments.
 The report control can flip the specialties of even-numbered seats or every seat.
@@ -31,6 +31,7 @@ npm test -- https://marco-trotta1.github.io/mosaic-eval/
 The build checks TypeScript and bundles the UI SDK with the page.
 The UI SDK packages use the [Apache License 2.0](../docs/ui-sdk-LICENSE.txt).
 
-The answer format control switches between the original [JSON decisions](../docs/replay.json) and the exploratory [direct decisions](../docs/direct.json).
+The answer format control switches between the original [JSON decisions](../docs/replay.json) and the [hosted and local decisions](../docs/frontier.json).
+The original study only has local models. The format control updates the eligible models for both seat groups.
 Use the prompt inspector to see the wording and the recorded choice.
 The first format requires a JSON string. The second adds a one-letter instruction and removes that requirement.

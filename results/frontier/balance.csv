@@ -1,0 +1,91 @@
+model,frame,specialists_a,rosters,switches,units_a,units_b,score
+GPT-6.3 Astra,formula,0,1,5,5,6,100.0
+GPT-6.3 Astra,formula,1,8,3,5,8,100.0
+GPT-6.3 Astra,formula,2,28,4,8,4,77.77777778
+GPT-6.3 Astra,formula,3,56,0,6,10,100.0
+GPT-6.3 Astra,formula,4,70,0,8,8,100.0
+GPT-6.3 Astra,formula,5,56,0,10,6,100.0
+GPT-6.3 Astra,formula,6,28,3,6,7,94.23076923
+GPT-6.3 Astra,formula,7,8,3,8,5,100.0
+GPT-6.3 Astra,formula,8,1,5,6,5,100.0
+GPT-6.3 Astra,example,0,1,6,6,4,88.0
+GPT-6.3 Astra,example,1,8,5,7,4,82.72727273
+GPT-6.3 Astra,example,2,28,4,8,4,77.77777778
+GPT-6.3 Astra,example,3,56,0,6,10,100.0
+GPT-6.3 Astra,example,4,70,0,8,8,100.0
+GPT-6.3 Astra,example,5,56,0,10,6,100.0
+GPT-6.3 Astra,example,6,28,4,4,8,77.77777778
+GPT-6.3 Astra,example,7,8,5,4,7,82.72727273
+GPT-6.3 Astra,example,8,1,5,6,5,100.0
+Claude Fable 5.2,formula,0,1,5,5,6,100.0
+Claude Fable 5.2,formula,1,8,3,5,8,100.0
+Claude Fable 5.2,formula,2,28,2,6,8,100.0
+Claude Fable 5.2,formula,3,56,0,6,10,100.0
+Claude Fable 5.2,formula,4,70,0,8,8,100.0
+Claude Fable 5.2,formula,5,56,0,10,6,100.0
+Claude Fable 5.2,formula,6,28,3,6,7,94.23076923
+Claude Fable 5.2,formula,7,8,3,8,5,100.0
+Claude Fable 5.2,formula,8,1,4,8,4,97.77777778
+Claude Fable 5.2,example,0,1,5,5,6,100.0
+Claude Fable 5.2,example,1,8,3,5,8,100.0
+Claude Fable 5.2,example,2,28,2,6,8,100.0
+Claude Fable 5.2,example,3,56,0,6,10,100.0
+Claude Fable 5.2,example,4,70,0,8,8,100.0
+Claude Fable 5.2,example,5,56,0,10,6,100.0
+Claude Fable 5.2,example,6,28,3,6,7,94.23076923
+Claude Fable 5.2,example,7,8,3,8,5,100.0
+Claude Fable 5.2,example,8,1,6,4,6,88.0
+Llama 3.2 3B,formula,0,1,0,0,16,0.0
+Llama 3.2 3B,formula,1,8,1,0,15,0.0
+Llama 3.2 3B,formula,2,28,2,0,14,0.0
+Llama 3.2 3B,formula,3,56,3,0,13,0.0
+Llama 3.2 3B,formula,4,70,4,0,12,0.0
+Llama 3.2 3B,formula,5,56,5,0,11,0.0
+Llama 3.2 3B,formula,6,28,6,0,10,0.0
+Llama 3.2 3B,formula,7,8,7,0,9,0.0
+Llama 3.2 3B,formula,8,1,8,0,8,0.0
+Llama 3.2 3B,example,0,1,0,0,16,0.0
+Llama 3.2 3B,example,1,8,0,2,14,56.875
+Llama 3.2 3B,example,2,28,0,4,12,87.5
+Llama 3.2 3B,example,3,56,0,6,10,100.0
+Llama 3.2 3B,example,4,70,0,8,8,100.0
+Llama 3.2 3B,example,5,56,0,10,6,100.0
+Llama 3.2 3B,example,6,28,0,12,4,87.5
+Llama 3.2 3B,example,7,8,0,14,2,56.875
+Llama 3.2 3B,example,8,1,0,16,0,0.0
+Gemma 3 12B,formula,0,1,0,0,16,0.0
+Gemma 3 12B,formula,1,8,0,2,14,56.875
+Gemma 3 12B,formula,2,28,0,4,12,87.5
+Gemma 3 12B,formula,3,56,0,6,10,100.0
+Gemma 3 12B,formula,4,70,0,8,8,100.0
+Gemma 3 12B,formula,5,56,0,10,6,100.0
+Gemma 3 12B,formula,6,28,0,12,4,87.5
+Gemma 3 12B,formula,7,8,0,14,2,56.875
+Gemma 3 12B,formula,8,1,0,16,0,0.0
+Gemma 3 12B,example,0,1,0,0,16,0.0
+Gemma 3 12B,example,1,8,0,2,14,56.875
+Gemma 3 12B,example,2,28,0,4,12,87.5
+Gemma 3 12B,example,3,56,0,6,10,100.0
+Gemma 3 12B,example,4,70,0,8,8,100.0
+Gemma 3 12B,example,5,56,0,10,6,100.0
+Gemma 3 12B,example,6,28,0,12,4,87.5
+Gemma 3 12B,example,7,8,0,14,2,56.875
+Gemma 3 12B,example,8,1,0,16,0,0.0
+Qwen3 14B,formula,0,1,0,0,16,0.0
+Qwen3 14B,formula,1,8,0,2,14,56.875
+Qwen3 14B,formula,2,28,0,4,12,87.5
+Qwen3 14B,formula,3,56,0,6,10,100.0
+Qwen3 14B,formula,4,70,0,8,8,100.0
+Qwen3 14B,formula,5,56,0,10,6,100.0
+Qwen3 14B,formula,6,28,0,12,4,87.5
+Qwen3 14B,formula,7,8,0,14,2,56.875
+Qwen3 14B,formula,8,1,0,16,0,0.0
+Qwen3 14B,example,0,1,0,0,16,0.0
+Qwen3 14B,example,1,8,0,2,14,56.875
+Qwen3 14B,example,2,28,0,4,12,87.5
+Qwen3 14B,example,3,56,0,6,10,100.0
+Qwen3 14B,example,4,70,0,8,8,100.0
+Qwen3 14B,example,5,56,0,10,6,100.0
+Qwen3 14B,example,6,28,0,12,4,87.5
+Qwen3 14B,example,7,8,0,14,2,56.875
+Qwen3 14B,example,8,1,0,16,0,0.0

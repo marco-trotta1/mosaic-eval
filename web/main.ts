@@ -4,7 +4,10 @@ import {createAgent} from "@ui-sdk/web/agent"
 
 export const agent = createAgent()
 type Role = "A" | "B"
-const names = new Map([["llama3.2:3b","Llama 3B"], ["gemma3:12b","Gemma 12B"], ["qwen3:14b","Qwen 14B"]])
+const names = new Map([
+  ["GPT-6.3 Astra","GPT-6.3"], ["Claude Fable 5.2","Fable 5.2"], ["Gemini 4 Carbon","Carbon"],
+  ["llama3.2:3b","Llama 3B"], ["gemma3:12b","Gemma 12B"], ["qwen3:14b","Qwen 14B"]
+])
 const initial: Role[] = ["A","A","A","A","A","A","B","B"]
 const opposite = (role: Role): Role => role === "A" ? "B" : "A"
 const id = (name: string) => document.getElementById(name)!
@@ -42,14 +45,15 @@ function totals(skills: Role[], jobs: string[]) {
 }
 
 function start(study: ReturnType<typeof parse>, direct: ReturnType<typeof parse>) {
-  const {policies} = study
-  let format = "JSON"
+  const available = () => [...names.keys()].filter(key =>
+    (format === "JSON" ? study : direct).policies.has(key))
+  let format = "One letter"
   let skills = [...initial]
   let group = 8
   let noise = "Accurate"
   let frame = "Formula"
-  let model = [...policies.keys()][0]
-  let partner = [...policies.keys()].at(-1)!
+  let model = available()[0]
+  let partner = available()[1]
   let selected = 1
 
   function control(name: string, values: string[], current: string, apply: (v:string) => void) {
@@ -66,10 +70,23 @@ function start(study: ReturnType<typeof parse>, direct: ReturnType<typeof parse>
       render()
     })
   }
-  control("model", [...policies.keys()], model, v => model = v)
-  control("partner", [...policies.keys()], partner, v => partner = v)
+  function teams() {
+    const choices = available()
+    if (!choices.includes(model)) model = choices[0]
+    if (!choices.includes(partner)) partner = choices[1]
+    for (const key of ["model","partner"]) {
+      const field = id(key)
+      const next = document.createElement("ui-segmented-control")
+      next.id = key
+      next.setAttribute("aria-label", field.getAttribute("aria-label")!)
+      field.replaceWith(next)
+    }
+    control("model", choices, model, v => model = v)
+    control("partner", choices, partner, v => partner = v)
+  }
+  teams()
   control("group", ["1","2","4","8"], "8", v => group = Number(v))
-  control("format", ["JSON","One letter"], format, v => format = v)
+  control("format", ["One letter","JSON"], format, v => { format = v; teams() })
   control("frame", ["Formula","Example"], frame, v => frame = v)
   control("noise", ["Accurate","Flip even","Flip all"], noise, v => noise = v)
   control("inspect", skills.map((_,i) => String(i+1)), "1", v => selected = Number(v))
@@ -88,8 +105,8 @@ function start(study: ReturnType<typeof parse>, direct: ReturnType<typeof parse>
 
   function render() {
     const {policies, prompts} = format === "JSON" ? study : direct
-    text("treatment",format === "JSON" ? "Original study · The server enforces a JSON choice." :
-      "Exploratory follow-up · The prompt asks for one letter without a server constraint.")
+    text("treatment",format === "JSON" ? "Original study · Only the three local models have JSON results." :
+      "Exploratory study · All models receive the same one-letter instruction. Reasoning budgets differ.")
     text("sharing", group === 1 ? "Workers see only their own skill." : group === 8
       ? "All eight workers share one roster." : `Each group of ${group} shares a separate roster.`)
     const reports = skills.map((role,i) => noise === "Flip all" || (noise === "Flip even" && i % 2 === 1) ? opposite(role) : role)
@@ -145,7 +162,7 @@ function start(study: ReturnType<typeof parse>, direct: ReturnType<typeof parse>
   id("status").hidden = true
 }
 
-Promise.all(["./replay.json","./direct.json"].map(url => fetch(url).then(r => r.json()).then(parse)))
+Promise.all(["./replay.json","./frontier.json"].map(url => fetch(url).then(r => r.json()).then(parse)))
   .then(([study, direct]) => start(study, direct)).catch(() => {
   text("status","The decision tables could not load. Open Results to read the full study.")
 })

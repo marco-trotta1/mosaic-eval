@@ -12,6 +12,17 @@ try {
     page.on("pageerror", error => errors.push(error.message))
     await page.goto(process.argv[2] || "http://127.0.0.1:8743/")
     await page.locator("#percent").waitFor({timeout:10000})
+    await page.getByRole("radiogroup",{name:"Odd seats"}).getByRole("radio",{name:"GPT-6.3"}).waitFor()
+    assert.match(await page.locator("#reply").textContent(), /GPT-6.3 Astra/)
+    assert.match(await page.locator("#treatment").textContent(), /budgets differ/)
+    await page.getByRole("radio",{name:"JSON"}).click()
+    assert.equal(await page.getByRole("radio",{name:"Fable 5.2"}).count(),0)
+    assert.equal(await page.locator(".compare").count(),3)
+    await page.getByRole("radio",{name:"One letter"}).click()
+    assert.ok(await page.locator(".compare").count() >= 5)
+    for (const [name, label] of [["Odd seats","GPT-6.3"],["Even seats","Fable 5.2"]]) {
+      await page.getByRole("radiogroup",{name}).getByRole("radio",{name:label}).click()
+    }
     const colors = await page.evaluate(() => {
       function light(color) {
         const [r,g,b] = color.match(/\d+/g).slice(0,3).map(Number).map(x => x / 255)
@@ -63,7 +74,6 @@ try {
       await page.getByRole("radiogroup",{name}).getByRole("radio",{name:"Llama 3B"}).click()
     }
     assert.equal(await page.locator("#percent").textContent(),await page.locator(".compare").filter({hasText:"Llama 3B"}).locator("strong").textContent())
-    await page.getByRole("radio",{name:"One letter"}).click()
     assert.match(await page.locator("#prompt").textContent(), /Reply with only one letter/)
     assert.match(await page.locator("#treatment").textContent(), /Exploratory/)
     await page.getByRole("radio",{name:"JSON"}).click()

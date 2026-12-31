@@ -2,10 +2,41 @@
 
 **Does a model produce more useful work when it can hear its peers?**
 
-[Replay eight workers](https://marco-trotta1.github.io/mosaic-eval/) · [Pilot results](results/report.md) · [Replication](results/confirmation/report.md) · [Factory results](results/factory/report.md) · [Run the evaluation](#run-a-local-model)
+[Hosted and local results](results/frontier/report.md) · [Replay eight workers](https://marco-trotta1.github.io/mosaic-eval/) · [Pilot results](results/report.md) · [Replication](results/confirmation/report.md) · [Factory results](results/factory/report.md) · [Run the evaluation](#run-a-local-model)
 
 Mosaic measures teams of 1, 2, 4, and 8 copies of one language model. Factory also tests mixtures of two models.
 It compares their decisions with peer messages visible, hidden, or replaced by correct reports or a feasible plan.
+
+## Hosted and local models · Factory
+
+**Claude Fable 5.2 produced more with accurate reports. GPT-6.3 Astra lost more when the reports were random.**
+Both teams scored 93.79% of optimal output in isolation.
+Accurate reports raised Claude’s output by 5.55 percentage points and Astra’s by 1.69 points.
+Random reports cost Astra 14.04 points relative to isolation. They cost Claude 7.96 points.
+A larger gap between accurate and random reports can reflect greater sensitivity to bad information.
+
+| Model | Accurate % | Random % | Isolated % | Accurate minus random (pp) | Gain over isolation (pp) | p50 ms | USD |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| [GPT-6.3 Astra](results/frontier/astra.jsonl) | 95.48 | 79.74 | 93.79 | +15.73 | +1.69 | 6,871 | 9.35 |
+| [Claude Fable 5.2](results/frontier/fable.jsonl) | 99.34 | 85.83 | 93.79 | +13.51 | +5.55 | 8,172 | 6.46 |
+| [Llama 3.2 3B](results/factory/instruction/report.md) | 46.89 | 46.89 | 46.89 | 0.00 | 0.00 | 105 | 0 |
+| [Gemma 3 12B](results/factory/instruction/report.md) | 93.79 | 93.79 | 93.79 | 0.00 | 0.00 | 732 | 0 |
+| [Qwen3 14B](results/factory/instruction/report.md) | 93.79 | 93.79 | 93.79 | 0.00 | 0.00 | 708 | 0 |
+| Always choose the specialty | 93.79 | 93.79 | 93.79 | 0.00 | 0.00 | | |
+
+Each model answers the same 200 one-letter prompts. The scorer reuses those choices across all 256 rosters and two prompt frames.
+The finite means have no roster sampling error for these decisions. Each hosted model also answers 40 repeat prompts.
+See the [repeat checks and mixed teams](results/frontier/report.md) and [all request costs](results/frontier/costs.csv).
+
+Hosted models use low reasoning effort through subscription clients. Their costs are list-price estimates for the 200 primary calls.
+Local models have an eight-token cap. Their API cost excludes hardware and power.
+The client settings and compute budgets differ. The [protocol](docs/frontier.md) explains how to interpret the comparison.
+
+**Google Gemini 4 Carbon remains unscored.** The Google client required sign-in and the gateway rejected the access check.
+
+![Share of optimal Factory output by model and roster composition](results/frontier/balance.png)
+
+## Three games with peer messages
 
 **Gemma followed a supplied plan more reliably than it formed one.** On 32 new rosters, a supplied plan raised Gemma's score from 40.23% to 88.67%.
 The planner knew every worker's options. [See all 32 comparisons](results/confirmation/report.md).
@@ -116,6 +147,10 @@ The original fixed choices depend on the interface. They do not establish a gene
 
 The replay lets you switch between the original and exploratory formats on the same roster.
 
+## Run a hosted model
+
+Use the [client instructions](docs/frontier.md#reproduction) for OpenAI, Anthropic or Google. Review the account limits before making requests.
+
 ## Run a local model
 
 Use Python 3.13.5 to match the pilot. Start Ollama and install the model you want to test.
@@ -148,7 +183,7 @@ The [data guide](docs/data.md) explains the raw logs and the generated tables.
 ## Verify the release offline
 
 Use Python 3.13.5 and the dependencies above. No model server is necessary for replay.
-The release contains 9,289 physical model requests. This total excludes setup checks and includes the response experiments.
+The original local release contains 9,289 physical model requests. This total excludes setup checks and includes the response experiments.
 It counts neither cached prompt reuse nor calculated roster outcomes as additional requests.
 
 ```sh

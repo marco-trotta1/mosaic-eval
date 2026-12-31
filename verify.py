@@ -6,6 +6,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 
 from factory.report import build
+from frontier.report import build as hosted
 from factory.response import build as sensitivity
 from factory.probe import report as probe
 from mosaic.report import report
@@ -33,11 +34,13 @@ def verify(*, figures: bool):
         sensitivity(logs=[RESULTS / "factory/instruction" / name for name in MODELS],
                     out=dst / "factory/instruction", web=dst / "direct.json")
         confirmation(RESULTS / "confirmation/gemma.jsonl", out=dst / "confirmation")
+        hosted(logs=[RESULTS / "frontier" / name for name in ("astra.jsonl", "fable.jsonl")],
+               out=dst / "frontier", web=dst / "frontier.json")
         for output in sorted(dst.rglob("*")):
             if output.is_dir() or (output.suffix == ".png" and not figures):
                 continue
             saved = RESULTS / output.relative_to(dst)
-            if output.name in {"replay.json", "direct.json"}:
+            if output.name in {"replay.json", "direct.json", "frontier.json"}:
                 saved = Path("docs") / output.name
             if saved.read_bytes() != output.read_bytes():
                 raise ValueError(f"The regenerated file differs from {saved}.")

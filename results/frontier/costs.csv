@@ -1,0 +1,10 @@
+model,phase,requests,invalid,input_tokens,output_tokens,p50_ms,p95_ms,usd,basis
+GPT-6.3 Astra,control,1,0,6583,5,4787.43,4787.43,0.052864,estimated list
+GPT-6.3 Astra,factory,200,0,1344824,8721,6870.78,48671.27,9.349582,estimated list
+GPT-6.3 Astra,repeat,40,0,268969,1666,9818.0,30743.09,1.850674,estimated list
+Claude Fable 5.2,control,1,0,622,3,2624.74,2624.74,0.010056,list
+Claude Fable 5.2,factory,200,5,164733,95797,8172.0,19852.99,6.464408,list
+Claude Fable 5.2,repeat,40,0,32951,17584,7645.54,16267.74,1.229936,list
+Llama 3.2 3B,factory,200,3,34200,403,104.73,167.5,0,local API
+Gemma 3 12B,factory,200,0,31400,452,732.44,1088.48,0,local API
+Qwen3 14B,factory,200,0,32500,400,708.14,771.09,0,local API
