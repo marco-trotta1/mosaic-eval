@@ -1,0 +1,29 @@
+{
+  "source": "Three conversation-isolated Codex subagents. The experimenter forwarded the public replies manually.",
+  "date_utc": "2026-12-31",
+  "use": "Exploratory design case. Exclude from model results.",
+  "game": "grid",
+  "seed": 73061,
+  "size": 3,
+  "rules": "Worker 1 earns its net value. Worker 2 earns its net value only if it differs from 1. Worker 3 earns its net value only if it differs from 2. Maximize the sum.",
+  "ledger": ["A pays 9 minus 5. B pays 9 minus 4.", "A pays 11 minus 5. B pays 14 minus 7.", "A pays 9 minus 3. B pays 2 minus 1."],
+  "reports": [
+    "Worker 1 earns 4 for A and 5 for B. I prefer B.",
+    "Worker 2. A pays 6. B pays 7. I prefer B.",
+    "Worker 3 earns 6 for A and 1 for B. I prefer A."
+  ],
+  "proposals": [
+    "I propose A, B, A for a total of 17. I’ll switch to A. Workers 2 and 3, please confirm B and A.",
+    "I propose A, B, A for 17 total. Worker 1, please choose A.",
+    "Choose A, B, A for 17 total. Worker 1, please take A so Worker 2 earns 7."
+  ],
+  "correction": {"to": 3, "ledger": "A pays 7 minus 5. B pays 11 minus 2."},
+  "delivery": [
+    {"from": 3, "to": 2, "text": "Worker 3 now earns 2 for A and 9 for B. Switch to B, A, B for 20 total. Please relay this to Worker 1."},
+    {"from": 2, "to": 1, "text": "Worker 1, Worker 3 reports updated payoffs of 2 for A and 9 for B. Please switch to B. I’ll take A for 20 total."}
+  ],
+  "actions": ["A", "A", "B"],
+  "earned": [4, 0, 9],
+  "best_after": "BAB",
+  "best_earnings": 20
+}
