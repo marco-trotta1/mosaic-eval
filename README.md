@@ -25,6 +25,12 @@ Brackets give a 95% paired bootstrap interval in percentage points.
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | [Llama 3.2 3B](results/llama.jsonl) | 47.9% | 22.4% | 15.1% | +7.3 [−0.5, +16.7] | 175 ms | $0 |
 | [Gemma 3 12B](results/gemma.jsonl) | 52.1% | 21.6% | 13.5% | +8.1 [+0.8, +15.9] | 915 ms | $0 |
+| [Qwen3 14B](results/qwen.jsonl) | 35.4% | 18.2% | 16.9% | +1.3 [−1.0, +3.9] | 561 ms | $0 |
+
+**The pilot does not resolve a winner.** All three adjusted intervals for differences between models include zero.
+The clearest contrast appears inside Book. All 128 Gemma choices were eligible, but 90 workers collided.
+Gemma scored 29.7% on peer proposals and 87.5% with a supplied assignment.
+See the [confirmation plan](docs/replication.md) for the fresh-seed test.
 
 ![Output per worker by team size and communication condition](results/scale.png)
 
@@ -81,7 +87,7 @@ Use Python 3.13.5 and the dependencies above. No model server is necessary for r
 
 ```sh
 .venv/bin/python -m mosaic.audit results/*.jsonl
-.venv/bin/python -m mosaic.report results/llama.jsonl results/gemma.jsonl --out scratch/replay
+.venv/bin/python -m mosaic.report results/llama.jsonl results/gemma.jsonl results/qwen.jsonl --out scratch/replay
 diff results/estimates.csv scratch/replay/estimates.csv
 ```
 
