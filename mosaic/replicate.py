@@ -96,6 +96,34 @@ def sign_test(*, wins, losses):
     return min(1, 2 * sum(comb(n, k) for k in range(min(wins, losses) + 1)) / 2**n)
 
 
+def figure(trials, out):
+    from mosaic.plots import GOLD, GRAY, GRID, INK, TEAL, Line2D, page, plt
+
+    ordered = sorted(trials, key=lambda t: (t["live_units"], t["guided_units"], t["seed"]))
+    fig, axes = page(title="What changes when Gemma gets a feasible plan?",
+                     subtitle="Book   /   Eight workers per roster   /   Each column shows the same roster under two conditions",
+                     height=5.6, columns=1)
+    ax = axes[0]
+    fig.subplots_adjust(left=.072, right=.96, bottom=.20, top=.76)
+    ax.set_xticks(range(len(ordered)), [str(r["seed"])[-2:] for r in ordered], fontsize=9)
+    ax.set_xlabel("Roster ID within the 32 new seeds", color=GRAY, labelpad=9)
+    ax.set_yticks(range(9))
+    ax.set_ylabel("Successful bookings", color=GRAY, labelpad=10)
+    ax.set_xlim(-.8, len(ordered)-.2)
+    ax.set_ylim(-.4, 8.4)
+    ax.grid(axis="y", color=GRID)
+    for i, trial_row in enumerate(ordered):
+        a, b = trial_row["live_units"], trial_row["guided_units"]
+        ax.plot([i,i], [a,b], color="#8AA5A7", lw=2)
+        ax.scatter(i, b, c=TEAL, s=100, marker="s", zorder=3)
+        ax.scatter(i, a, c=GOLD, s=49, marker="o", edgecolors="white", zorder=4)
+    fig.legend(handles=[Line2D([], [], ls="", marker=mark, color=c, label=label, markersize=9)
+                        for mark, c, label in [("o", GOLD, "Worker proposals"), ("s", TEAL, "Supplied plan")]],
+               loc="lower center", frameon=False, ncol=2, labelcolor=INK, fontsize=11)
+    fig.savefig(out / "booking.png", dpi=165)
+    plt.close(fig)
+
+
 def report(path, *, out):
     with path.open() as src:
         meta = json.loads(next(src))
@@ -132,7 +160,8 @@ def report(path, *, out):
     for label, values, unit in [("Live", live, "%"), ("Guided", guided, "%"), ("Guided minus live", gap, " pp")]:
         avg, lo, hi = interval(values, draws=draws)
         lines.append(f"| {label} | {avg:.2f}{unit} | [{lo:.2f}, {hi:.2f}]{unit} |")
-    lines += ["", f"Guidance wins on {wins} seeds, ties on {len(SEEDS)-wins-losses}, and loses on {losses}.",
+    figure(trials, out)
+    lines += ["", "![Paired bookings on every roster](booking.png)", "", f"Guidance wins on {wins} seeds, ties on {len(SEEDS)-wins-losses}, and loses on {losses}.",
               f"The two-sided exact sign test gives p = {p:.6g}. The result {result} the positive replication rule.",
               "The planner sees all private cards. This tests a supplied plan within one game and one model.", "",
               "{requests} requests · {invalid} invalid replies · {input_tokens:,} input tokens · {output_tokens:,} output tokens".format(**usage),

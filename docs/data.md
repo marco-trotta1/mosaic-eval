@@ -46,3 +46,65 @@ The doubling contrast appears with size 8. It uses the two-copy and eight-copy e
 The file `costs.csv` counts physical requests across all conditions.
 The executor sends one local request at a time. The latency quantiles describe those requests.
 Token counts use each model's own tokenizer. They do not give comparable floating-point operation counts.
+
+## Rebuild the follow-up studies
+
+Use the Python environment from the [README](../README.md). Run these commands at the repository root.
+
+```sh
+.venv/bin/python -m factory.report results/factory/llama.jsonl results/factory/gemma.jsonl results/factory/qwen.jsonl --out scratch/factory --web scratch/decisions.json
+.venv/bin/python -m mosaic.replicate results/confirmation/gemma.jsonl --out scratch/confirmation
+```
+
+Factory enumerates true rosters and report masks. The columns in `conditions.csv` specify the model, prompt, group size, and independent flip probability.
+The last two columns give the score under different roster distributions.
+The file `mixtures.csv` names each pair and lists the seats of the first model with one-based digits.
+The other four seats use the second model. The replay page uses alternating seats for mixed models.
+
+The confirmation log keeps all 24 requests per seed in order. The scorer rebuilds the exact board and checks every prompt.
+The output uses separate directories for exploratory and confirmatory data.
+
+## Collect new model replies
+
+These commands use a local Ollama server on port 11434. They make new calls and can take time.
+The confirmation requires the same Gemma weight digest and server version as the pilot.
+The format checks use the installed models from the Factory logs. Use empty output directories for those checks.
+
+```sh
+.venv/bin/python -m mosaic.replicate scratch/confirmation/gemma.jsonl --collect-port 11434
+.venv/bin/python -m factory.probe results/factory/*.jsonl --collect-port 11434 --out scratch/factory/probe
+.venv/bin/python -m factory.probe results/factory/*.jsonl --collect-port 11434 --direct --out scratch/factory/direct
+```
+
+To audit a format check, keep its logs one directory below the matching Factory logs.
+For example, use the original logs with the following command.
+
+```sh
+.venv/bin/python -m factory.probe results/factory/probe/*.jsonl --out scratch/probe-summary
+```
+
+Each format check uses the same 40 repeated states per model. The second check adds an explicit response instruction.
+Both retain the original output cap. They use the visible response text only.
+
+## Complete the exploratory response comparison
+
+The [first check](../results/factory/probe/report.md) removes the JSON constraint.
+The [second check](../results/factory/direct/report.md) also requests a one-letter reply in the prompt.
+The two checks use the same 40 views. The follow-up fills the 160 other views with the second format.
+It also tests the 40 original views with both the constraint and the explicit instruction.
+This gives 200 new calls per model. The exploratory table uses 160 of these calls and 40 from the second check.
+
+To collect this last set, use a separate directory.
+
+```sh
+.venv/bin/python -m factory.probe results/factory/*.jsonl --collect-port 11434 --direct --complete --out scratch/factory/instruction
+```
+
+To rebuild the published comparison offline, run the next command.
+
+```sh
+.venv/bin/python -m factory.response results/factory/instruction/*.jsonl --out scratch/format --web scratch/direct.json
+```
+
+The scorer expects matching file names in the Factory directory and its `direct` and `instruction` subdirectories.
+To score a new collection under `scratch/factory`, put the original model logs in that directory first.

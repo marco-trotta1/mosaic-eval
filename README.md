@@ -2,10 +2,17 @@
 
 **Does a model produce more useful work when it can hear its peers?**
 
-[Replay eight workers](https://marco-trotta1.github.io/mosaic-eval/) · [Pilot results](results/report.md) · [Factory results](results/factory/report.md) · [Run the evaluation](#run-a-local-model)
+[Replay eight workers](https://marco-trotta1.github.io/mosaic-eval/) · [Pilot results](results/report.md) · [Replication](results/confirmation/report.md) · [Factory results](results/factory/report.md) · [Run the evaluation](#run-a-local-model)
 
-Mosaic measures teams of 1, 2, 4, and 8 copies of one language model.
+Mosaic measures teams of 1, 2, 4, and 8 copies of one language model. Factory also tests mixtures of two models.
 It compares their decisions with peer messages visible, hidden, or replaced by correct reports or a feasible plan.
+
+**Gemma followed a supplied plan more reliably than it formed one.** On 32 new rosters, a supplied plan raised Gemma's score from 40.23% to 88.67%.
+The planner knew every worker's options. [See all 32 comparisons](results/confirmation/report.md).
+
+**High scores can hide zero use of peer information.** In the exploratory Factory run, Gemma and Qwen each scored 93.79% of optimal output.
+Both models chose their own specialty on every one of 200 views. Hiding peer skills cost them zero points.
+[Inspect the recorded choices](results/factory/instruction/report.md).
 
 The design follows the measurement proposal in [Organizing Intelligence, §8](https://arxiv.org/pdf/2611.05417#page=54) by Alex Imas, Andrew Koh, and Shane Legg.
 The [protocol](docs/protocol.md) defines the games, interventions, estimates, and limits.
@@ -32,7 +39,7 @@ Brackets give a 95% paired bootstrap interval in percentage points.
 **The pilot does not resolve a winner.** All three adjusted intervals for differences between models include zero.
 The clearest contrast appears inside Book. All 128 Gemma choices were eligible, but 90 workers collided.
 Gemma scored 29.7% on peer proposals and 87.5% with a supplied assignment.
-See the [confirmation plan](docs/replication.md) for the fresh-seed test.
+The [confirmation plan](https://github.com/marco-trotta1/mosaic-eval/blob/9fe8e1f2216aeb2ae4722698f8e64928425db290/docs/replication.md) fixes the follow-up test before collection.
 
 ![Output per worker by team size and communication condition](results/scale.png)
 
@@ -44,6 +51,18 @@ The guided board supplies correct reports or a feasible plan. A worker can still
 The pilot uses Ollama 0.40.22, Q4_K_M weights, and one Apple M5. Hardware and electricity costs are unknown.
 Each worker gets two calls with eight output tokens each. The token and call limits approximate a compute budget.
 The games measure one round of structured communication. They cannot establish how companies or long projects scale.
+
+## What replicated?
+
+On [32 new Book rosters](results/confirmation/report.md), Gemma scored **40.23% with peer proposals and 88.67% with a feasible plan**.
+The gain was 48.44 percentage points. The paired 95% interval was 40.62 to 55.86 points.
+Guidance won on 30 rosters, tied on two, and lost on none. The two-sided sign test gave p = 1.86 × 10⁻⁹.
+This follow-up used 768 local requests at a median of 766 ms per call and USD 0 in API charges.
+
+![All 32 live and guided booking scores](results/confirmation/booking.png)
+
+The planner saw all private options. This result measures how well one model uses a supplied plan in one game.
+It leaves open whether the model can discover that plan or coordinate over several rounds.
 
 ## Factory · the fixed workload study
 
@@ -77,9 +96,29 @@ The page reads the saved responses. It makes no model calls.
 
 ![Factory scores by visibility and report accuracy](results/factory/factory.png)
 
+## How much does the answer format matter?
+
+The original task requires a one-letter JSON string. Its eight-token cap leaves little room for reasoning.
+[Removing that constraint](results/factory/probe/report.md) produced zero scorable answers in 120 attempts.
+[Adding an explicit one-letter instruction](results/factory/direct/report.md) produced 120 scorable answers. Of these, 51 differed from the original decisions.
+These two comparisons motivated an [exploratory follow-up](results/factory/instruction/report.md).
+
+| Model | Accurate reports | Random reports | Difference (pp) | Invalid replies | p50 per call |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Llama 3.2 3B | 46.89% | 46.89% | 0.00 | 3/200 | 105 ms |
+| Gemma 3 12B | 93.79% | 93.79% | 0.00 | 0/200 | 732 ms |
+| Qwen3 14B | 93.79% | 93.79% | 0.00 | 0/200 | 708 ms |
+
+The same finite roster distribution and local API cost apply. The prompt and output format change together in this table.
+In 40 matched views per model, adding the instruction alone changed 18 Gemma decisions and 22 Qwen decisions.
+With the instruction present, restoring the JSON constraint changed none of those two models' decisions.
+The original fixed choices depend on the interface. They do not establish a general inability to coordinate.
+
+The replay lets you switch between the original and exploratory formats on the same roster.
+
 ## Run a local model
 
-Use Python 3.11 or later. Start Ollama and install the model you want to test.
+Use Python 3.13.5 to match the pilot. Start Ollama and install the model you want to test.
 The runner uses only the Python standard library. It connects to the local server.
 
 ```sh
@@ -106,15 +145,19 @@ python3 -m venv .venv
 Pass multiple log paths before `--out` to compare models on the same seeds.
 The [data guide](docs/data.md) explains the raw logs and the generated tables.
 
-## Reproduce the results offline
+## Verify the release offline
 
 Use Python 3.13.5 and the dependencies above. No model server is necessary for replay.
+The release contains 9,289 physical model requests. This total excludes setup checks and includes the response experiments.
+It counts neither cached prompt reuse nor calculated roster outcomes as additional requests.
 
 ```sh
-.venv/bin/python -m mosaic.audit results/*.jsonl
-.venv/bin/python -m mosaic.report results/llama.jsonl results/gemma.jsonl results/qwen.jsonl --out scratch/replay
-diff results/estimates.csv scratch/replay/estimates.csv
+.venv/bin/python verify.py
 ```
+
+The verifier rebuilds the reports, trial scores, cost tables, comparisons, and interactive decision tables.
+It compares each file with the published copy. Add `--figures` to compare PNG bytes on a matching platform.
+See the [data guide](docs/data.md) for the collection commands and interpretation limits.
 
 ## Citation
 

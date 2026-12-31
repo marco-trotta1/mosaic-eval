@@ -91,4 +91,6 @@ footer {border-top:1px solid var(--line);padding:24px 0 42px;color:var(--muted);
  h2 {font-size:11px}
 }
 
-@media(min-width:851px){.controls {grid-template-columns:auto auto auto;justify-content:space-between}.controls>div:nth-child(4){grid-column:1}.controls>div:last-child{grid-column:2}}
+@media(min-width:851px){.controls {grid-template-columns:auto auto auto;justify-content:space-between}.controls>div:nth-child(4){grid-column:1}.controls>div:nth-child(5){grid-column:2}}
+
+#treatment {font-weight:600;color:var(--green);margin:15px 0 0}

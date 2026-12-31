@@ -30,3 +30,7 @@ npm test -- https://marco-trotta1.github.io/mosaic-eval/
 
 The build checks TypeScript and bundles the UI SDK with the page.
 The UI SDK packages use the [Apache License 2.0](../docs/ui-sdk-LICENSE.txt).
+
+The answer format control switches between the original [JSON decisions](../docs/replay.json) and the exploratory [direct decisions](../docs/direct.json).
+Use the prompt inspector to see the wording and the recorded choice.
+The first format requires a JSON string. The second adds a one-letter instruction and removes that requirement.

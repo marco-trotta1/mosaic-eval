@@ -41,7 +41,9 @@ function totals(skills: Role[], jobs: string[]) {
   return {...units, output: 2 * units.A * units.B / Math.max(1, units.A + units.B)}
 }
 
-function start({policies, prompts}: ReturnType<typeof parse>) {
+function start(study: ReturnType<typeof parse>, direct: ReturnType<typeof parse>) {
+  const {policies} = study
+  let format = "JSON"
   let skills = [...initial]
   let group = 8
   let noise = "Accurate"
@@ -67,6 +69,7 @@ function start({policies, prompts}: ReturnType<typeof parse>) {
   control("model", [...policies.keys()], model, v => model = v)
   control("partner", [...policies.keys()], partner, v => partner = v)
   control("group", ["1","2","4","8"], "8", v => group = Number(v))
+  control("format", ["JSON","One letter"], format, v => format = v)
   control("frame", ["Formula","Example"], frame, v => frame = v)
   control("noise", ["Accurate","Flip even","Flip all"], noise, v => noise = v)
   control("inspect", skills.map((_,i) => String(i+1)), "1", v => selected = Number(v))
@@ -84,6 +87,9 @@ function start({policies, prompts}: ReturnType<typeof parse>) {
   })
 
   function render() {
+    const {policies, prompts} = format === "JSON" ? study : direct
+    text("treatment",format === "JSON" ? "Original study · The server enforces a JSON choice." :
+      "Exploratory follow-up · The prompt asks for one letter without a server constraint.")
     text("sharing", group === 1 ? "Workers see only their own skill." : group === 8
       ? "All eight workers share one roster." : `Each group of ${group} shares a separate roster.`)
     const reports = skills.map((role,i) => noise === "Flip all" || (noise === "Flip even" && i % 2 === 1) ? opposite(role) : role)
@@ -139,6 +145,7 @@ function start({policies, prompts}: ReturnType<typeof parse>) {
   id("status").hidden = true
 }
 
-fetch("./replay.json").then(r => r.json()).then(parse).then(start).catch(() => {
+Promise.all(["./replay.json","./direct.json"].map(url => fetch(url).then(r => r.json()).then(parse)))
+  .then(([study, direct]) => start(study, direct)).catch(() => {
   text("status","The decision tables could not load. Open Results to read the full study.")
 })

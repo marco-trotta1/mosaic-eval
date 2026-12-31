@@ -1,0 +1,4 @@
+model,ollama,quantization,requests,invalid,input_tokens,output_tokens,p50_ms,p95_ms,request_seconds,local_api_usd,controls,a,b,other,changed
+llama3.2:3b,0.40.22,Q4_K_M,44,1,6968,96,109.24,169.19,6.943,0,?ABB,16,24,0,11
+gemma3:12b,0.40.22,Q4_K_M,44,0,6348,105,845.71,921.23,34.6,0,AABB,22,18,0,18
+qwen3:14b,0.40.22,Q4_K_M,44,0,6593,90,734.58,771.44,28.069,0,AABB,22,18,0,22
