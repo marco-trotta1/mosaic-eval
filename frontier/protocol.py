@@ -79,7 +79,7 @@ def factory_queries():
         Query("repeat", s.prompt() + SUFFIX) for s in ordered[-N:]]
 
 
-def pilot(seed, *, model, resolve):
+def pilot(seed, *, model, resolve, parse=answer):
     """Resolve two independent waves. Reuse identical prompts across conditions."""
     worlds = [generate(task=task, seed=seed) for task in Task]
     block = f"seed-{seed}"
@@ -89,7 +89,7 @@ def pilot(seed, *, model, resolve):
     for world in worlds:
         for size in SIZES:
             messages = [resolve.rows[q.key] for q in first[world][:size]]
-            sent = "".join(answer(row, alphabet=LETTERS) for row in messages)
+            sent = "".join(parse(row, alphabet=LETTERS) for row in messages)
             guide = guidance(world, size=size)
             for channel in Channel:
                 decisions = []
@@ -101,7 +101,7 @@ def pilot(seed, *, model, resolve):
     trials = []
     for world, messages, sent, channel, decisions in plan:
         replies = [resolve.rows[q.key] for q in decisions]
-        actions = "".join(answer(row, alphabet=LETTERS) for row in replies)
+        actions = "".join(parse(row, alphabet=LETTERS) for row in replies)
         tokens = sum(r["input_tokens"] + r["output_tokens"] for r in messages + replies)
         trials.append(score(world, model=model, channel=channel, sent=sent, actions=actions, tokens=tokens))
     return trials

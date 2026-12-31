@@ -25,23 +25,31 @@ def client(version):
     return dict(endpoint="Claude Max", options=FLAGS, client_version=version, cost_basis="list")
 
 
-def completion(q):
+def completion(q, *, flags=FLAGS, structured=False):
     with TemporaryDirectory() as tmp:
         start = perf_counter()
-        proc = subprocess.run(["claude", *FLAGS, q.prompt], cwd=tmp, capture_output=True, timeout=180)
+        proc = subprocess.run(["claude", *flags, q.prompt], cwd=tmp, capture_output=True, timeout=180)
         elapsed = round((perf_counter() - start) * 1000, 3)
     if not proc.stdout:
         raise RuntimeError(f"The client stopped without a result. Exit code {proc.returncode}.")
     data = json.loads(proc.stdout, parse_float=Decimal)
     budget = data["subtype"] == "error_max_budget_usd"
-    if data["num_turns"] != 1 or (not budget and (data["is_error"] or data["subtype"] != "success")):
+    if (not structured and data["num_turns"] != 1) or (not budget and (data["is_error"] or data["subtype"] != "success")):
         raise RuntimeError(f"The request failed. Status {data['subtype']}.")
     if set(data["modelUsage"]) != {MODEL} or data["modelUsage"][MODEL]["provider"] != "firstParty":
         raise ValueError("Unexpected model or provider.")
     usage = data["usage"]
-    if any(usage.get("server_tool_use", {}).values()) or len(usage["iterations"]) != 1:
+    extra = any(usage.get("server_tool_use", {}).values()) or len(usage["iterations"]) != 1
+    if extra and not structured:
         raise ValueError("The client used tools or multiple requests.")
-    reason = "budget" if budget else {"end_turn": "stop", "max_tokens": "length", "refusal": "refusal"}[data["stop_reason"]]
+    if budget:
+        reason = "budget"
+    elif structured and (extra or data["num_turns"] > 2):
+        reason = "tool"
+    elif structured and data.get("structured_output") is not None:
+        reason = "stop"
+    else:
+        reason = {"end_turn": "stop", "max_tokens": "length", "refusal": "refusal", "tool_use": "tool"}[data["stop_reason"]]
     row = dict(block=q.block, prompt=q.prompt, raw="" if budget else data["result"], reported_model=MODEL,
                stop=reason, at=datetime.now(UTC).isoformat(), ms=elapsed,
                input_tokens=sum(usage[k] for k in ("input_tokens", "cache_read_input_tokens",
@@ -49,11 +57,14 @@ def completion(q):
                cached=usage["cache_read_input_tokens"], written=usage["cache_creation_input_tokens"],
                output_tokens=usage["output_tokens"], thinking=usage["output_tokens_details"]["thinking_tokens"],
                usd=str(data["total_cost_usd"]))
+    if structured:
+        row.update(iterations=len(usage["iterations"]), client_turns=data["num_turns"],
+                   structured=data.get("structured_output"), client_stop=data.get("stop_reason"))
     validate(row, model=MODELS["fable"])
     return row
 
 
-def collect(path, *, name, seeds, workers):
+def connect(name):
     if name == "fable":
         status = subprocess.check_output(["claude", "auth", "status", "--text"], text=True)
         if os.environ.get("ANTHROPIC_API_KEY") or os.environ.get("ANTHROPIC_AUTH_TOKEN") or "Claude Max account" not in status:
@@ -75,8 +86,11 @@ def collect(path, *, name, seeds, workers):
             raise SystemExit("Use the signed-in ChatGPT client.")
         version = subprocess.check_output(["codex", "--version"], text=True).strip()
         options, ask = astra.client(version), astra.completion
-    path.parent.mkdir(exist_ok=True, parents=True)
-    log = Log(path, name=name, client=options, create=True)
+    return options, ask
+
+
+def attach(log, *, ask, workers):
+    path = log.path
 
     def fetch(log, pending):
         with path.open("a") as dst, ThreadPoolExecutor(workers) as pool:
@@ -100,6 +114,13 @@ def collect(path, *, name, seeds, workers):
                 raise error
 
     log.fetch = fetch
+
+
+def collect(path, *, name, seeds, workers):
+    options, ask = connect(name)
+    path.parent.mkdir(exist_ok=True, parents=True)
+    log = Log(path, name=name, client=options, create=True)
+    attach(log, ask=ask, workers=workers)
     log.check_control()
     for wave in factory_queries():
         log(wave)

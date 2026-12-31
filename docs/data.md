@@ -1,5 +1,31 @@
 # Audit the data
 
+## Controlled comparison
+
+The [16-seed comparison](../results/controlled/report.md) uses the [common answer contract](controlled.md) for all five models.
+Run the following command at the repository root. It reads the released logs without network access.
+
+```sh
+python3 -m controlled.report results/controlled --out scratch/controlled-replay
+```
+
+The first line of each log identifies the client, schema, settings and seed list.
+The remaining lines give the prompt, raw answer, stop reason, time, token counts and price estimate for each completed call.
+A control checks the required format. The scorer excludes controls from scores and reports their costs separately.
+The field `thinking` gives the reported reasoning count. Local models supply no separate reasoning stream.
+Read the cost basis before adding amounts. The two hosted estimates use different sources.
+
+* `summary.csv` gives the main comparison. `estimates.csv` includes every game and team size.
+* `per-seed.csv` gives eight-worker totals. `contrasts.csv` gives ten paired tests with Holm correction.
+* `trials.csv` contains 2,880 model trials and 192 trials for the independent rule.
+* `budgets.csv` gives the scores and missing choices at all six cutoffs. `budget-gaps.csv` compares the hosted effects.
+* `budget-trials.csv` contains the 17,280 model trials across the six cutoffs. These trials reuse responses.
+* `previous.csv` compares the overlapping seeds with the earlier releases. `costs.csv` counts physical requests by phase.
+* `social/` contains the eight charts and the draft captions. The report regenerates them from the tables.
+
+The fields `sent` and `actions` in the controlled study include a question mark for each rejected response.
+The following sections describe the original local study and its follow-ups.
+
 ## Inspect a run
 
 Each JSONL log starts with the model tag, weight digest, quantization, runtime, seeds, and generation settings.

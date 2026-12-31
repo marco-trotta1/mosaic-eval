@@ -1,0 +1,16 @@
+model,phase,calls,input_tokens,output_tokens,reasoning_tokens,reasoning_nonzero,reasoning_p95,over_256,protocol_invalid,reconnects,retries,p50_ms,p95_ms,usd,basis
+GPT-6.3 Astra,primary,1939,13072014,40636,9933,809,16.0,0,0,395,0,5893.27,45289.59,81.669482,estimated list
+GPT-6.3 Astra,alternate boards,282,1905487,7999,3329,220,25.0,0,0,69,0,5753.88,43951.58,10.730986,estimated list
+GPT-6.3 Astra,controls,2,13294,30,0,0,0.0,0,0,0,0,5307.73,5680.45,0.107552,estimated list
+Claude Fable 5.2,primary,1917,2528963,125146,25139,323,80.0,7,0,0,0,2920.87,4762.23,29.022155,list
+Claude Fable 5.2,alternate boards,0,0,0,0,0,,0,0,0,0,,,0.000000,list
+Claude Fable 5.2,controls,2,2383,104,0,0,0.0,0,0,0,0,3190.32,3428.11,0.042256,list
+Llama 3.2 3B,primary,2383,373159,28371,0,0,0.0,0,0,0,0,703.32,815.15,0.000000,local API
+Llama 3.2 3B,alternate boards,0,0,0,0,0,,0,0,0,0,,,0.000000,local API
+Llama 3.2 3B,controls,2,126,24,0,0,0.0,0,0,0,0,1907.89,1908.04,0.000000,local API
+Gemma 3 12B,primary,2251,346140,24842,0,0,0.0,0,0,0,0,4170.73,5622.21,0.000000,local API
+Gemma 3 12B,alternate boards,0,0,0,0,0,,0,0,0,0,,,0.000000,local API
+Gemma 3 12B,controls,2,112,23,0,0,0.0,0,0,0,0,6372.33,6403.8,0.000000,local API
+Qwen3 14B,primary,2108,323008,18658,0,0,0.0,0,0,0,0,2498.72,3103.8,0.000000,local API
+Qwen3 14B,alternate boards,0,0,0,0,0,,0,0,0,0,,,0.000000,local API
+Qwen3 14B,controls,2,122,14,0,0,0.0,0,0,0,0,7414.85,7417.24,0.000000,local API

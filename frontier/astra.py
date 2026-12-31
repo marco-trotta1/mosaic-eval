@@ -24,12 +24,17 @@ def client(version):
                 client_version=version, cost_basis="estimated list")
 
 
-def completion(q):
+def completion(q, *, system=SYSTEM, schema=None):
     with TemporaryDirectory() as tmp:
         instructions = Path(tmp) / "instructions.txt"
-        instructions.write_text(SYSTEM + "\n")
+        instructions.write_text(system + "\n")
+        extra = []
+        if schema is not None:
+            contract = Path(tmp) / "answer.json"
+            contract.write_text(json.dumps(schema))
+            extra = ["--output-schema", str(contract)]
         start = perf_counter()
-        proc = subprocess.run(["codex", *FLAGS, "-c", f"model_instructions_file='{instructions}'", q.prompt],
+        proc = subprocess.run(["codex", *FLAGS, *extra, "-c", f"model_instructions_file='{instructions}'", q.prompt],
                               cwd=tmp, capture_output=True, stdin=subprocess.DEVNULL, timeout=180)
         elapsed = round((perf_counter() - start) * 1000, 3)
     events = [json.loads(line) for line in proc.stdout.splitlines()]

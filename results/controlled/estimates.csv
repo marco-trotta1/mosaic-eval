@@ -1,0 +1,577 @@
+model,task,size,metric,estimate,low,high
+GPT-6.3 Astra,all,1,silent_pct,100.0,100.0,100.0
+GPT-6.3 Astra,all,1,live_pct,100.0,100.0,100.0
+GPT-6.3 Astra,all,1,units,1.0,1.0,1.0
+GPT-6.3 Astra,all,1,guided_pct,100.0,100.0,100.0
+GPT-6.3 Astra,all,1,peer_pp,0.0,0.0,0.0
+GPT-6.3 Astra,all,1,tokens_per_worker,13473.645833,13472.604167,13474.6875
+GPT-6.3 Astra,all,2,silent_pct,62.5,55.208333,69.791667
+GPT-6.3 Astra,all,2,live_pct,100.0,100.0,100.0
+GPT-6.3 Astra,all,2,units,2.0,2.0,2.0
+GPT-6.3 Astra,all,2,guided_pct,100.0,100.0,100.0
+GPT-6.3 Astra,all,2,peer_pp,37.5,30.208333,44.791667
+GPT-6.3 Astra,all,2,tokens_per_worker,13473.03125,13472.239583,13473.927083
+GPT-6.3 Astra,all,4,silent_pct,42.708333,31.25,54.6875
+GPT-6.3 Astra,all,4,live_pct,98.958333,96.875,100.0
+GPT-6.3 Astra,all,4,units,3.958333,3.875,4.0
+GPT-6.3 Astra,all,4,guided_pct,100.0,100.0,100.0
+GPT-6.3 Astra,all,4,peer_pp,56.25,44.791667,67.708333
+GPT-6.3 Astra,all,4,tokens_per_worker,13477.901042,13476.276042,13479.541667
+GPT-6.3 Astra,all,8,silent_pct,29.427083,21.354167,38.020833
+GPT-6.3 Astra,all,8,live_pct,90.625,88.020833,93.489583
+GPT-6.3 Astra,all,8,units,7.25,7.041667,7.479167
+GPT-6.3 Astra,all,8,guided_pct,100.0,100.0,100.0
+GPT-6.3 Astra,all,8,peer_pp,61.197917,53.385417,68.489583
+GPT-6.3 Astra,all,8,tokens_per_worker,13482.658854,13481.84375,13483.442708
+GPT-6.3 Astra,all,8,pp_per_doubling_2_to_8,11.848958,7.161458,16.666667
+GPT-6.3 Astra,relay,1,silent_pct,100.0,100.0,100.0
+GPT-6.3 Astra,relay,1,live_pct,100.0,100.0,100.0
+GPT-6.3 Astra,relay,1,units,1.0,1.0,1.0
+GPT-6.3 Astra,relay,1,guided_pct,100.0,100.0,100.0
+GPT-6.3 Astra,relay,1,peer_pp,0.0,0.0,0.0
+GPT-6.3 Astra,relay,1,tokens_per_worker,13479.375,13477.25,13481.875
+GPT-6.3 Astra,relay,1,report_pct,100.0,100.0,100.0
+GPT-6.3 Astra,relay,2,silent_pct,18.75,3.125,37.5
+GPT-6.3 Astra,relay,2,live_pct,100.0,100.0,100.0
+GPT-6.3 Astra,relay,2,units,2.0,2.0,2.0
+GPT-6.3 Astra,relay,2,guided_pct,100.0,100.0,100.0
+GPT-6.3 Astra,relay,2,peer_pp,81.25,62.5,96.875
+GPT-6.3 Astra,relay,2,tokens_per_worker,13478.3125,13477.25,13479.375
+GPT-6.3 Astra,relay,2,report_pct,100.0,100.0,100.0
+GPT-6.3 Astra,relay,4,silent_pct,12.5,4.6875,21.875
+GPT-6.3 Astra,relay,4,live_pct,100.0,100.0,100.0
+GPT-6.3 Astra,relay,4,units,4.0,4.0,4.0
+GPT-6.3 Astra,relay,4,guided_pct,100.0,100.0,100.0
+GPT-6.3 Astra,relay,4,peer_pp,87.5,78.125,95.3125
+GPT-6.3 Astra,relay,4,tokens_per_worker,13479.5625,13478.5,13480.6875
+GPT-6.3 Astra,relay,4,report_pct,100.0,100.0,100.0
+GPT-6.3 Astra,relay,8,silent_pct,13.28125,8.59375,18.75
+GPT-6.3 Astra,relay,8,live_pct,100.0,100.0,100.0
+GPT-6.3 Astra,relay,8,units,8.0,8.0,8.0
+GPT-6.3 Astra,relay,8,guided_pct,100.0,100.0,100.0
+GPT-6.3 Astra,relay,8,peer_pp,86.71875,81.25,91.40625
+GPT-6.3 Astra,relay,8,tokens_per_worker,13481.335938,13480.304688,13482.421875
+GPT-6.3 Astra,relay,8,report_pct,100.0,100.0,100.0
+GPT-6.3 Astra,relay,8,pp_per_doubling_2_to_8,2.734375,-3.90625,10.546875
+GPT-6.3 Astra,meet,1,silent_pct,100.0,100.0,100.0
+GPT-6.3 Astra,meet,1,live_pct,100.0,100.0,100.0
+GPT-6.3 Astra,meet,1,units,1.0,1.0,1.0
+GPT-6.3 Astra,meet,1,guided_pct,100.0,100.0,100.0
+GPT-6.3 Astra,meet,1,peer_pp,0.0,0.0,0.0
+GPT-6.3 Astra,meet,1,tokens_per_worker,13468.1875,13466.875,13469.5
+GPT-6.3 Astra,meet,1,individual_pct,100.0,100.0,100.0
+GPT-6.3 Astra,meet,1,report_pct,100.0,100.0,100.0
+GPT-6.3 Astra,meet,2,silent_pct,75.0,50.0,93.75
+GPT-6.3 Astra,meet,2,live_pct,100.0,100.0,100.0
+GPT-6.3 Astra,meet,2,units,2.0,2.0,2.0
+GPT-6.3 Astra,meet,2,guided_pct,100.0,100.0,100.0
+GPT-6.3 Astra,meet,2,peer_pp,25.0,6.25,50.0
+GPT-6.3 Astra,meet,2,tokens_per_worker,13467.3125,13466.5,13468.125
+GPT-6.3 Astra,meet,2,individual_pct,100.0,100.0,100.0
+GPT-6.3 Astra,meet,2,report_pct,100.0,100.0,100.0
+GPT-6.3 Astra,meet,4,silent_pct,43.75,18.75,68.75
+GPT-6.3 Astra,meet,4,live_pct,100.0,100.0,100.0
+GPT-6.3 Astra,meet,4,units,4.0,4.0,4.0
+GPT-6.3 Astra,meet,4,guided_pct,100.0,100.0,100.0
+GPT-6.3 Astra,meet,4,peer_pp,56.25,31.25,81.25
+GPT-6.3 Astra,meet,4,tokens_per_worker,13469.34375,13468.4375,13470.15625
+GPT-6.3 Astra,meet,4,individual_pct,100.0,100.0,100.0
+GPT-6.3 Astra,meet,4,report_pct,100.0,100.0,100.0
+GPT-6.3 Astra,meet,8,silent_pct,31.25,12.5,56.25
+GPT-6.3 Astra,meet,8,live_pct,100.0,100.0,100.0
+GPT-6.3 Astra,meet,8,units,8.0,8.0,8.0
+GPT-6.3 Astra,meet,8,guided_pct,100.0,100.0,100.0
+GPT-6.3 Astra,meet,8,peer_pp,68.75,43.75,87.5
+GPT-6.3 Astra,meet,8,tokens_per_worker,13472.25,13471.09375,13473.421875
+GPT-6.3 Astra,meet,8,individual_pct,100.0,100.0,100.0
+GPT-6.3 Astra,meet,8,report_pct,100.0,100.0,100.0
+GPT-6.3 Astra,meet,8,pp_per_doubling_2_to_8,21.875,9.375,34.375
+GPT-6.3 Astra,book,1,silent_pct,100.0,100.0,100.0
+GPT-6.3 Astra,book,1,live_pct,100.0,100.0,100.0
+GPT-6.3 Astra,book,1,units,1.0,1.0,1.0
+GPT-6.3 Astra,book,1,guided_pct,100.0,100.0,100.0
+GPT-6.3 Astra,book,1,peer_pp,0.0,0.0,0.0
+GPT-6.3 Astra,book,1,tokens_per_worker,13473.375,13470.6875,13476.3125
+GPT-6.3 Astra,book,2,silent_pct,93.75,81.25,100.0
+GPT-6.3 Astra,book,2,live_pct,100.0,100.0,100.0
+GPT-6.3 Astra,book,2,units,2.0,2.0,2.0
+GPT-6.3 Astra,book,2,guided_pct,100.0,100.0,100.0
+GPT-6.3 Astra,book,2,peer_pp,6.25,0.0,18.75
+GPT-6.3 Astra,book,2,tokens_per_worker,13473.46875,13470.905469,13476.375
+GPT-6.3 Astra,book,4,silent_pct,71.875,56.25,87.5
+GPT-6.3 Astra,book,4,live_pct,96.875,90.625,100.0
+GPT-6.3 Astra,book,4,units,3.875,3.625,4.0
+GPT-6.3 Astra,book,4,guided_pct,100.0,100.0,100.0
+GPT-6.3 Astra,book,4,peer_pp,25.0,9.375,40.625
+GPT-6.3 Astra,book,4,tokens_per_worker,13484.796875,13479.5,13490.1875
+GPT-6.3 Astra,book,8,silent_pct,43.75,37.5,50.0
+GPT-6.3 Astra,book,8,live_pct,71.875,64.0625,80.46875
+GPT-6.3 Astra,book,8,units,5.75,5.125,6.4375
+GPT-6.3 Astra,book,8,guided_pct,100.0,100.0,100.0
+GPT-6.3 Astra,book,8,peer_pp,28.125,22.65625,34.375
+GPT-6.3 Astra,book,8,tokens_per_worker,13494.390625,13491.789062,13497.008008
+GPT-6.3 Astra,book,8,pp_per_doubling_2_to_8,10.9375,2.34375,16.796875
+Claude Fable 5.2,all,1,silent_pct,100.0,100.0,100.0
+Claude Fable 5.2,all,1,live_pct,100.0,100.0,100.0
+Claude Fable 5.2,all,1,units,1.0,1.0,1.0
+Claude Fable 5.2,all,1,guided_pct,100.0,100.0,100.0
+Claude Fable 5.2,all,1,peer_pp,0.0,0.0,0.0
+Claude Fable 5.2,all,1,tokens_per_worker,2687.541667,2686.666667,2688.875
+Claude Fable 5.2,all,2,silent_pct,64.583333,58.333333,70.833333
+Claude Fable 5.2,all,2,live_pct,100.0,100.0,100.0
+Claude Fable 5.2,all,2,units,2.0,2.0,2.0
+Claude Fable 5.2,all,2,guided_pct,100.0,100.0,100.0
+Claude Fable 5.2,all,2,peer_pp,35.416667,29.166667,41.666667
+Claude Fable 5.2,all,2,tokens_per_worker,2687.708333,2686.9375,2688.572917
+Claude Fable 5.2,all,4,silent_pct,43.229167,34.375,52.083333
+Claude Fable 5.2,all,4,live_pct,96.875,94.270833,98.958333
+Claude Fable 5.2,all,4,units,3.875,3.770833,3.958333
+Claude Fable 5.2,all,4,guided_pct,100.0,100.0,100.0
+Claude Fable 5.2,all,4,peer_pp,53.645833,45.3125,61.979167
+Claude Fable 5.2,all,4,tokens_per_worker,2697.151042,2690.640495,2704.088672
+Claude Fable 5.2,all,8,silent_pct,27.604167,18.489583,36.979167
+Claude Fable 5.2,all,8,live_pct,90.364583,87.760417,93.229167
+Claude Fable 5.2,all,8,units,7.229167,7.020833,7.458333
+Claude Fable 5.2,all,8,guided_pct,100.0,100.0,100.0
+Claude Fable 5.2,all,8,peer_pp,62.760417,53.385417,71.875
+Claude Fable 5.2,all,8,tokens_per_worker,2698.908854,2695.14056,2702.810026
+Claude Fable 5.2,all,8,pp_per_doubling_2_to_8,13.671875,8.59375,19.140625
+Claude Fable 5.2,relay,1,silent_pct,100.0,100.0,100.0
+Claude Fable 5.2,relay,1,live_pct,100.0,100.0,100.0
+Claude Fable 5.2,relay,1,units,1.0,1.0,1.0
+Claude Fable 5.2,relay,1,guided_pct,100.0,100.0,100.0
+Claude Fable 5.2,relay,1,peer_pp,0.0,0.0,0.0
+Claude Fable 5.2,relay,1,tokens_per_worker,2688.375,2686.3125,2691.875
+Claude Fable 5.2,relay,1,report_pct,100.0,100.0,100.0
+Claude Fable 5.2,relay,2,silent_pct,18.75,0.0,37.5
+Claude Fable 5.2,relay,2,live_pct,100.0,100.0,100.0
+Claude Fable 5.2,relay,2,units,2.0,2.0,2.0
+Claude Fable 5.2,relay,2,guided_pct,100.0,100.0,100.0
+Claude Fable 5.2,relay,2,peer_pp,81.25,62.5,100.0
+Claude Fable 5.2,relay,2,tokens_per_worker,2689.25,2687.125,2691.625
+Claude Fable 5.2,relay,2,report_pct,100.0,100.0,100.0
+Claude Fable 5.2,relay,4,silent_pct,10.9375,3.125,20.3125
+Claude Fable 5.2,relay,4,live_pct,100.0,100.0,100.0
+Claude Fable 5.2,relay,4,units,4.0,4.0,4.0
+Claude Fable 5.2,relay,4,guided_pct,100.0,100.0,100.0
+Claude Fable 5.2,relay,4,peer_pp,89.0625,79.6875,96.875
+Claude Fable 5.2,relay,4,tokens_per_worker,2687.125,2686.75,2687.515625
+Claude Fable 5.2,relay,4,report_pct,100.0,100.0,100.0
+Claude Fable 5.2,relay,8,silent_pct,11.71875,6.25,17.1875
+Claude Fable 5.2,relay,8,live_pct,100.0,100.0,100.0
+Claude Fable 5.2,relay,8,units,8.0,8.0,8.0
+Claude Fable 5.2,relay,8,guided_pct,100.0,100.0,100.0
+Claude Fable 5.2,relay,8,peer_pp,88.28125,82.8125,93.75
+Claude Fable 5.2,relay,8,tokens_per_worker,2687.070312,2686.75,2687.382812
+Claude Fable 5.2,relay,8,report_pct,100.0,100.0,100.0
+Claude Fable 5.2,relay,8,pp_per_doubling_2_to_8,3.515625,-3.515625,11.71875
+Claude Fable 5.2,meet,1,silent_pct,100.0,100.0,100.0
+Claude Fable 5.2,meet,1,live_pct,100.0,100.0,100.0
+Claude Fable 5.2,meet,1,units,1.0,1.0,1.0
+Claude Fable 5.2,meet,1,guided_pct,100.0,100.0,100.0
+Claude Fable 5.2,meet,1,peer_pp,0.0,0.0,0.0
+Claude Fable 5.2,meet,1,tokens_per_worker,2680.5,2680.0,2680.9375
+Claude Fable 5.2,meet,1,individual_pct,100.0,100.0,100.0
+Claude Fable 5.2,meet,1,report_pct,100.0,100.0,100.0
+Claude Fable 5.2,meet,2,silent_pct,75.0,50.0,93.75
+Claude Fable 5.2,meet,2,live_pct,100.0,100.0,100.0
+Claude Fable 5.2,meet,2,units,2.0,2.0,2.0
+Claude Fable 5.2,meet,2,guided_pct,100.0,100.0,100.0
+Claude Fable 5.2,meet,2,peer_pp,25.0,6.25,50.0
+Claude Fable 5.2,meet,2,tokens_per_worker,2680.5625,2680.15625,2680.96875
+Claude Fable 5.2,meet,2,individual_pct,100.0,100.0,100.0
+Claude Fable 5.2,meet,2,report_pct,100.0,100.0,100.0
+Claude Fable 5.2,meet,4,silent_pct,43.75,18.75,68.75
+Claude Fable 5.2,meet,4,live_pct,100.0,100.0,100.0
+Claude Fable 5.2,meet,4,units,4.0,4.0,4.0
+Claude Fable 5.2,meet,4,guided_pct,100.0,100.0,100.0
+Claude Fable 5.2,meet,4,peer_pp,56.25,31.25,81.25
+Claude Fable 5.2,meet,4,tokens_per_worker,2680.359375,2680.046875,2680.671875
+Claude Fable 5.2,meet,4,individual_pct,100.0,100.0,100.0
+Claude Fable 5.2,meet,4,report_pct,100.0,100.0,100.0
+Claude Fable 5.2,meet,8,silent_pct,31.25,12.5,56.25
+Claude Fable 5.2,meet,8,live_pct,100.0,100.0,100.0
+Claude Fable 5.2,meet,8,units,8.0,8.0,8.0
+Claude Fable 5.2,meet,8,guided_pct,100.0,100.0,100.0
+Claude Fable 5.2,meet,8,peer_pp,68.75,43.75,87.5
+Claude Fable 5.2,meet,8,tokens_per_worker,2684.976562,2681.742188,2688.976758
+Claude Fable 5.2,meet,8,individual_pct,100.0,100.0,100.0
+Claude Fable 5.2,meet,8,report_pct,100.0,100.0,100.0
+Claude Fable 5.2,meet,8,pp_per_doubling_2_to_8,21.875,9.375,34.375
+Claude Fable 5.2,book,1,silent_pct,100.0,100.0,100.0
+Claude Fable 5.2,book,1,live_pct,100.0,100.0,100.0
+Claude Fable 5.2,book,1,units,1.0,1.0,1.0
+Claude Fable 5.2,book,1,guided_pct,100.0,100.0,100.0
+Claude Fable 5.2,book,1,peer_pp,0.0,0.0,0.0
+Claude Fable 5.2,book,1,tokens_per_worker,2693.75,2693.0,2694.5
+Claude Fable 5.2,book,2,silent_pct,100.0,100.0,100.0
+Claude Fable 5.2,book,2,live_pct,100.0,100.0,100.0
+Claude Fable 5.2,book,2,units,2.0,2.0,2.0
+Claude Fable 5.2,book,2,guided_pct,100.0,100.0,100.0
+Claude Fable 5.2,book,2,peer_pp,0.0,0.0,0.0
+Claude Fable 5.2,book,2,tokens_per_worker,2693.3125,2692.875,2693.65625
+Claude Fable 5.2,book,4,silent_pct,75.0,62.5,87.5
+Claude Fable 5.2,book,4,live_pct,90.625,82.8125,96.875
+Claude Fable 5.2,book,4,units,3.625,3.3125,3.875
+Claude Fable 5.2,book,4,guided_pct,100.0,100.0,100.0
+Claude Fable 5.2,book,4,peer_pp,15.625,6.25,25.0
+Claude Fable 5.2,book,4,tokens_per_worker,2723.96875,2704.296875,2744.734766
+Claude Fable 5.2,book,8,silent_pct,39.84375,28.90625,51.5625
+Claude Fable 5.2,book,8,live_pct,71.09375,63.28125,79.6875
+Claude Fable 5.2,book,8,units,5.6875,5.0625,6.375
+Claude Fable 5.2,book,8,guided_pct,100.0,100.0,100.0
+Claude Fable 5.2,book,8,peer_pp,31.25,20.3125,43.75
+Claude Fable 5.2,book,8,tokens_per_worker,2724.679688,2713.929492,2735.148633
+Claude Fable 5.2,book,8,pp_per_doubling_2_to_8,15.625,10.15625,21.875
+Llama 3.2 3B,all,1,silent_pct,45.833333,35.416667,56.25
+Llama 3.2 3B,all,1,live_pct,45.833333,35.416667,56.25
+Llama 3.2 3B,all,1,units,0.458333,0.354167,0.5625
+Llama 3.2 3B,all,1,guided_pct,54.166667,45.833333,62.5
+Llama 3.2 3B,all,1,peer_pp,0.0,0.0,0.0
+Llama 3.2 3B,all,1,tokens_per_worker,293.416667,293.270833,293.625
+Llama 3.2 3B,all,2,silent_pct,40.625,31.25,50.0
+Llama 3.2 3B,all,2,live_pct,43.75,36.458333,52.083333
+Llama 3.2 3B,all,2,units,0.875,0.729167,1.041667
+Llama 3.2 3B,all,2,guided_pct,47.916667,40.625,56.25
+Llama 3.2 3B,all,2,peer_pp,3.125,-4.166667,11.458333
+Llama 3.2 3B,all,2,tokens_per_worker,293.625,293.427083,293.84375
+Llama 3.2 3B,all,4,silent_pct,34.375,28.125,41.666667
+Llama 3.2 3B,all,4,live_pct,35.9375,28.125,44.270833
+Llama 3.2 3B,all,4,units,1.4375,1.125,1.770833
+Llama 3.2 3B,all,4,guided_pct,40.625,34.375,47.916667
+Llama 3.2 3B,all,4,peer_pp,1.5625,-5.208333,8.854167
+Llama 3.2 3B,all,4,tokens_per_worker,294.333333,294.09375,294.567708
+Llama 3.2 3B,all,8,silent_pct,19.53125,14.322917,25.520833
+Llama 3.2 3B,all,8,live_pct,23.4375,16.666667,30.989583
+Llama 3.2 3B,all,8,units,1.875,1.333333,2.479167
+Llama 3.2 3B,all,8,guided_pct,33.333333,26.041667,41.666667
+Llama 3.2 3B,all,8,peer_pp,3.90625,-0.520833,9.114583
+Llama 3.2 3B,all,8,tokens_per_worker,295.625,295.440104,295.815104
+Llama 3.2 3B,all,8,pp_per_doubling_2_to_8,0.390625,-3.645833,4.557292
+Llama 3.2 3B,relay,1,silent_pct,25.0,6.25,50.0
+Llama 3.2 3B,relay,1,live_pct,25.0,6.25,50.0
+Llama 3.2 3B,relay,1,units,0.25,0.0625,0.5
+Llama 3.2 3B,relay,1,guided_pct,31.25,12.5,56.25
+Llama 3.2 3B,relay,1,peer_pp,0.0,0.0,0.0
+Llama 3.2 3B,relay,1,tokens_per_worker,298.9375,298.8125,299.0
+Llama 3.2 3B,relay,1,report_pct,25.0,6.25,50.0
+Llama 3.2 3B,relay,2,silent_pct,15.625,6.25,28.125
+Llama 3.2 3B,relay,2,live_pct,15.625,6.25,28.125
+Llama 3.2 3B,relay,2,units,0.3125,0.125,0.5625
+Llama 3.2 3B,relay,2,guided_pct,18.75,6.25,34.375
+Llama 3.2 3B,relay,2,peer_pp,0.0,-18.75,18.75
+Llama 3.2 3B,relay,2,tokens_per_worker,299.625,299.375,299.875
+Llama 3.2 3B,relay,2,report_pct,21.875,9.375,34.375
+Llama 3.2 3B,relay,4,silent_pct,18.75,9.375,28.125
+Llama 3.2 3B,relay,4,live_pct,17.1875,6.25,29.6875
+Llama 3.2 3B,relay,4,units,0.6875,0.25,1.1875
+Llama 3.2 3B,relay,4,guided_pct,20.3125,12.5,28.125
+Llama 3.2 3B,relay,4,peer_pp,-1.5625,-15.625,12.5
+Llama 3.2 3B,relay,4,tokens_per_worker,301.21875,300.796875,301.609375
+Llama 3.2 3B,relay,4,report_pct,26.5625,17.1875,35.9375
+Llama 3.2 3B,relay,8,silent_pct,14.84375,7.8125,22.65625
+Llama 3.2 3B,relay,8,live_pct,17.1875,10.15625,25.0
+Llama 3.2 3B,relay,8,units,1.375,0.8125,2.0
+Llama 3.2 3B,relay,8,guided_pct,16.40625,11.71875,21.09375
+Llama 3.2 3B,relay,8,peer_pp,2.34375,-7.8125,12.5
+Llama 3.2 3B,relay,8,tokens_per_worker,304.132812,303.609375,304.632812
+Llama 3.2 3B,relay,8,report_pct,21.875,16.40625,27.34375
+Llama 3.2 3B,relay,8,pp_per_doubling_2_to_8,1.171875,-7.03125,9.765625
+Llama 3.2 3B,meet,1,silent_pct,31.25,12.5,56.25
+Llama 3.2 3B,meet,1,live_pct,31.25,12.5,56.25
+Llama 3.2 3B,meet,1,units,0.3125,0.125,0.5625
+Llama 3.2 3B,meet,1,guided_pct,37.5,12.5,62.5
+Llama 3.2 3B,meet,1,peer_pp,0.0,0.0,0.0
+Llama 3.2 3B,meet,1,tokens_per_worker,289.375,289.0,289.9375
+Llama 3.2 3B,meet,1,individual_pct,31.25,12.5,56.25
+Llama 3.2 3B,meet,1,report_pct,25.0,6.25,50.0
+Llama 3.2 3B,meet,2,silent_pct,18.75,0.0,37.5
+Llama 3.2 3B,meet,2,live_pct,25.0,6.25,50.0
+Llama 3.2 3B,meet,2,units,0.5,0.125,1.0
+Llama 3.2 3B,meet,2,guided_pct,25.0,6.25,50.0
+Llama 3.2 3B,meet,2,peer_pp,6.25,-12.5,25.0
+Llama 3.2 3B,meet,2,tokens_per_worker,289.5625,289.1875,290.03125
+Llama 3.2 3B,meet,2,individual_pct,25.0,6.25,50.0
+Llama 3.2 3B,meet,2,report_pct,31.25,15.625,50.0
+Llama 3.2 3B,meet,4,silent_pct,18.75,0.0,37.5
+Llama 3.2 3B,meet,4,live_pct,25.0,6.25,50.0
+Llama 3.2 3B,meet,4,units,1.0,0.25,2.0
+Llama 3.2 3B,meet,4,guided_pct,25.0,6.25,50.0
+Llama 3.2 3B,meet,4,peer_pp,6.25,-12.5,25.0
+Llama 3.2 3B,meet,4,tokens_per_worker,289.84375,289.46875,290.21875
+Llama 3.2 3B,meet,4,individual_pct,37.5,17.1875,60.9375
+Llama 3.2 3B,meet,4,report_pct,25.0,14.0625,35.9375
+Llama 3.2 3B,meet,8,silent_pct,12.5,0.0,31.25
+Llama 3.2 3B,meet,8,live_pct,18.75,0.0,37.5
+Llama 3.2 3B,meet,8,units,1.5,0.0,3.0
+Llama 3.2 3B,meet,8,guided_pct,18.75,0.0,37.5
+Llama 3.2 3B,meet,8,peer_pp,6.25,0.0,18.75
+Llama 3.2 3B,meet,8,tokens_per_worker,290.710938,290.523438,290.898438
+Llama 3.2 3B,meet,8,individual_pct,25.0,6.25,46.875
+Llama 3.2 3B,meet,8,report_pct,21.875,14.0625,30.46875
+Llama 3.2 3B,meet,8,pp_per_doubling_2_to_8,0.0,-9.375,9.375
+Llama 3.2 3B,book,1,silent_pct,81.25,62.5,100.0
+Llama 3.2 3B,book,1,live_pct,81.25,62.5,100.0
+Llama 3.2 3B,book,1,units,0.8125,0.625,1.0
+Llama 3.2 3B,book,1,guided_pct,93.75,81.25,100.0
+Llama 3.2 3B,book,1,peer_pp,0.0,0.0,0.0
+Llama 3.2 3B,book,1,tokens_per_worker,291.9375,291.8125,292.0
+Llama 3.2 3B,book,2,silent_pct,87.5,68.75,100.0
+Llama 3.2 3B,book,2,live_pct,90.625,75.0,100.0
+Llama 3.2 3B,book,2,units,1.8125,1.5,2.0
+Llama 3.2 3B,book,2,guided_pct,100.0,100.0,100.0
+Llama 3.2 3B,book,2,peer_pp,3.125,-18.75,25.0
+Llama 3.2 3B,book,2,tokens_per_worker,291.6875,291.21875,292.0
+Llama 3.2 3B,book,4,silent_pct,65.625,53.125,79.6875
+Llama 3.2 3B,book,4,live_pct,65.625,53.125,81.25
+Llama 3.2 3B,book,4,units,2.625,2.125,3.25
+Llama 3.2 3B,book,4,guided_pct,76.5625,62.5,90.625
+Llama 3.2 3B,book,4,peer_pp,0.0,-7.8125,6.25
+Llama 3.2 3B,book,4,tokens_per_worker,291.9375,291.671875,292.171875
+Llama 3.2 3B,book,8,silent_pct,31.25,24.21875,38.28125
+Llama 3.2 3B,book,8,live_pct,34.375,25.78125,42.1875
+Llama 3.2 3B,book,8,units,2.75,2.0625,3.375
+Llama 3.2 3B,book,8,guided_pct,64.84375,56.25,72.65625
+Llama 3.2 3B,book,8,peer_pp,3.125,-7.8125,11.71875
+Llama 3.2 3B,book,8,tokens_per_worker,292.03125,291.851562,292.226562
+Llama 3.2 3B,book,8,pp_per_doubling_2_to_8,0.0,-10.546875,10.9375
+Gemma 3 12B,all,1,silent_pct,79.166667,66.666667,91.666667
+Gemma 3 12B,all,1,live_pct,79.166667,66.666667,91.666667
+Gemma 3 12B,all,1,units,0.791667,0.666667,0.916667
+Gemma 3 12B,all,1,guided_pct,83.333333,72.916667,93.75
+Gemma 3 12B,all,1,peer_pp,0.0,0.0,0.0
+Gemma 3 12B,all,1,tokens_per_worker,281.25,281.125,281.333333
+Gemma 3 12B,all,2,silent_pct,50.0,38.541667,61.458333
+Gemma 3 12B,all,2,live_pct,56.25,45.833333,66.666667
+Gemma 3 12B,all,2,units,1.125,0.916667,1.333333
+Gemma 3 12B,all,2,guided_pct,58.333333,44.791667,70.833333
+Gemma 3 12B,all,2,peer_pp,6.25,-2.083333,14.583333
+Gemma 3 12B,all,2,tokens_per_worker,282.083333,281.979167,282.197917
+Gemma 3 12B,all,4,silent_pct,38.020833,30.208333,46.875
+Gemma 3 12B,all,4,live_pct,60.416667,48.4375,72.395833
+Gemma 3 12B,all,4,units,2.416667,1.9375,2.895833
+Gemma 3 12B,all,4,guided_pct,65.104167,57.8125,72.395833
+Gemma 3 12B,all,4,peer_pp,22.395833,11.966146,33.333333
+Gemma 3 12B,all,4,tokens_per_worker,284.447917,284.369792,284.520833
+Gemma 3 12B,all,8,silent_pct,30.729167,24.21875,38.28125
+Gemma 3 12B,all,8,live_pct,39.0625,28.90625,48.4375
+Gemma 3 12B,all,8,units,3.125,2.3125,3.875
+Gemma 3 12B,all,8,guided_pct,52.864583,44.791667,60.9375
+Gemma 3 12B,all,8,peer_pp,8.333333,-1.041667,17.96875
+Gemma 3 12B,all,8,tokens_per_worker,288.473958,288.440104,288.510417
+Gemma 3 12B,all,8,pp_per_doubling_2_to_8,1.041667,-5.46875,7.552083
+Gemma 3 12B,relay,1,silent_pct,68.75,43.75,87.5
+Gemma 3 12B,relay,1,live_pct,68.75,43.75,87.5
+Gemma 3 12B,relay,1,units,0.6875,0.4375,0.875
+Gemma 3 12B,relay,1,guided_pct,81.25,62.5,100.0
+Gemma 3 12B,relay,1,peer_pp,0.0,0.0,0.0
+Gemma 3 12B,relay,1,tokens_per_worker,290.0,290.0,290.0
+Gemma 3 12B,relay,1,report_pct,87.5,68.75,100.0
+Gemma 3 12B,relay,2,silent_pct,12.5,0.0,28.125
+Gemma 3 12B,relay,2,live_pct,25.0,9.375,43.75
+Gemma 3 12B,relay,2,units,0.5,0.1875,0.875
+Gemma 3 12B,relay,2,guided_pct,31.25,12.5,53.125
+Gemma 3 12B,relay,2,peer_pp,12.5,0.0,28.125
+Gemma 3 12B,relay,2,tokens_per_worker,290.5625,290.375,290.78125
+Gemma 3 12B,relay,2,report_pct,93.75,84.375,100.0
+Gemma 3 12B,relay,4,silent_pct,6.25,1.5625,12.5
+Gemma 3 12B,relay,4,live_pct,53.125,40.625,65.625
+Gemma 3 12B,relay,4,units,2.125,1.625,2.625
+Gemma 3 12B,relay,4,guided_pct,56.25,43.75,68.75
+Gemma 3 12B,relay,4,peer_pp,46.875,35.9375,59.375
+Gemma 3 12B,relay,4,tokens_per_worker,293.6875,293.625,293.75
+Gemma 3 12B,relay,4,report_pct,92.1875,85.9375,96.875
+Gemma 3 12B,relay,8,silent_pct,11.71875,6.25,17.1875
+Gemma 3 12B,relay,8,live_pct,33.59375,23.4375,44.53125
+Gemma 3 12B,relay,8,units,2.6875,1.875,3.5625
+Gemma 3 12B,relay,8,guided_pct,42.1875,32.8125,52.34375
+Gemma 3 12B,relay,8,peer_pp,21.875,15.625,28.90625
+Gemma 3 12B,relay,8,tokens_per_worker,297.5,297.414062,297.585938
+Gemma 3 12B,relay,8,report_pct,87.5,82.8125,92.1875
+Gemma 3 12B,relay,8,pp_per_doubling_2_to_8,4.6875,-3.515625,10.9375
+Gemma 3 12B,meet,1,silent_pct,68.75,43.75,87.5
+Gemma 3 12B,meet,1,live_pct,68.75,43.75,87.5
+Gemma 3 12B,meet,1,units,0.6875,0.4375,0.875
+Gemma 3 12B,meet,1,guided_pct,68.75,43.75,87.5
+Gemma 3 12B,meet,1,peer_pp,0.0,0.0,0.0
+Gemma 3 12B,meet,1,tokens_per_worker,277.0,277.0,277.0
+Gemma 3 12B,meet,1,individual_pct,68.75,43.75,87.5
+Gemma 3 12B,meet,1,report_pct,62.5,37.5,87.5
+Gemma 3 12B,meet,2,silent_pct,50.0,25.0,75.0
+Gemma 3 12B,meet,2,live_pct,50.0,25.0,75.0
+Gemma 3 12B,meet,2,units,1.0,0.5,1.5
+Gemma 3 12B,meet,2,guided_pct,56.25,31.25,81.25
+Gemma 3 12B,meet,2,peer_pp,0.0,-18.75,18.75
+Gemma 3 12B,meet,2,tokens_per_worker,278.0,278.0,278.0
+Gemma 3 12B,meet,2,individual_pct,65.625,46.875,84.375
+Gemma 3 12B,meet,2,report_pct,68.75,56.25,81.25
+Gemma 3 12B,meet,4,silent_pct,37.5,12.5,62.5
+Gemma 3 12B,meet,4,live_pct,56.25,31.25,81.25
+Gemma 3 12B,meet,4,units,2.25,1.25,3.25
+Gemma 3 12B,meet,4,guided_pct,56.25,31.25,81.25
+Gemma 3 12B,meet,4,peer_pp,18.75,0.0,37.5
+Gemma 3 12B,meet,4,tokens_per_worker,280.0,280.0,280.0
+Gemma 3 12B,meet,4,individual_pct,62.5,39.0625,84.375
+Gemma 3 12B,meet,4,report_pct,71.875,64.0625,79.6875
+Gemma 3 12B,meet,8,silent_pct,25.0,6.25,50.0
+Gemma 3 12B,meet,8,live_pct,50.0,25.0,75.0
+Gemma 3 12B,meet,8,units,4.0,2.0,6.0
+Gemma 3 12B,meet,8,guided_pct,43.75,18.75,68.75
+Gemma 3 12B,meet,8,peer_pp,25.0,6.25,50.0
+Gemma 3 12B,meet,8,tokens_per_worker,284.0,284.0,284.0
+Gemma 3 12B,meet,8,individual_pct,52.34375,28.125,75.78125
+Gemma 3 12B,meet,8,report_pct,75.78125,70.3125,81.25
+Gemma 3 12B,meet,8,pp_per_doubling_2_to_8,12.5,0.0,25.0
+Gemma 3 12B,book,1,silent_pct,100.0,100.0,100.0
+Gemma 3 12B,book,1,live_pct,100.0,100.0,100.0
+Gemma 3 12B,book,1,units,1.0,1.0,1.0
+Gemma 3 12B,book,1,guided_pct,100.0,100.0,100.0
+Gemma 3 12B,book,1,peer_pp,0.0,0.0,0.0
+Gemma 3 12B,book,1,tokens_per_worker,276.75,276.375,277.0
+Gemma 3 12B,book,2,silent_pct,87.5,68.75,100.0
+Gemma 3 12B,book,2,live_pct,93.75,81.25,100.0
+Gemma 3 12B,book,2,units,1.875,1.625,2.0
+Gemma 3 12B,book,2,guided_pct,87.5,68.75,100.0
+Gemma 3 12B,book,2,peer_pp,6.25,0.0,18.75
+Gemma 3 12B,book,2,tokens_per_worker,277.6875,277.4375,277.875
+Gemma 3 12B,book,4,silent_pct,70.3125,54.6875,85.9375
+Gemma 3 12B,book,4,live_pct,71.875,57.8125,85.9375
+Gemma 3 12B,book,4,units,2.875,2.3125,3.4375
+Gemma 3 12B,book,4,guided_pct,82.8125,68.75,93.75
+Gemma 3 12B,book,4,peer_pp,1.5625,-15.625,17.1875
+Gemma 3 12B,book,4,tokens_per_worker,279.65625,279.40625,279.875
+Gemma 3 12B,book,8,silent_pct,55.46875,48.4375,62.5
+Gemma 3 12B,book,8,live_pct,33.59375,22.65625,45.3125
+Gemma 3 12B,book,8,units,2.6875,1.8125,3.625
+Gemma 3 12B,book,8,guided_pct,72.65625,63.28125,82.03125
+Gemma 3 12B,book,8,peer_pp,-21.875,-35.9375,-8.59375
+Gemma 3 12B,book,8,tokens_per_worker,283.921875,283.859375,283.96875
+Gemma 3 12B,book,8,pp_per_doubling_2_to_8,-14.0625,-24.21875,-5.078125
+Qwen3 14B,all,1,silent_pct,81.25,72.916667,89.583333
+Qwen3 14B,all,1,live_pct,81.25,72.916667,89.583333
+Qwen3 14B,all,1,units,0.8125,0.729167,0.895833
+Qwen3 14B,all,1,guided_pct,81.25,72.916667,89.583333
+Qwen3 14B,all,1,peer_pp,0.0,0.0,0.0
+Qwen3 14B,all,1,tokens_per_worker,283.083333,282.770833,283.416667
+Qwen3 14B,all,2,silent_pct,51.041667,41.666667,59.375
+Qwen3 14B,all,2,live_pct,70.833333,60.416667,80.208333
+Qwen3 14B,all,2,units,1.416667,1.208333,1.604167
+Qwen3 14B,all,2,guided_pct,68.75,58.333333,79.166667
+Qwen3 14B,all,2,peer_pp,19.791667,8.333333,31.25
+Qwen3 14B,all,2,tokens_per_worker,283.114583,282.75,283.5
+Qwen3 14B,all,4,silent_pct,39.583333,30.208333,49.479167
+Qwen3 14B,all,4,live_pct,63.020833,53.125,72.916667
+Qwen3 14B,all,4,units,2.520833,2.125,2.916667
+Qwen3 14B,all,4,guided_pct,64.583333,53.645833,75.0
+Qwen3 14B,all,4,peer_pp,23.4375,14.0625,33.854167
+Qwen3 14B,all,4,tokens_per_worker,283.786458,283.5625,284.010417
+Qwen3 14B,all,8,silent_pct,27.864583,20.833333,35.9375
+Qwen3 14B,all,8,live_pct,39.84375,29.6875,50.0
+Qwen3 14B,all,8,units,3.1875,2.375,4.0
+Qwen3 14B,all,8,guided_pct,58.854167,49.21875,67.447917
+Qwen3 14B,all,8,peer_pp,11.979167,4.947917,19.791667
+Qwen3 14B,all,8,tokens_per_worker,284.700521,284.476562,284.919271
+Qwen3 14B,all,8,pp_per_doubling_2_to_8,-3.90625,-9.114583,1.432292
+Qwen3 14B,relay,1,silent_pct,62.5,37.5,87.5
+Qwen3 14B,relay,1,live_pct,62.5,37.5,87.5
+Qwen3 14B,relay,1,units,0.625,0.375,0.875
+Qwen3 14B,relay,1,guided_pct,62.5,37.5,87.5
+Qwen3 14B,relay,1,peer_pp,0.0,0.0,0.0
+Qwen3 14B,relay,1,tokens_per_worker,286.625,286.3125,286.9375
+Qwen3 14B,relay,1,report_pct,100.0,100.0,100.0
+Qwen3 14B,relay,2,silent_pct,3.125,0.0,9.375
+Qwen3 14B,relay,2,live_pct,43.75,28.125,62.5
+Qwen3 14B,relay,2,units,0.875,0.5625,1.25
+Qwen3 14B,relay,2,guided_pct,43.75,28.125,62.5
+Qwen3 14B,relay,2,peer_pp,40.625,25.0,56.25
+Qwen3 14B,relay,2,tokens_per_worker,285.34375,284.75,285.96875
+Qwen3 14B,relay,2,report_pct,100.0,100.0,100.0
+Qwen3 14B,relay,4,silent_pct,12.5,6.25,18.75
+Qwen3 14B,relay,4,live_pct,60.9375,50.0,71.875
+Qwen3 14B,relay,4,units,2.4375,2.0,2.875
+Qwen3 14B,relay,4,guided_pct,60.9375,50.0,71.875
+Qwen3 14B,relay,4,peer_pp,48.4375,35.9375,62.5
+Qwen3 14B,relay,4,tokens_per_worker,286.421875,285.875,286.9375
+Qwen3 14B,relay,4,report_pct,100.0,100.0,100.0
+Qwen3 14B,relay,8,silent_pct,8.59375,3.90625,14.0625
+Qwen3 14B,relay,8,live_pct,49.21875,41.40625,56.25
+Qwen3 14B,relay,8,units,3.9375,3.3125,4.5
+Qwen3 14B,relay,8,guided_pct,49.21875,41.40625,56.25
+Qwen3 14B,relay,8,peer_pp,40.625,33.59375,47.65625
+Qwen3 14B,relay,8,tokens_per_worker,287.445312,287.0,287.851562
+Qwen3 14B,relay,8,report_pct,100.0,100.0,100.0
+Qwen3 14B,relay,8,pp_per_doubling_2_to_8,0.0,-8.59375,8.984375
+Qwen3 14B,meet,1,silent_pct,81.25,62.5,100.0
+Qwen3 14B,meet,1,live_pct,81.25,62.5,100.0
+Qwen3 14B,meet,1,units,0.8125,0.625,1.0
+Qwen3 14B,meet,1,guided_pct,81.25,62.5,100.0
+Qwen3 14B,meet,1,peer_pp,0.0,0.0,0.0
+Qwen3 14B,meet,1,tokens_per_worker,281.25,280.5,281.9375
+Qwen3 14B,meet,1,individual_pct,81.25,62.5,100.0
+Qwen3 14B,meet,1,report_pct,87.5,68.75,100.0
+Qwen3 14B,meet,2,silent_pct,62.5,37.5,87.5
+Qwen3 14B,meet,2,live_pct,87.5,68.75,100.0
+Qwen3 14B,meet,2,units,1.75,1.375,2.0
+Qwen3 14B,meet,2,guided_pct,93.75,81.25,100.0
+Qwen3 14B,meet,2,peer_pp,25.0,6.25,50.0
+Qwen3 14B,meet,2,tokens_per_worker,281.4375,280.8125,282.09375
+Qwen3 14B,meet,2,individual_pct,90.625,75.0,100.0
+Qwen3 14B,meet,2,report_pct,78.125,65.625,90.625
+Qwen3 14B,meet,4,silent_pct,37.5,12.5,62.5
+Qwen3 14B,meet,4,live_pct,62.5,37.5,87.5
+Qwen3 14B,meet,4,units,2.5,1.5,3.5
+Qwen3 14B,meet,4,guided_pct,75.0,56.25,93.75
+Qwen3 14B,meet,4,peer_pp,25.0,6.25,43.75
+Qwen3 14B,meet,4,tokens_per_worker,282.203125,281.78125,282.59375
+Qwen3 14B,meet,4,individual_pct,73.4375,53.125,90.625
+Qwen3 14B,meet,4,report_pct,76.5625,65.625,85.9375
+Qwen3 14B,meet,8,silent_pct,25.0,6.25,50.0
+Qwen3 14B,meet,8,live_pct,50.0,25.0,75.0
+Qwen3 14B,meet,8,units,4.0,2.0,6.0
+Qwen3 14B,meet,8,guided_pct,75.0,50.0,93.75
+Qwen3 14B,meet,8,peer_pp,25.0,6.25,50.0
+Qwen3 14B,meet,8,tokens_per_worker,283.351562,282.984375,283.78125
+Qwen3 14B,meet,8,individual_pct,60.9375,38.28125,82.8125
+Qwen3 14B,meet,8,report_pct,69.53125,60.9375,77.34375
+Qwen3 14B,meet,8,pp_per_doubling_2_to_8,0.0,-9.375,9.375
+Qwen3 14B,book,1,silent_pct,100.0,100.0,100.0
+Qwen3 14B,book,1,live_pct,100.0,100.0,100.0
+Qwen3 14B,book,1,units,1.0,1.0,1.0
+Qwen3 14B,book,1,guided_pct,100.0,100.0,100.0
+Qwen3 14B,book,1,peer_pp,0.0,0.0,0.0
+Qwen3 14B,book,1,tokens_per_worker,281.375,280.6875,282.0625
+Qwen3 14B,book,2,silent_pct,87.5,68.75,100.0
+Qwen3 14B,book,2,live_pct,81.25,62.5,100.0
+Qwen3 14B,book,2,units,1.625,1.25,2.0
+Qwen3 14B,book,2,guided_pct,68.75,43.75,87.5
+Qwen3 14B,book,2,peer_pp,-6.25,-25.0,12.5
+Qwen3 14B,book,2,tokens_per_worker,282.5625,282.21875,282.90625
+Qwen3 14B,book,4,silent_pct,68.75,54.6875,82.8125
+Qwen3 14B,book,4,live_pct,65.625,50.0,81.25
+Qwen3 14B,book,4,units,2.625,2.0,3.25
+Qwen3 14B,book,4,guided_pct,57.8125,42.1875,73.4375
+Qwen3 14B,book,4,peer_pp,-3.125,-20.3125,12.5
+Qwen3 14B,book,4,tokens_per_worker,282.734375,282.375,283.046875
+Qwen3 14B,book,8,silent_pct,50.0,42.1875,57.8125
+Qwen3 14B,book,8,live_pct,20.3125,13.28125,27.34375
+Qwen3 14B,book,8,units,1.625,1.0625,2.1875
+Qwen3 14B,book,8,guided_pct,52.34375,42.96875,62.5
+Qwen3 14B,book,8,peer_pp,-29.6875,-40.625,-17.96875
+Qwen3 14B,book,8,tokens_per_worker,283.304688,282.945312,283.65625
+Qwen3 14B,book,8,pp_per_doubling_2_to_8,-11.71875,-20.703125,-0.78125
+Independent rule,all,1,silent_pct,100.0,100.0,100.0
+Independent rule,all,2,silent_pct,62.5,54.166667,70.833333
+Independent rule,all,4,silent_pct,42.708333,34.375,51.041667
+Independent rule,all,8,silent_pct,26.822917,18.229167,35.677083
+Independent rule,relay,1,silent_pct,100.0,100.0,100.0
+Independent rule,relay,2,silent_pct,18.75,0.0,37.5
+Independent rule,relay,4,silent_pct,12.5,3.125,21.875
+Independent rule,relay,8,silent_pct,12.5,7.03125,17.96875
+Independent rule,meet,1,silent_pct,100.0,100.0,100.0
+Independent rule,meet,2,silent_pct,75.0,50.0,93.75
+Independent rule,meet,4,silent_pct,43.75,18.75,68.75
+Independent rule,meet,8,silent_pct,31.25,12.5,56.25
+Independent rule,book,1,silent_pct,100.0,100.0,100.0
+Independent rule,book,2,silent_pct,93.75,81.25,100.0
+Independent rule,book,4,silent_pct,71.875,59.375,84.375
+Independent rule,book,8,silent_pct,36.71875,26.5625,46.875

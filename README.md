@@ -2,10 +2,52 @@
 
 **Does a model produce more useful work when it can hear its peers?**
 
-[Hosted and local results](results/frontier/report.md) · [Replay eight workers](https://marco-trotta1.github.io/mosaic-eval/) · [Pilot results](results/report.md) · [Replication](results/confirmation/report.md) · [Factory results](results/factory/report.md) · [Run the evaluation](#run-a-local-model)
+[16-seed results](results/controlled/report.md) · [Graphics for X](results/controlled/social/thread.md) · [Factory comparison](results/frontier/report.md) · [Replay eight workers](https://marco-trotta1.github.io/mosaic-eval/) · [Pilot results](results/report.md) · [Replication](results/confirmation/report.md) · [Factory results](results/factory/report.md) · [Run the evaluation](#run-a-local-model)
 
 Mosaic measures teams of 1, 2, 4, and 8 copies of one language model. Factory also tests mixtures of two models.
 It compares their decisions with peer messages visible, hidden, or replaced by correct reports or a feasible plan.
+
+## Sharing information · 16 paired seeds
+
+**Astra earned 348 of 384 live units. Fable earned 347.** Both teams earned 128 of 128 in Relay and another 128 in Meet.
+In Book, Astra filled 92 slots and Fable filled 91. Both filled all 128 slots with a supplied plan.
+
+The main comparison measures how much output changes when workers can see each other’s messages.
+The silent board shows only the worker’s own message. The live board shows all messages.
+The guided board gives correct reports or a feasible plan.
+
+![Eight-worker gain from sharing messages, with 95% paired intervals](results/controlled/social/01-peer-effect.png)
+
+| Model | Solo % | Silent % | Live % | Guided % | Peer effect (pp) · 95% CI | Calls | p50 ms | USD |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| [GPT-6.3 Astra](results/controlled/astra.jsonl) | 100.0 | 29.4 | 90.6 | 100.0 | +61.2 [53.4, 68.5] | 1,939 | 5,893 | 81.67 |
+| [Claude Fable 5.2](results/controlled/fable.jsonl) | 100.0 | 27.6 | 90.4 | 100.0 | +62.8 [53.4, 71.9] | 1,917 | 2,921 | 29.02 |
+| [Llama 3.2 3B](results/controlled/llama.jsonl) | 45.8 | 19.5 | 23.4 | 33.3 | +3.9 [-0.5, 9.1] | 2,383 | 703 | 0.00 |
+| [Gemma 3 12B](results/controlled/gemma.jsonl) | 79.2 | 30.7 | 39.1 | 52.9 | +8.3 [-1.0, 18.0] | 2,251 | 4,171 | 0.00 |
+| [Qwen3 14B](results/controlled/qwen.jsonl) | 81.2 | 27.9 | 39.8 | 58.9 | +12.0 [4.9, 19.8] | 2,108 | 2,499 | 0.00 |
+
+Solo uses one worker. The other conditions use eight workers on the same cards.
+The peer effect equals live output minus silent output. The 95% intervals resample the 16 seeds together across all conditions.
+The independent rule earns 103 of 384 units (26.8%) without model calls. It uses only private information.
+
+**The study does not resolve a winner between the hosted models.**
+Astra’s peer effect minus Fable’s was −1.56 percentage points (95% interval −6.25 to +2.86).
+Astra gained more on seven seeds. Fable gained more on eight. They tied on one.
+
+**The game matters.** With peer messages, Qwen earned 63 Relay units instead of 11.
+Its Book score fell from 64 to 26 units.
+[See the game estimates and intervals](results/controlled/report.md#which-tasks-explain-the-effect).
+
+All five models made fresh choices using the same one-field JSON schema.
+Both hosted models used low reasoning effort. We withheld replies above 256 reported reasoning tokens before delivery or scoring.
+The clients report counts after generation. This controls credit and information flow. Provider computation can differ.
+At 32 tokens, the estimated gap favors Astra by 8.33 points. Without a cutoff, it favors Fable by 1.30 points.
+All six [paired intervals](results/controlled/report.md#does-the-gap-depend-on-the-cutoff) for the gap include zero.
+
+Latency and USD cover primary requests at all four team sizes.
+Hosted prices estimate list rates. Actual subscription charges are unknown. Local API costs exclude hardware and power.
+
+[Full study](results/controlled/report.md) · [Protocol](docs/controlled.md) · [Paired seeds](results/controlled/per-seed.csv) · [Budget checks](results/controlled/budgets.csv) · [Download eight graphics and captions](https://github.com/marco-trotta1/mosaic-eval/releases/download/v0.3.0/mosaic-x-v0.3.0.zip)
 
 ## Hosted and local models · Factory
 
@@ -36,7 +78,7 @@ The client settings and compute budgets differ. The [protocol](docs/frontier.md)
 
 ![Share of optimal Factory output by model and roster composition](results/frontier/balance.png)
 
-## Matched pilot · Relay, Meet and Book
+## Earlier four-seed pilot · Relay, Meet and Book
 
 **Changing the answer parser reduced the live score gap from 26 units to one.**
 The strict rule requires a single letter. Astra earned 83 of 96 units and Claude earned 57.
@@ -172,11 +214,14 @@ The replay lets you switch between the original and exploratory formats on the s
 
 ## Run a hosted model
 
-Use the [client instructions](docs/frontier.md#reproduction) for OpenAI, Anthropic or Google. Review the account limits before making requests.
+Review the account limits before making requests.
+Use the [controlled protocol](docs/controlled.md#reproduce) for the 16-seed study.
+The [earlier instructions](docs/frontier.md#reproduction) cover the four-seed pilot and Factory.
 
 ## Run a local model
 
-Use Python 3.13.5 to match the pilot. Start Ollama and install the model you want to test.
+Use the [controlled protocol](docs/controlled.md#reproduce) to reproduce the five-model comparison.
+For the original pilot, use Python 3.13.5. Start Ollama and install the model you want to test.
 The runner uses only the Python standard library. It connects to the local server.
 
 ```sh
@@ -206,7 +251,10 @@ The [data guide](docs/data.md) explains the raw logs and the generated tables.
 ## Verify the release offline
 
 Use Python 3.13.5 and the dependencies above. No model server is necessary for replay.
-The hosted comparison adds 1,474 completed calls, including two controls and 80 repeat checks. It excludes the separate calibration logs.
+The controlled study includes 10,890 recorded calls. It uses 10,598 primary requests, 282 additional board requests and ten controls.
+All replies matched the schema. Seven Claude replies exceeded 256 reported reasoning tokens. Three affected eight-worker live choices.
+Together the two hosted clients recorded USD 121.57 at list rates, including additional boards and controls.
+The earlier hosted comparison contains 1,474 completed calls, including two controls and 80 repeat checks. It excludes the separate calibration logs.
 The original local release contains 9,289 physical model requests. This total excludes setup checks and includes the response experiments.
 It counts neither cached prompt reuse nor calculated roster outcomes as additional requests.
 

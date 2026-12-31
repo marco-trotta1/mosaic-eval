@@ -65,10 +65,10 @@ class Log:
         self.rows = {}
         self.used = set()
         self.fetch = None
-        self.model = MODELS[name]
-        meta = metadata(name)
+        meta = metadata(name) if name in MODELS else {}
         if client is not None:
             meta.update(client)
+        self.model = meta["model"]
         if create and not path.exists():
             with path.open("x") as dst:
                 print(json.dumps(meta), file=dst)
