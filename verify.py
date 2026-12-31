@@ -10,6 +10,7 @@ from frontier.report import build as hosted
 from factory.response import build as sensitivity
 from factory.probe import report as probe
 from mosaic.report import report
+from mosaic.tasks import SEEDS
 from mosaic.replicate import report as confirmation
 
 RESULTS = Path("results")
@@ -35,7 +36,7 @@ def verify(*, figures: bool):
                     out=dst / "factory/instruction", web=dst / "direct.json")
         confirmation(RESULTS / "confirmation/gemma.jsonl", out=dst / "confirmation")
         hosted(logs=[RESULTS / "frontier" / name for name in ("astra.jsonl", "fable.jsonl")],
-               out=dst / "frontier", web=dst / "frontier.json")
+               out=dst / "frontier", web=dst / "frontier.json", seeds=SEEDS[:4])
         for output in sorted(dst.rglob("*")):
             if output.is_dir() or (output.suffix == ".png" and not figures):
                 continue

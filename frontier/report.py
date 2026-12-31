@@ -20,7 +20,7 @@ from mosaic.plots import BLUE, GOLD, GRAY, GRID, INK, TEAL, page, plt
 from mosaic.report import estimates, fmt, write_csv
 from mosaic.run import collect
 from mosaic.tasks import SIZES, Channel, Task, generate
-from . import astra, balance, carbon, subscription
+from . import astra, balance, carbon, format_check, subscription
 from .protocol import ENDPOINT, LOCAL, MODELS, SEEDS, Query, answer, factory_queries, pilot
 from .run import Log
 
@@ -42,7 +42,7 @@ def usage(model, *, phase, calls, basis):
                 usd=round(sum(Decimal(r.get("usd", "0")) for r in calls), 6), basis=basis)
 
 
-def read(path, *, seeds):
+def read(path, *, seeds, revised=None):
     with path.open() as src:
         meta = json.loads(next(src))
     client = None
@@ -59,6 +59,8 @@ def read(path, *, seeds):
     trials = [t for seed in seeds for t in pilot(seed, model=name, resolve=log)]
     if log.used != log.rows.keys():
         raise ValueError(f"Unexpected queries in {path}. Check the seed count.")
+    if revised is not None and seeds:
+        revised[name] = format_check.rescore(trials, responses=log.rows)
     phases = {}
     for row in log.rows.values():
         q = Query(row["block"], row["prompt"])
@@ -84,7 +86,7 @@ def local_pilot(path, *, seeds):
             usage(name, phase="pilot", calls=list(matched.values()), basis="local API"))
 
 
-def pilot_report(*, trials, seeds, costs, out):
+def pilot_report(*, trials, revised, seeds, costs, out):
     models = list(dict.fromkeys(t.model for t in trials))
     for seed in seeds:
         for task in Task:
@@ -142,6 +144,22 @@ def pilot_report(*, trials, seeds, costs, out):
                 t.units for t in pair if t.channel == Channel.SILENT)
             cells.append(f"{100*difference/24:+.1f}")
         lines.append(f"| {name} | " + " | ".join(cells) + " |")
+    sensitivity = format_check.compare(trials, revised=revised)
+    write_csv(out / "format.csv", sensitivity)
+    lines += ["", "### Does formatting change the result?", "",
+              "This exploratory check follows inspection of the hosted replies. Only the final action parser changes.",
+              "Accept a single first-line letter, optionally in bold or JSON quotes. Ignore text on later lines.",
+              "Keep the original private messages and every board. Never infer a decision from an explanation.",
+              f"Each condition has {24 * len(seeds)} logical actions across all three games. The counts include cached reuse.",
+              "Invalid counts use the strict rule. Both effects compare live with silent.", "",
+              "| Model | Live invalid | Silent invalid | Guided invalid | Live strict % | Live first line % | Effect strict (pp) | Effect first line (pp) |",
+              "| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |"]
+    for r in sensitivity:
+        if r["task"] == "all":
+            lines.append("| {model} | {live_invalid} | {silent_invalid} | {guided_invalid} | "
+                         "{live_strict:.1f} | {live_first_line:.1f} | {effect_strict:+.1f} | {effect_first_line:+.1f} |".format(**r))
+    lines += ["", "The local logs contain only valid constrained actions. The check leaves those decisions unchanged.",
+              "[Format results by game](format.csv)"]
     return lines + ["", "[All estimates](estimates.csv) · [Individual trials](trials.csv)", ""]
 
 
@@ -206,9 +224,9 @@ def summarize(policies, repeats, rows):
 
 
 def build(*, logs, out, web, seeds=()):
-    policies, repeats, costs, trials = {}, {}, [], []
+    policies, repeats, costs, trials, revised = {}, {}, [], [], {}
     for path in logs:
-        name, (policy, sample), records, usage_rows = read(path, seeds=seeds)
+        name, (policy, sample), records, usage_rows = read(path, seeds=seeds, revised=revised)
         if name in policies:
             raise ValueError("Use one log per model.")
         policies[name], repeats[name] = policy, sample
@@ -304,7 +322,7 @@ def build(*, logs, out, web, seeds=()):
         lines.append(f"| {first} | {second} | {result:.2f} | {gap:+.2f} |")
     lines += ["", "[Summary](summary.csv) · [All visibility and noise conditions](conditions.csv) · [All seat assignments](mixtures.csv)", ""]
     if seeds:
-        lines.extend(pilot_report(trials=trials, seeds=seeds, costs=costs, out=out))
+        lines.extend(pilot_report(trials=trials, revised=revised, seeds=seeds, costs=costs, out=out))
     (out / "report.md").write_text("\n".join(lines))
     return summary
 

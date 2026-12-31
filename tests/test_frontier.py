@@ -171,3 +171,74 @@ class Frontier(unittest.TestCase):
             expected = next(r["accurate"] for r in summary if r["model"] == name)
             # Allow rounding of the two CSV columns to eight decimal places.
             self.assertAlmostEqual(score, expected, delta=2e-8)
+
+    def test_first_line_check_never_looks_for_a_letter_in_prose(self):
+        from frontier.format_check import first_line
+        for raw in ["**B**\nBecause A is taken.", ' "B" ', "B", "B\n\nI guessed."]:
+            self.assertEqual(first_line(dict(raw=raw, stop="stop")), "B")
+        for raw in ["A or B", "I choose B.", "A.\nB", "No guess\nB", "", "**B** because"]:
+            self.assertEqual(first_line(dict(raw=raw, stop="stop")), "?")
+        self.assertEqual(first_line(dict(raw="B", stop="length")), "?")
+
+    def test_first_line_check_keeps_original_messages_and_boards(self):
+        from frontier.format_check import rescore
+        from frontier.protocol import pilot
+
+        def respond(queries):
+            for q in queries:
+                raw = "**B**" if "Board by worker number:" in q.prompt else "**A**"
+                respond.rows[q.key] = dict(raw=raw, stop="stop", input_tokens=30, output_tokens=4)
+
+        respond.rows = {}
+        original = pilot(1101, model="test", resolve=respond)
+        modified = rescore(original, responses=respond.rows)
+        self.assertEqual([(r.sent, r.actions) for r in modified], [("?" * 8, "B" * 8)] * 9)
+        self.assertEqual({r.actions for r in original if r.size == 8}, {"?" * 8})
+
+    def test_google_login_failure_cannot_create_a_log(self):
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        with TemporaryDirectory() as tmp:
+            path = Path(tmp) / "carbon.jsonl"
+            with patch("subprocess.run", return_value=SimpleNamespace(returncode=1)):
+                with self.assertRaisesRegex(SystemExit, "Sign in"):
+                    subscription.collect(path, name="carbon", seeds=(), workers=1)
+            self.assertFalse(path.exists())
+
+    def test_published_random_scores_against_a_scalar_mask_loop(self):
+        import csv
+        from itertools import product
+        from math import fsum
+        from pathlib import Path
+        from frontier.report import LABELS
+
+        actions = json.loads(Path("docs/frontier.json").read_text())["actions"]
+        with Path("results/frontier/conditions.csv").open() as src:
+            scores = {(r["model"], r["frame"]): float(r["uniform_rosters"]) for r in csv.DictReader(src)
+                      if r["group"] == "8" and r["flip_probability"] == "0.5"}
+        # Under fair independent flips, the public reports are uniform for each true roster.
+        rosters = list(product("AB", repeat=8))
+
+        def output(roster, jobs):
+            x = sum(1 + (role == "A") for role, job in zip(roster, jobs) if job == "A")
+            y = sum(1 + (role == "B") for role, job in zip(roster, jobs) if job == "B")
+            return 2 * x * y / max(1, x+y)
+
+        ceilings = {r: max(output(r, j) for j in rosters) for r in rosters}
+        for frame in ("formula", "example"):
+            total = {name: [] for name in actions}
+            for reported in rosters:
+                views = {}
+                for i in range(8):
+                    for role in "AB":
+                        same = 1 + (reported[:i] + reported[i+1:]).count(role)
+                        rank = 1 + reported[:i].count(role)
+                        views[i, role] = f"{frame}/{role}/8/{same}/{rank}"
+                for roster in rosters:
+                    keys = [views[i, role] for i, role in enumerate(roster)]
+                    for name, table in actions.items():
+                        jobs = [table[k] for k in keys]
+                        total[name].append(100 * output(roster, jobs) / ceilings[roster])
+            for name, values in total.items():
+                # The public table stores eight decimal places.
+                self.assertAlmostEqual(fsum(values) / len(values), scores[LABELS.get(name, name), frame], delta=5.1e-9)

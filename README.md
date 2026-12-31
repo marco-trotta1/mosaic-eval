@@ -36,7 +36,30 @@ The client settings and compute budgets differ. The [protocol](docs/frontier.md)
 
 ![Share of optimal Factory output by model and roster composition](results/frontier/balance.png)
 
-## Three games with peer messages
+## Matched pilot · Relay, Meet and Book
+
+**Changing the answer parser reduced the live score gap from 26 units to one.**
+The strict rule requires a single letter. Astra earned 83 of 96 units and Claude earned 57.
+We then accepted a single letter on the first line, including bold letters. All delivered messages stayed fixed.
+Astra still earned 83 units. Claude earned 82. The teams tied on two seeds and each won one.
+
+This check uses the first four pilot seeds. The local server enforces the output format. The hosted clients do not.
+The extra parser is exploratory. Four seeds cannot establish a stable model ranking.
+
+| Model | Live % | Silent % | Peer effect (pp) · 95% interval | Calls | p50 ms | USD |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| GPT-6.3 Astra | 86.5 | 32.3 | +54.2 [35.4, 72.9] | 494 | 6,028 | 19.93 |
+| Claude Fable 5.2 | 59.4 | 16.7 | +42.7 [31.2, 59.4] | 498 | 5,054 | 6.99 |
+| Llama 3.2 3B | 21.9 | 16.7 | +5.2 [−13.5, 33.3] | 620 | 153 | 0 |
+| Gemma 3 12B | 31.2 | 19.8 | +11.5 [−8.3, 31.2] | 592 | 954 | 0 |
+| Qwen3 14B | 18.8 | 17.7 | +1.0 [−5.2, 6.2] | 576 | 533 | 0 |
+
+The table uses strict scores for eight workers. Costs cover all four team sizes and follow the Factory cost convention.
+The bootstrap resamples whole seeds. Read the [individual effects](results/frontier/report.md#peer-effects-by-seed) and the [format check](results/frontier/report.md#does-formatting-change-the-result).
+
+![Live, silent and guided output on the four matched seeds](results/frontier/messages.png)
+
+## Original local studies
 
 **Gemma followed a supplied plan more reliably than it formed one.** On 32 new rosters, a supplied plan raised Gemma's score from 40.23% to 88.67%.
 The planner knew every worker's options. [See all 32 comparisons](results/confirmation/report.md).
@@ -183,6 +206,7 @@ The [data guide](docs/data.md) explains the raw logs and the generated tables.
 ## Verify the release offline
 
 Use Python 3.13.5 and the dependencies above. No model server is necessary for replay.
+The hosted comparison adds 1,474 completed calls, including two controls and 80 repeat checks. It excludes the separate calibration logs.
 The original local release contains 9,289 physical model requests. This total excludes setup checks and includes the response experiments.
 It counts neither cached prompt reuse nor calculated roster outcomes as additional requests.
 

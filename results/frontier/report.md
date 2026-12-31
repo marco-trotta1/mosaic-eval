@@ -87,3 +87,54 @@ The difference compares the mixture with the higher score of its two homogeneous
 | Gemma 3 12B | Qwen3 14B | 93.79 | +0.00 |
 
 [Summary](summary.csv) · [All visibility and noise conditions](conditions.csv) · [All seat assignments](mixtures.csv)
+
+## Relay, Meet and Book
+
+Use the first 4 pilot seeds, 1101 through 1104, for all models.
+Each game has equal weight. Each comparison pairs the same eight workers.
+Brackets give 95% bootstrap intervals across seeds. Small samples can give misleading intervals.
+The local server requires JSON. The hosted clients use the same prompts without the constraint.
+
+![Output in the three message conditions by game](messages.png)
+
+| Model | Solo % | Live % | Silent % | Guided % | Peer effect (pp) | p50 ms | USD |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| GPT-6.3 Astra | 100.0 | 86.5 | 32.3 | 100.0 | +54.2 [35.4, 72.9] | 6028 | 19.93 |
+| Claude Fable 5.2 | 100.0 | 59.4 | 16.7 | 75.0 | +42.7 [31.2, 59.4] | 5054 | 6.99 |
+| Llama 3.2 3B | 50.0 | 21.9 | 16.7 | 31.2 | +5.2 [-13.5, 33.3] | 153 | 0.00 |
+| Gemma 3 12B | 41.7 | 31.2 | 19.8 | 52.1 | +11.5 [-8.3, 31.2] | 954 | 0.00 |
+| Qwen3 14B | 25.0 | 18.8 | 17.7 | 36.5 | +1.0 [-5.2, 6.2] | 533 | 0.00 |
+
+### Peer effects by seed
+
+Each cell gives live output minus silent output in percentage points across the three games.
+Each seed contributes 24 possible units in each condition. A missed Meet decision can cost eight units.
+
+| Model | 1101 | 1102 | 1103 | 1104 |
+| --- | ---: | ---: | ---: | ---: |
+| GPT-6.3 Astra | +66.7 | +37.5 | +33.3 | +79.2 |
+| Claude Fable 5.2 | +29.2 | +66.7 | +37.5 | +37.5 |
+| Llama 3.2 3B | -4.2 | -4.2 | +45.8 | -16.7 |
+| Gemma 3 12B | -8.3 | +25.0 | +37.5 | -8.3 |
+| Qwen3 14B | +4.2 | +8.3 | +0.0 | -8.3 |
+
+### Does formatting change the result?
+
+This exploratory check follows inspection of the hosted replies. Only the final action parser changes.
+Accept a single first-line letter, optionally in bold or JSON quotes. Ignore text on later lines.
+Keep the original private messages and every board. Never infer a decision from an explanation.
+Each condition has 96 logical actions across all three games. The counts include cached reuse.
+Invalid counts use the strict rule. Both effects compare live with silent.
+
+| Model | Live invalid | Silent invalid | Guided invalid | Live strict % | Live first line % | Effect strict (pp) | Effect first line (pp) |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| GPT-6.3 Astra | 0 | 0 | 0 | 86.5 | 86.5 | +54.2 | +54.2 |
+| Claude Fable 5.2 | 18 | 34 | 7 | 59.4 | 85.4 | +42.7 | +52.1 |
+| Llama 3.2 3B | 0 | 0 | 0 | 21.9 | 21.9 | +5.2 | +5.2 |
+| Gemma 3 12B | 0 | 0 | 0 | 31.2 | 31.2 | +11.5 | +11.5 |
+| Qwen3 14B | 0 | 0 | 0 | 18.8 | 18.8 | +1.0 | +1.0 |
+
+The local logs contain only valid constrained actions. The check leaves those decisions unchanged.
+[Format results by game](format.csv)
+
+[All estimates](estimates.csv) · [Individual trials](trials.csv)

@@ -8,7 +8,7 @@ const names = new Map([
   ["GPT-6.3 Astra","GPT-6.3"], ["Claude Fable 5.2","Fable 5.2"], ["Gemini 4 Carbon","Carbon"],
   ["llama3.2:3b","Llama 3B"], ["gemma3:12b","Gemma 12B"], ["qwen3:14b","Qwen 14B"]
 ])
-const initial: Role[] = ["A","A","A","A","A","A","B","B"]
+const initial: Role[] = ["A","A","B","B","B","B","B","B"]
 const opposite = (role: Role): Role => role === "A" ? "B" : "A"
 const id = (name: string) => document.getElementById(name)!
 const text = (name: string, value: string) => { id(name).textContent = value }

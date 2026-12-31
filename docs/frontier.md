@@ -31,6 +31,39 @@ The masks and rosters share the same worker decisions. Their means have no sampl
 The repeat check does not estimate variation across model revisions or across independent full runs.
 The local one-letter logs lack identical repeat calls. The comparison leaves those cells blank.
 
+## Worked roster
+
+The [replay](https://marco-trotta1.github.io/mosaic-eval/) starts with two A specialists and six B specialists.
+We chose this example after collection. Use the formula prompt, accurate reports and groups of eight.
+Each row uses eight copies of one model. Read the choices from seat one to seat eight.
+
+| Model | Choices | B workers who switch | A units | B units | Share of optimum |
+| --- | --- | ---: | ---: | ---: | ---: |
+| Gemma 3 12B | AABBBBBB | 0 | 4 | 12 | 87.5% |
+| Claude Fable 5.2 | AAAABBBB | 2 | 6 | 8 | 100.0% |
+| GPT-6.3 Astra | AAAABBAA | 4 | 8 | 4 | 77.8% |
+
+The best team output is 48/7 units. Switching four workers leaves too little capacity for job B.
+The default mixed team alternates models. Select the same model for both seat groups to reproduce each row.
+
+## Four matched seeds
+
+The supplementary comparison uses seeds 1101 through 1104, the first four of the original 16.
+We fixed this subset before collecting hosted responses to the three games.
+Each model plays Relay, Meet and Book at all four sizes with live, silent and guided boards.
+The runner caches exact prompt matches across boards and sizes. Costs count physical requests only.
+The scorer reconstructs the local prompt cache for the same four seeds.
+
+For each seed, divide live minus silent production by 24 possible units at eight copies.
+Average the four differences. Draw 10,000 paired bootstrap samples of four seeds with replacement using seed 8102.
+The 2.5th and 97.5th percentiles describe this small sample. Four seeds give little information about rare events.
+Use the individual seed results. Do not infer a stable ranking or compare the new means with the 16-seed local means.
+
+After observing Markdown and explanations, we added a second parser for the final actions only.
+It accepts a first line containing a single letter, including bold letters.
+The check preserves the original messages and all delivered boards. Neither hosted run uses a schema for these games.
+The local runs enforce JSON. This difference can affect both the individual actions and the final team score.
+
 ## Clients and settings
 
 The [OpenAI catalog](https://developers.openai.com/api/docs/models), [Anthropic guide](https://platform.claude.com/docs/en/about-claude/models/choosing-a-model)
@@ -58,7 +91,7 @@ It cannot isolate the effect of the model weights.
 Measure elapsed time from client launch through exit. Include client startup, network time and reconnects.
 The OpenAI collector allows seven concurrent calls. The Claude collector allows eight.
 The local measurements use serial requests. Avoid interpreting these times as a speed ranking.
-The cost table separates primary decisions, repeat checks, the A control and any pilot calls.
+The cost table separates primary decisions, repeat checks, the A control and the four-seed pilot.
 Cached tokens count toward input. Thinking tokens count toward output when the client reports them that way.
 
 Subscription prices and actual incremental charges are unknown.
@@ -103,7 +136,7 @@ python3 -m frontier.report scratch/clients/*.jsonl --out scratch/comparison
 The Google adapter requires `agy login` and access to the pinned model. It has no live validation yet.
 Set `AGY_BIN` to the executable path if necessary.
 Pass only complete logs to the report command. Specify the same seed count on each collection and report command.
-Use `--seeds 16` to include the three games on all original pilot seeds.
+Append `--seeds 4` to reproduce the published selection. Use `--seeds 16` to include all original pilot seeds.
 The runner sends private prompts first. Then it constructs live, silent and guided boards from that model’s messages.
 It reuses identical prompts across the pilot. Each Factory repeat remains a separate request.
 

@@ -3,6 +3,8 @@
 The static page opens the [one-letter comparison](../docs/frontier.json). It also keeps the [original JSON study](../docs/replay.json).
 The [Factory study](../docs/factory.md) defines how the page computes a worker's private view.
 The browser computes the optimum locally by checking all 256 assignments.
+The default example has two A specialists and six B specialists.
+We chose it after collection to illustrate excess switching. The report averages all 256 rosters.
 The report control can flip the specialties of even-numbered seats or every seat.
 Each worker sees its own true specialty. This page shows one roster and one report pattern at a time.
 
