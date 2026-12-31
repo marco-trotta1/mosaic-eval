@@ -43,7 +43,7 @@ class World:
             return self
         cards = list(self.ledgers)
         cards[self.changed] = self.original
-        return replace(self,ledgers=tuple(cards),original=None,changed=-1)
+        return replace(self, ledgers=tuple(cards), original=None, changed=-1)
 
     @property
     def key(self):
@@ -54,17 +54,26 @@ class World:
             return "You work alone. Either option earns its net value."
         match self.task:
             case Task.FREIGHT:
-                mapping = " ".join(f"{i+1}:A={a},B={b}" for i, (a, b) in enumerate(self.docks[:size]))
-                return (f"Dock assignments by worker are {mapping}. "
-                        "If two or more trucks use the same dock, all trucks at that dock earn zero.")
+                mapping = " ".join(f"{i + 1}:A={a},B={b}" for i, (a, b) in enumerate(self.docks[:size]))
+                return (
+                    f"Dock assignments by worker are {mapping}. "
+                    "If two or more trucks use the same dock, all trucks at that dock earn zero."
+                )
             case Task.GRID:
-                links = " ".join(f"{i+1}:{'same' if x == 'S' else 'different'}" for i, x in enumerate(self.links[1:size], 1))
-                return ("Worker 1 always earns its net value. Each later worker earns its net value only if "
-                        "its choice satisfies its rule relative to the previous worker's choice. "
-                        f"Otherwise it earns zero. Rules by worker are {links}.")
+                links = " ".join(
+                    f"{i + 1}:{'same' if x == 'S' else 'different'}"
+                    for i, x in enumerate(self.links[1:size], 1)
+                )
+                return (
+                    "Worker 1 always earns its net value. Each later worker earns its net value only if "
+                    "its choice satisfies its rule relative to the previous worker's choice. "
+                    f"Otherwise it earns zero. Rules by worker are {links}."
+                )
             case Task.BATCH:
-                return (f"Batch A has unlimited space. Batch B holds {min(self.quota, size-1)} workers. "
-                        "If too many choose B, every worker on B earns zero. A still pays.")
+                return (
+                    f"Batch A has unlimited space. Batch B holds {min(self.quota, size - 1)} workers. "
+                    "If too many choose B, every worker on B earns zero. A still pays."
+                )
 
 
 def plans(size):
@@ -88,16 +97,16 @@ def payout(w, choices, *, values=None):
                 rewards[i] = 0
     elif w.task == Task.GRID:
         for i in range(1, n):
-            if choices[i-1] == "?" or (choices[i-1] == choices[i]) != (w.links[i] == "S"):
+            if choices[i - 1] == "?" or (choices[i - 1] == choices[i]) != (w.links[i] == "S"):
                 rewards[i] = 0
-    elif choices.count("B") > min(w.quota, n-1):
+    elif choices.count("B") > min(w.quota, n - 1):
         rewards = [r if x == "A" else 0 for r, x in zip(rewards, choices, strict=True)]
     return tuple(rewards)
 
 
 def best(w, *, size, public=False):
     """Break exact ties in lexicographic order. The scorer accepts all optima."""
-    values = [(1, 1)]*size if public else None
+    values = [(1, 1)] * size if public else None
     return max(plans(size), key=lambda p: sum(payout(w, p, values=values)))
 
 
@@ -114,35 +123,39 @@ def generate(task: Task, *, seed: int, revision=False):
         for target in targets:
             a, b = rng.sample(range(1, 10), 2)
             fa, fb = rng.choices(range(1, 8), k=2)
-            cards.append(Ledger(a+fa, fa, b+fb, fb))
+            cards.append(Ledger(a + fa, fa, b + fb, fb))
             pair = [target, rng.choice("WXYZ".replace(target, ""))]
             rng.shuffle(pair)
             docks.append("".join(pair))
-        links = "-"+"".join(rng.choices("SD", k=3))
+        links = "-" + "".join(rng.choices("SD", k=3))
         w = World(task, seed, tuple(cards), tuple(docks), links, rng.choice((1, 2, 3)))
         totals = [sum(payout(w, p)) for p in plans(4)]
         # Exclude trivial private solutions. The threshold does not use model outcomes.
         if max(totals) - sum(payout(w, greedy(w, size=4))) >= 3 and totals.count(max(totals)) == 1:
             if not revision:
                 return w
-            new = best(w,size=4)
+            new = best(w, size=4)
             for _ in range(32):
                 i = rng.randrange(4)
-                a,b = rng.sample(range(1,10),2)
-                fa,fb = rng.choices(range(1,8),k=2)
-                case = replace(w,changed=i,original=Ledger(a+fa,fa,b+fb,fb))
+                a, b = rng.sample(range(1, 10), 2)
+                fa, fb = rng.choices(range(1, 8), k=2)
+                case = replace(w, changed=i, original=Ledger(a + fa, fa, b + fb, fb))
                 before = case.before()
-                old = best(before,size=4)
-                if old[i]==new[i] or sum(x!=y for x,y in zip(old,new,strict=True))<2:
+                old = best(before, size=4)
+                if old[i] == new[i] or sum(x != y for x, y in zip(old, new, strict=True)) < 2:
                     continue
-                if sum(payout(w,old)) > max(totals)-3:
+                if sum(payout(w, old)) > max(totals) - 3:
                     continue
-                old_scores = [sum(payout(before,p)) for p in plans(4)]
+                old_scores = [sum(payout(before, p)) for p in plans(4)]
                 if old_scores.count(max(old_scores)) == 1:
                     return case
 
 
 def suite(split):
-    offsets = {"dev": (51000, 2), "test": (62000, 36)}
+    offsets = {"dev": (51000, 2), "test": (62000, 36), "pilot": (62000, 6)}
     start, count = offsets[split]
-    return [generate(task, seed=start+1000*j+i, revision=True) for i in range(count) for j, task in enumerate(Task)]
+    return [
+        generate(task, seed=start + 1000 * j + i, revision=True)
+        for i in range(count)
+        for j, task in enumerate(Task)
+    ]
