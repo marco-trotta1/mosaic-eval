@@ -16,7 +16,9 @@ The main comparison measures how much output changes when workers can see each o
 The silent board shows only the worker’s own message. The live board shows all messages.
 The guided board gives correct reports or a feasible plan.
 
-![Eight-worker gain from sharing messages, with 95% paired intervals](results/controlled/social/01-peer-effect.png)
+![Eight-worker gain from sharing messages and median request time, with 95% paired intervals](results/figures/01-coordination.png)
+
+[Comparison table](results/figures/02-models.png) · [Team size](results/figures/03-scale.png) · [Task breakdown](results/figures/04-tasks.png) · [Reasoning cutoffs](results/figures/05-cutoffs.png)
 
 | Model | Solo % | Silent % | Live % | Guided % | Peer effect (pp) · 95% CI | Calls | p50 ms | USD |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -270,5 +272,6 @@ See the [data guide](docs/data.md) for the collection commands and interpretatio
 
 Alex Imas, Andrew Koh, and Shane Legg. [Organizing Intelligence](https://arxiv.org/abs/2611.05417). 2026. arXiv:2611.05417.
 
+The charts use [Inter](figures/fonts/README.md) under the SIL Open Font License.
 This independent benchmark uses original games. The [MIT license](LICENSE) covers our code. Model weights and the paper have separate terms.
 The [replay interface](web/README.md) bundles the UI SDK under the [Apache License 2.0](docs/ui-sdk-LICENSE.txt).
