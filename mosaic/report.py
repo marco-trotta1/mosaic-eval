@@ -5,6 +5,7 @@ import csv
 import json
 import platform
 from dataclasses import asdict
+from itertools import combinations
 from pathlib import Path
 
 import matplotlib
@@ -68,6 +69,26 @@ def estimates(trials: list[Trial], *, seeds: list[int]):
     return stats
 
 
+def compare(trials, *, seeds, models):
+    pairs = list(combinations(models, 2))
+    if not pairs:
+        return []
+    draws = np.random.default_rng(8102).integers(len(seeds), size=(10000, len(seeds)))
+    tail = 2.5 / len(pairs)
+    effects = {}
+    for model in models:
+        effects[model] = np.array([
+            sum((1 if t.channel == Channel.LIVE else -1) * t.units for t in trials
+                if t.model == model and t.seed == seed and t.size == 8 and t.channel != Channel.GUIDED)
+            * 100 / (8 * len(Task)) for seed in seeds])
+    rows = []
+    for first, second in pairs:
+        gap = effects[first] - effects[second]
+        lo, hi = np.percentile(gap[draws].mean(axis=1), [tail, 100 - tail])
+        rows.append(f"| {first} | {second} | {gap.mean():+.1f} | [{lo:.1f}, {hi:.1f}] |")
+    return rows
+
+
 def costs(meta: dict, calls: list[dict]) -> dict:
     ms = [r["ms"] for r in calls]
     return dict(model=meta["model"], ollama=meta["ollama"], quantization=meta["quantization"],
@@ -111,6 +132,13 @@ def tables(*, stats, usage, trials, seeds):
         cells = [fmt(stats[model, task, 8, "pp_per_doubling_2_to_8"], signed=True)
                  for task in ["all", *Task]]
         lines.append(f"| {model} | " + " | ".join(cells) + " |")
+    if len(models) > 1:
+        lines += ["", "## Do the models differ?", "",
+                  "Subtract the second model's eight-copy peer effect from the first in each seed.",
+                  "These exploratory bootstrap intervals use a Bonferroni adjustment across all model pairs for 95% family coverage.",
+                  "Intervals that include zero do not resolve the order. Small samples can limit coverage.", "",
+                  "| First model | Second model | Gap (pp) | Adjusted interval (pp) |",
+                  "| --- | --- | ---: | ---: |", *compare(trials, seeds=seeds, models=models)]
     lines += ["", "## Eight copies by game", "",
               "The independent rule solves the local card and acts as if it were alone. It takes the first eligible slot in Book.",
               "Each game also has a verified full-information solution worth 100%.", "",

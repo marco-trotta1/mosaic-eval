@@ -24,6 +24,7 @@ Brackets give a 95% paired bootstrap interval in percentage points.
 | Model | Solo | Eight live | Eight silent | Peer effect (pp) | p50 per call | Local API |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | [Llama 3.2 3B](results/llama.jsonl) | 47.9% | 22.4% | 15.1% | +7.3 [−0.5, +16.7] | 175 ms | $0 |
+| [Gemma 3 12B](results/gemma.jsonl) | 52.1% | 21.6% | 13.5% | +8.1 [+0.8, +15.9] | 915 ms | $0 |
 
 ![Output per worker by team size and communication condition](results/scale.png)
 
@@ -36,6 +37,15 @@ The pilot uses Ollama 0.40.22, Q4_K_M weights, and one Apple M5. Hardware and el
 Each worker gets two calls with eight output tokens each. The token and call limits approximate a compute budget.
 The games measure one round of structured communication. They cannot establish how companies or long projects scale.
 
+## Factory · the fixed workload study
+
+[Prospective study plan](docs/factory.md) · [Frozen prompts](https://github.com/marco-trotta1/mosaic-eval/tree/14f59bf4e245048eba1bb21365b905ec4441da1d/factory)
+
+Factory holds the roster and workload fixed while it changes who shares information.
+Eight workers choose between two complementary jobs. The team earns the harmonic mean of the two totals.
+The scorer compares each team's choices with the best of all 256 possible assignments.
+Each model supplies 200 decisions and 40 repeat checks. The scorer reuses the decisions across all rosters and report masks.
+
 ## Run a local model
 
 Use Python 3.11 or later. Start Ollama and install the model you want to test.
@@ -43,6 +53,7 @@ The runner uses only the Python standard library. It connects to the local serve
 
 ```sh
 python3 -m mosaic.run llama3.2:3b scratch/llama.jsonl --seeds 2401 2402
+python3 -m factory.run llama3.2:3b scratch/factory.jsonl
 ```
 
 Use the exact installed model tag. Omit `--seeds` for the 16 pilot seeds.
@@ -58,6 +69,7 @@ python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
 .venv/bin/python -m unittest discover -s tests -v
 .venv/bin/python -m mosaic.report scratch/llama.jsonl --out scratch/summary
+.venv/bin/python -m factory.report scratch/factory.jsonl --out scratch/production
 ```
 
 Pass multiple log paths before `--out` to compare models on the same seeds.
@@ -69,7 +81,7 @@ Use Python 3.13.5 and the dependencies above. No model server is necessary for r
 
 ```sh
 .venv/bin/python -m mosaic.audit results/*.jsonl
-.venv/bin/python -m mosaic.report results/llama.jsonl --out scratch/replay
+.venv/bin/python -m mosaic.report results/llama.jsonl results/gemma.jsonl --out scratch/replay
 diff results/estimates.csv scratch/replay/estimates.csv
 ```
 

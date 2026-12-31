@@ -2,7 +2,7 @@ import unittest
 from itertools import product
 
 from mosaic.audit import score
-from mosaic.report import estimates
+from mosaic.report import compare, estimates
 from mosaic.tasks import SIZES, Channel, Task, generate, guidance, ideal_actions
 
 
@@ -20,6 +20,10 @@ class Estimates(unittest.TestCase):
             trials.append(score(world, model="fixture", channel=channel,
                                 sent=board, actions=actions, tokens=0))
         stats = estimates(trials, seeds=seeds)
+        from dataclasses import replace
+        twin = [replace(t, model="copy") for t in trials]
+        self.assertEqual(compare(trials + twin, seeds=seeds, models=["fixture","copy"]),
+                         ["| fixture | copy | +0.0 | [0.0, 0.0] |"])
         for task in ["all", *Task]:
             self.assertEqual(stats["fixture", task, 2, "peer_pp"], (0, 0, 0))
             self.assertEqual(stats["fixture", task, 8, "peer_pp"], (100, 100, 100))
