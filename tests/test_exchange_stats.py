@@ -54,3 +54,51 @@ class StatsTests(unittest.TestCase):
         for broken in (sample[1:], sample + sample):
             with self.assertRaises(ValueError):
                 estimates(broken)
+
+
+class DiagnosticTests(unittest.TestCase):
+    def test_constant_by_seat_is_not_variation(self):
+        from exchange.diagnostics import fixed_policy
+
+        d = fixed_policy(["ABBB"] * 100 + ["????"])
+        self.assertEqual(d["complete"], 100)
+        self.assertEqual(d["active_seats"], 0)
+        self.assertEqual(d["repetitions"], 100)
+        self.assertEqual(fixed_policy(["A?BA", "B?BA"])["active_seats"], 1)
+        self.assertEqual(fixed_policy(["????"])["distinct"], 0)
+
+    def test_missing_envelope_covers_every_binary_completion(self):
+        from exchange.diagnostics import envelope
+        from exchange.analysis import efficiency
+        from exchange.world import plans
+
+        for w in suite("dev"):
+            for mask in ("?A?B", "????", "AAAB", "BB?A"):
+                candidates = [
+                    efficiency(w, p)
+                    for p in plans(4)
+                    if all(x == "?" or x == y for x, y in zip(mask, p, strict=True))
+                ]
+                self.assertEqual(envelope(w, mask), (min(candidates), max(candidates)))
+
+
+class ObservableControlTests(unittest.TestCase):
+    def test_same_protocol_separates_workers_with_identical_competence(self):
+        from exchange.calibration import controls
+
+        private, shared, plans = controls()
+        self.assertAlmostEqual(private["solo"], 100)
+        self.assertAlmostEqual(shared["solo"], 100)
+        self.assertAlmostEqual(private["private"], shared["private"])
+        self.assertAlmostEqual(private["vs_private"], 0)
+        self.assertFalse(private["passes"])
+        self.assertAlmostEqual(shared["live"], 100)
+        self.assertAlmostEqual(shared["vs_facts"], 0)
+        self.assertAlmostEqual(shared["vs_flip"], 0)
+        self.assertTrue(shared["passes"])
+        self.assertAlmostEqual(plans["solo"], 100)
+        self.assertAlmostEqual(plans["live"], 100)
+        self.assertAlmostEqual(plans["private"], private["private"])
+        self.assertGreater(plans["vs_facts"], 30)
+        self.assertGreater(plans["vs_flip"], 30)
+        self.assertTrue(plans["passes"])

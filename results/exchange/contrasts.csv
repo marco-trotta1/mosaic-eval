@@ -1,0 +1,36 @@
+panel,first,second,metric,gap_pp,low,high
+pilot,GPT-6.3 Astra,Claude Fable 5.2,live,46.839568,32.765494,60.273971
+pilot,GPT-6.3 Astra,Claude Fable 5.2,vs_private,32.723427,11.185998,53.509224
+pilot,GPT-6.3 Astra,Claude Fable 5.2,vs_stale,36.428023,18.726171,50.609241
+pilot,GPT-6.3 Astra,Claude Fable 5.2,vs_facts,12.26604,-0.728713,25.511225
+pilot,GPT-6.3 Astra,Claude Fable 5.2,fixed_gain,-0.480263,-14.97233,13.793325
+pilot,GPT-6.3 Astra,Llama 3.2 3B,live,53.461436,43.837925,62.095144
+pilot,GPT-6.3 Astra,Llama 3.2 3B,vs_private,34.773687,20.449919,49.468812
+pilot,GPT-6.3 Astra,Llama 3.2 3B,vs_stale,54.846967,46.025396,63.718458
+pilot,GPT-6.3 Astra,Llama 3.2 3B,vs_facts,18.650399,1.276306,32.931723
+pilot,GPT-6.3 Astra,Llama 3.2 3B,fixed_gain,34.773687,20.449918,49.468812
+pilot,GPT-6.3 Astra,Qwen3.5 4B,live,40.520746,23.647889,55.963272
+pilot,GPT-6.3 Astra,Qwen3.5 4B,vs_private,31.597129,5.481289,56.966892
+pilot,GPT-6.3 Astra,Qwen3.5 4B,vs_stale,51.568638,29.370832,72.898154
+pilot,GPT-6.3 Astra,Qwen3.5 4B,vs_facts,-5.837661,-22.937934,10.319455
+pilot,GPT-6.3 Astra,Qwen3.5 4B,fixed_gain,31.597129,5.481289,56.966892
+pilot,Claude Fable 5.2,Llama 3.2 3B,live,6.621868,-7.854005,22.476377
+pilot,Claude Fable 5.2,Llama 3.2 3B,vs_private,2.05026,-15.420424,20.658041
+pilot,Claude Fable 5.2,Llama 3.2 3B,vs_stale,18.418944,-0.051251,38.43411
+pilot,Claude Fable 5.2,Llama 3.2 3B,vs_facts,6.38436,-9.684759,22.949529
+pilot,Claude Fable 5.2,Llama 3.2 3B,fixed_gain,35.25395,21.860264,48.219398
+pilot,Claude Fable 5.2,Qwen3.5 4B,live,-6.318822,-22.05328,11.381636
+pilot,Claude Fable 5.2,Qwen3.5 4B,vs_private,-1.126298,-20.900331,20.401434
+pilot,Claude Fable 5.2,Qwen3.5 4B,vs_stale,15.140615,-7.829334,38.063748
+pilot,Claude Fable 5.2,Qwen3.5 4B,vs_facts,-18.103701,-33.014722,-0.824213
+pilot,Claude Fable 5.2,Qwen3.5 4B,fixed_gain,32.077392,10.32177,54.156716
+pilot,Llama 3.2 3B,Qwen3.5 4B,live,-12.94069,-25.504282,-2.672128
+pilot,Llama 3.2 3B,Qwen3.5 4B,vs_private,-3.176558,-22.857373,17.336206
+pilot,Llama 3.2 3B,Qwen3.5 4B,vs_stale,-3.278329,-26.749238,19.702437
+pilot,Llama 3.2 3B,Qwen3.5 4B,vs_facts,-24.488061,-40.111738,-9.969773
+pilot,Llama 3.2 3B,Qwen3.5 4B,fixed_gain,-3.176558,-22.857373,17.336207
+full,Llama 3.2 3B,Qwen3.5 4B,live,-13.756135,-18.78657,-8.632684
+full,Llama 3.2 3B,Qwen3.5 4B,vs_private,-7.7832,-14.604488,-0.851752
+full,Llama 3.2 3B,Qwen3.5 4B,vs_stale,-2.914219,-9.925968,4.105087
+full,Llama 3.2 3B,Qwen3.5 4B,vs_facts,-20.040468,-27.333143,-12.309126
+full,Llama 3.2 3B,Qwen3.5 4B,fixed_gain,-7.7832,-14.604488,-0.851752

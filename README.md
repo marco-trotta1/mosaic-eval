@@ -1,11 +1,100 @@
 # Mosaic Eval
 
-**Does a model produce more useful work when it can hear its peers?**
+**Can a team act on information that only one worker received?**
 
-[16-seed results](results/controlled/report.md) · [Graphics for X](results/controlled/social/thread.md) · [Factory comparison](results/frontier/report.md) · [Replay eight workers](https://marco-trotta1.github.io/mosaic-eval/) · [Pilot results](results/report.md) · [Replication](results/confirmation/report.md) · [Factory results](results/factory/report.md) · [Run the evaluation](#run-a-local-model)
+[Results](results/exchange/report.md) · [108 conversations](results/exchange/cases.md) · [Frozen design](docs/exchange-design.md) · [Try a new model](docs/exchange.md#test-an-installed-ollama-model) · [16 figures and captions](results/figures/README.md) · [Earlier studies](#sharing-information--16-paired-seeds) · [Eight-worker replay](https://marco-trotta1.github.io/mosaic-eval/)
 
-Mosaic measures teams of 1, 2, 4, and 8 copies of one language model. Factory also tests mixtures of two models.
-It compares their decisions with peer messages visible, hidden, or replaced by correct reports or a feasible plan.
+Four workers report their earnings. Then one worker receives a correction. Each worker proposes a plan and chooses one action.
+In every case, the team must change at least two actions to earn the maximum.
+The evaluator records two rounds of messages and a simultaneous decision. It scores every possible plan directly.
+
+The design draws on [Organizing Intelligence, section 8](https://arxiv.org/pdf/2611.05417#page=54).
+We measure solo performance, production as copies increase and the gain from sharing messages within the same roster.
+These synthetic tasks cannot establish performance in a workplace.
+
+## Mosaic Exchange · matched pilot
+
+**GPT-6.3 Astra reached the optimum in 18 of 18 cases with peer values alone, and 16 of 18 with peer plans visible.**
+Each worker kept its own proposal in both conditions.
+In both misses, the worker that received the correction proposed the optimal plan and then took its old action.
+[Inspect Freight 62002](results/exchange/cases/freight-62002.md) and [Freight 62004](results/exchange/cases/freight-62004.md).
+
+![Astra worker 1 proposes the correct plan, then joins another truck at dock W](results/figures/14-handoff.png)
+
+The pilot compares four models on the same 18 cases. We divide each team’s earnings by the best complete plan for its case.
+Private teams have three turns per worker and see no peer messages.
+Live teams share initial values, then current values and proposed plans. The gain is live minus private, in percentage points.
+
+![Four-model pilot with control scores and per-call costs](results/figures/06-exchange.png)
+
+**The reasoning limit changes the interpretation.** The hosted clients requested low effort.
+We withheld a reply above 256 reported reasoning tokens before the next turn or score.
+For Claude, that removed 32 of 72 live final actions and one of 72 private final actions.
+Claude’s estimated gain was −9.9 points (95% interval −23.5 to +3.8).
+Counting all final actions on the same histories gave +23.3 points (95% interval +11.6 to +35.3).
+The second calculation cannot recover earlier withheld plans. These clients do not enforce equal compute.
+The pilot supports no pass decision or general model ranking.
+
+![Paired gain from peer messages and the sensitivity to final action scoring](results/figures/16-pilot.png)
+
+[Paired intervals](results/exchange/report.md#sensitivity-to-the-reasoning-limit) · [All action counts](results/exchange/bounds.csv) · [Costs by stage](results/exchange/stages.csv) · [Recorded replies](results/exchange/)
+
+## Mosaic Exchange · full local screen
+
+The local sample has 36 cases each for Freight, Grid and Batch. The 18 pilot cases form a subset.
+These are deliberately hard conflicts. Choosing the higher private value at each seat loses at least three points in every revised four-worker case.
+
+**Neither local model met all six requirements.** Both completed every decision.
+We resampled whole cases within each task 20,000 times for the paired 95% intervals.
+
+| Model | Private % | Live % | Gain (pp) · 95% interval | Calls | Median ms | API cost |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Llama 3.2 3B | 52.4 | 38.9 | −13.5 [−19.3, −7.7] | 5,724 | 709 | $0 |
+| Qwen3.5 4B | 58.3 | 52.6 | −5.7 [−12.0, +0.6] | 5,724 | 1,582 | $0 |
+
+Llama returned the same joint action, `ABBB`, in all 108 live cases.
+Qwen returned 11 distinct joint actions. Its interval includes zero.
+The local costs exclude hardware and electricity. The earlier study below uses a different Qwen model.
+
+![Local model efficiency on 108 cases with paired intervals](results/figures/10-local.png)
+
+### What information did the team leave unused?
+
+A separate solver reads the two public broadcasts and assigns all four actions.
+It can see the rules and the reported values. It cannot read the private ledgers.
+Its results assume that workers follow the assignment.
+On 108 cases, the public rules alone yielded 82.9%.
+Llama’s reports raised the solver score to 94.2%, a gain of 11.3 points (95% interval 8.4 to 14.3).
+Qwen’s reports raised it to 90.2%, a gain of 7.4 points (95% interval 4.2 to 10.6).
+These exploratory results measure the usefulness of the messages under an external decision rule.
+
+![Worker decisions, public rules and a solver using the same messages](results/figures/15-dispatch.png)
+
+[Compare all decision rules](results/exchange/report.md#how-much-information-did-the-teams-leave-unused) · [Check the bound for workers who ignore the update](docs/ceiling.md)
+
+### Can this test distinguish equally competent workers?
+
+Three scripted teams averaged 100% alone and 46.0% in private across 108 cases.
+The team that ignored peers stayed at 46.0% live. The two teams using peer information both reached 100%.
+Reversing incoming plans left the team reading only reported values at 100%. The plan follower dropped to 35.9%.
+The controls use the same worker prompts without model calls. They test the measurement mechanism.
+
+[Control policies](exchange/calibration.py) · [Conditions and thresholds](docs/exchange-design.md) · [Three-agent free-text example](docs/exchange-demo.md) · [Full screen](results/exchange/screen.csv)
+
+## Run a new participant
+
+Start Ollama with an installed tag. Use one case per task to check the interface before the 5,724-call screen.
+The second command replays the 159 recorded turns offline.
+
+```sh
+python3 -m pip install -r requirements.txt
+python3 -m exchange.challenge scratch/smoke.jsonl --model llama3.2:3b --per-task 1
+python3 -m exchange.challenge scratch/smoke.jsonl
+```
+
+[Run a full screen, use disjoint seeds or connect a model adapter](docs/exchange.md).
+The first five charts in the [graphics gallery](results/figures/README.md) cover the earlier study below.
+[Download all 16 charts with X drafts and alt text](https://github.com/marco-trotta1/mosaic-eval/releases/download/v0.4.0/mosaic-figures-v0.4.0.zip).
 
 ## Sharing information · 16 paired seeds
 
@@ -253,6 +342,11 @@ The [data guide](docs/data.md) explains the raw logs and the generated tables.
 ## Verify the release offline
 
 Use Python 3.13.5 and the dependencies above. No model server is necessary for replay.
+Exchange includes 13,356 recorded turns. Each local model completed 5,724 turns on 108 cases.
+Each hosted model completed 954 turns on the same 18 cases from that set.
+The hosted estimates total USD 69.41 at list rates. We used existing plans. We do not know the billed amount.
+The verifier checks all scored Exchange turns. See the [separate development logs](results/exchange/development/) for the earlier protocols.
+
 The controlled study includes 10,890 recorded calls. It uses 10,598 primary requests, 282 additional board requests and ten controls.
 All replies matched the schema. Seven Claude replies exceeded 256 reported reasoning tokens. Three affected eight-worker live choices.
 Together the two hosted clients recorded USD 121.57 at list rates, including additional boards and controls.

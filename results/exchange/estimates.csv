@@ -1,0 +1,2689 @@
+panel,model,sample,n,metric,mean,low,high
+pilot,GPT-6.3 Astra,all,18,private,70.765002,60.290313,80.97654
+pilot,GPT-6.3 Astra,all,18,facts,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,all,18,live,93.580247,86.91358,100.0
+pilot,GPT-6.3 Astra,all,18,flip,99.007937,97.02381,100.0
+pilot,GPT-6.3 Astra,all,18,guide,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,all,18,stale,50.793492,43.188062,58.057021
+pilot,GPT-6.3 Astra,all,18,stable,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,all,18,output_1,7.0,5.944444,7.944444
+pilot,GPT-6.3 Astra,all,18,capacity_1,7.0,5.944444,7.944444
+pilot,GPT-6.3 Astra,all,18,live_1,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,all,18,private_1,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,all,18,output_2,13.166667,11.722222,14.555556
+pilot,GPT-6.3 Astra,all,18,capacity_2,13.166667,11.722222,14.555556
+pilot,GPT-6.3 Astra,all,18,live_2,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,all,18,private_2,83.183422,69.721561,93.809965
+pilot,GPT-6.3 Astra,all,18,output_4,22.611111,20.222222,24.833333
+pilot,GPT-6.3 Astra,all,18,capacity_4,23.666667,22.333333,25.0
+pilot,GPT-6.3 Astra,all,18,live_4,93.580247,86.91358,100.0
+pilot,GPT-6.3 Astra,all,18,private_4,70.765002,60.290313,80.97654
+pilot,GPT-6.3 Astra,all,18,always_a,61.841385,50.011699,73.260621
+pilot,GPT-6.3 Astra,all,18,greedy,50.661682,44.853962,56.684843
+pilot,GPT-6.3 Astra,all,18,public,85.782228,80.23853,90.985712
+pilot,GPT-6.3 Astra,all,18,old_plan,73.587758,68.932547,77.895391
+pilot,GPT-6.3 Astra,all,18,vote,73.587758,68.932547,77.895391
+pilot,GPT-6.3 Astra,all,18,self,50.793492,43.188062,58.057021
+pilot,GPT-6.3 Astra,all,18,vs_private,22.815245,8.885186,36.736476
+pilot,GPT-6.3 Astra,all,18,vs_stale,42.786755,33.780079,51.041363
+pilot,GPT-6.3 Astra,all,18,vs_facts,-6.419753,-13.08642,0.0
+pilot,GPT-6.3 Astra,all,18,vs_flip,-5.42769,-13.08642,0.992063
+pilot,GPT-6.3 Astra,all,18,vs_public,7.798019,0.888035,14.493176
+pilot,GPT-6.3 Astra,all,18,vs_vote,19.992489,10.54548,28.81573
+pilot,GPT-6.3 Astra,all,18,vs_stable,-6.419753,-13.08642,0.0
+pilot,GPT-6.3 Astra,all,18,vs_greedy,42.918565,32.66487,52.348275
+pilot,GPT-6.3 Astra,all,18,vs_old_plan,19.992489,10.54548,28.81573
+pilot,GPT-6.3 Astra,all,18,solo,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,all,18,optimum,88.888889,77.777778,100.0
+pilot,GPT-6.3 Astra,all,18,initial_truth,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,all,18,proposal_truth,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,all,18,correction_true,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,all,18,leader_plan,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,all,18,plans_optimal,25.0,25.0,25.0
+pilot,GPT-6.3 Astra,all,18,adopted,56.944444,50.0,65.277778
+pilot,GPT-6.3 Astra,all,18,consensus,0.0,0.0,0.0
+pilot,GPT-6.3 Astra,all,18,late_switch,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,all,18,peer_correct,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,all,18,flip_switch,4.166667,0.0,8.333333
+pilot,GPT-6.3 Astra,all,18,b_share,40.277778,30.555556,50.0
+pilot,GPT-6.3 Astra,all,18,invalid,0.0,0.0,0.0
+pilot,GPT-6.3 Astra,all,18,slope,7.805556,6.527778,8.972222
+pilot,GPT-6.3 Astra,all,18,identified,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,all,18,follow,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,all,18,dispatch,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,all,18,rotated,80.410365,76.791513,84.019372
+pilot,GPT-6.3 Astra,all,18,dispatch_vs_live,6.419753,0.0,13.08642
+pilot,GPT-6.3 Astra,all,18,dispatch_vs_fixed,6.419753,0.0,13.08642
+pilot,GPT-6.3 Astra,all,18,dispatch_vs_rotated,19.589635,15.980628,23.208487
+pilot,GPT-6.3 Astra,all,18,dispatch_vs_public,14.217772,9.014288,19.76147
+pilot,GPT-6.3 Astra,all,18,stable_live,96.790123,93.45679,100.0
+pilot,GPT-6.3 Astra,all,18,fixed_peers,94.805777,93.057529,96.540748
+pilot,GPT-6.3 Astra,all,18,vs_fixed_peers,1.984346,-3.017425,6.475133
+pilot,GPT-6.3 Astra,all,18,final_impact,0.0,0.0,0.0
+pilot,GPT-6.3 Astra,all,18,fixed_private,70.765002,60.290313,80.97654
+pilot,GPT-6.3 Astra,all,18,fixed_live,93.580247,86.91358,100.0
+pilot,GPT-6.3 Astra,all,18,fixed_gain,22.815245,8.885186,36.736476
+pilot,GPT-6.3 Astra,freight,6,private,81.119163,63.365539,98.148148
+pilot,GPT-6.3 Astra,freight,6,facts,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,freight,6,live,80.740741,60.740741,100.0
+pilot,GPT-6.3 Astra,freight,6,flip,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,freight,6,guide,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,freight,6,stale,32.274845,17.691511,44.060559
+pilot,GPT-6.3 Astra,freight,6,stable,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,freight,6,output_1,6.666667,4.666667,8.5
+pilot,GPT-6.3 Astra,freight,6,capacity_1,6.666667,4.666667,8.5
+pilot,GPT-6.3 Astra,freight,6,live_1,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,freight,6,private_1,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,freight,6,output_2,13.0,9.833333,16.333333
+pilot,GPT-6.3 Astra,freight,6,capacity_2,13.0,9.833333,16.333333
+pilot,GPT-6.3 Astra,freight,6,live_2,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,freight,6,private_2,98.148148,94.444444,100.0
+pilot,GPT-6.3 Astra,freight,6,output_4,18.333333,11.666667,24.666667
+pilot,GPT-6.3 Astra,freight,6,capacity_4,21.5,18.166667,24.833333
+pilot,GPT-6.3 Astra,freight,6,live_4,80.740741,60.740741,100.0
+pilot,GPT-6.3 Astra,freight,6,private_4,81.119163,63.365539,98.148148
+pilot,GPT-6.3 Astra,freight,6,always_a,57.81746,28.968254,85.595238
+pilot,GPT-6.3 Astra,freight,6,greedy,51.136128,44.772257,57.267081
+pilot,GPT-6.3 Astra,freight,6,public,93.703704,84.814815,100.0
+pilot,GPT-6.3 Astra,freight,6,old_plan,73.837992,66.190476,81.485507
+pilot,GPT-6.3 Astra,freight,6,vote,73.837992,66.190476,81.485507
+pilot,GPT-6.3 Astra,freight,6,self,32.274845,17.691511,44.060559
+pilot,GPT-6.3 Astra,freight,6,vs_private,-0.378422,-34.814815,34.057971
+pilot,GPT-6.3 Astra,freight,6,vs_stale,48.465896,26.640499,64.246894
+pilot,GPT-6.3 Astra,freight,6,vs_facts,-19.259259,-39.259259,0.0
+pilot,GPT-6.3 Astra,freight,6,vs_flip,-19.259259,-39.259259,0.0
+pilot,GPT-6.3 Astra,freight,6,vs_public,-12.962963,-27.777778,0.0
+pilot,GPT-6.3 Astra,freight,6,vs_vote,6.902749,-18.65942,31.448413
+pilot,GPT-6.3 Astra,freight,6,vs_stable,-19.259259,-39.259259,0.0
+pilot,GPT-6.3 Astra,freight,6,vs_greedy,29.604612,3.665459,53.20911
+pilot,GPT-6.3 Astra,freight,6,vs_old_plan,6.902749,-18.65942,31.448413
+pilot,GPT-6.3 Astra,freight,6,solo,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,freight,6,optimum,66.666667,33.333333,100.0
+pilot,GPT-6.3 Astra,freight,6,initial_truth,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,freight,6,proposal_truth,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,freight,6,correction_true,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,freight,6,leader_plan,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,freight,6,plans_optimal,25.0,25.0,25.0
+pilot,GPT-6.3 Astra,freight,6,adopted,54.166667,41.666667,66.666667
+pilot,GPT-6.3 Astra,freight,6,consensus,0.0,0.0,0.0
+pilot,GPT-6.3 Astra,freight,6,late_switch,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,freight,6,peer_correct,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,freight,6,flip_switch,8.333333,0.0,16.666667
+pilot,GPT-6.3 Astra,freight,6,b_share,29.166667,8.333333,50.0
+pilot,GPT-6.3 Astra,freight,6,invalid,0.0,0.0,0.0
+pilot,GPT-6.3 Astra,freight,6,slope,5.833333,2.583333,8.833333
+pilot,GPT-6.3 Astra,freight,6,identified,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,freight,6,follow,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,freight,6,dispatch,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,freight,6,rotated,85.86113,78.412698,93.303811
+pilot,GPT-6.3 Astra,freight,6,dispatch_vs_live,19.259259,0.0,39.259259
+pilot,GPT-6.3 Astra,freight,6,dispatch_vs_fixed,19.259259,0.0,39.259259
+pilot,GPT-6.3 Astra,freight,6,dispatch_vs_rotated,14.13887,6.696189,21.587302
+pilot,GPT-6.3 Astra,freight,6,dispatch_vs_public,6.296296,0.0,15.185185
+pilot,GPT-6.3 Astra,freight,6,stable_live,90.37037,80.37037,100.0
+pilot,GPT-6.3 Astra,freight,6,fixed_peers,94.094706,90.08907,98.276469
+pilot,GPT-6.3 Astra,freight,6,vs_fixed_peers,-3.724336,-17.583031,9.551127
+pilot,GPT-6.3 Astra,freight,6,final_impact,0.0,0.0,0.0
+pilot,GPT-6.3 Astra,freight,6,fixed_private,81.119163,63.36554,98.148148
+pilot,GPT-6.3 Astra,freight,6,fixed_live,80.740741,60.740741,100.0
+pilot,GPT-6.3 Astra,freight,6,fixed_gain,-0.378422,-34.814815,34.057971
+pilot,GPT-6.3 Astra,without_freight,12,private,65.587921,53.31023,78.339384
+pilot,GPT-6.3 Astra,without_freight,12,facts,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_freight,12,live,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_freight,12,flip,98.511905,95.535714,100.0
+pilot,GPT-6.3 Astra,without_freight,12,guide,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_freight,12,stale,60.052816,51.009814,68.860003
+pilot,GPT-6.3 Astra,without_freight,12,stable,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_freight,12,output_1,7.166667,6.0,8.25
+pilot,GPT-6.3 Astra,without_freight,12,capacity_1,7.166667,6.0,8.25
+pilot,GPT-6.3 Astra,without_freight,12,live_1,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_freight,12,private_1,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_freight,12,output_2,13.25,11.75,14.583333
+pilot,GPT-6.3 Astra,without_freight,12,capacity_2,13.25,11.75,14.583333
+pilot,GPT-6.3 Astra,without_freight,12,live_2,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_freight,12,private_2,75.701058,55.793651,91.666667
+pilot,GPT-6.3 Astra,without_freight,12,output_4,24.75,23.666667,25.833333
+pilot,GPT-6.3 Astra,without_freight,12,capacity_4,24.75,23.666667,25.833333
+pilot,GPT-6.3 Astra,without_freight,12,live_4,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_freight,12,private_4,65.587921,53.31023,78.339384
+pilot,GPT-6.3 Astra,without_freight,12,always_a,63.853347,53.478768,74.181068
+pilot,GPT-6.3 Astra,without_freight,12,greedy,50.424458,42.411282,58.936975
+pilot,GPT-6.3 Astra,without_freight,12,public,81.82149,74.323503,88.602924
+pilot,GPT-6.3 Astra,without_freight,12,old_plan,73.462642,67.511289,78.808136
+pilot,GPT-6.3 Astra,without_freight,12,vote,73.462642,67.511289,78.808136
+pilot,GPT-6.3 Astra,without_freight,12,self,60.052816,51.009814,68.860003
+pilot,GPT-6.3 Astra,without_freight,12,vs_private,34.412079,21.660616,46.68977
+pilot,GPT-6.3 Astra,without_freight,12,vs_stale,39.947184,31.139997,48.990186
+pilot,GPT-6.3 Astra,without_freight,12,vs_facts,0.0,0.0,0.0
+pilot,GPT-6.3 Astra,without_freight,12,vs_flip,1.488095,0.0,4.464286
+pilot,GPT-6.3 Astra,without_freight,12,vs_public,18.17851,11.397076,25.676497
+pilot,GPT-6.3 Astra,without_freight,12,vs_vote,26.537358,21.191864,32.488711
+pilot,GPT-6.3 Astra,without_freight,12,vs_stable,0.0,0.0,0.0
+pilot,GPT-6.3 Astra,without_freight,12,vs_greedy,49.575542,41.063025,57.588718
+pilot,GPT-6.3 Astra,without_freight,12,vs_old_plan,26.537358,21.191864,32.488711
+pilot,GPT-6.3 Astra,without_freight,12,solo,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_freight,12,optimum,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_freight,12,initial_truth,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_freight,12,proposal_truth,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_freight,12,correction_true,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_freight,12,leader_plan,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_freight,12,plans_optimal,25.0,25.0,25.0
+pilot,GPT-6.3 Astra,without_freight,12,adopted,58.333333,50.0,66.666667
+pilot,GPT-6.3 Astra,without_freight,12,consensus,0.0,0.0,0.0
+pilot,GPT-6.3 Astra,without_freight,12,late_switch,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_freight,12,peer_correct,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_freight,12,flip_switch,2.083333,0.0,6.25
+pilot,GPT-6.3 Astra,without_freight,12,b_share,45.833333,35.416667,56.25
+pilot,GPT-6.3 Astra,without_freight,12,invalid,0.0,0.0,0.0
+pilot,GPT-6.3 Astra,without_freight,12,slope,8.791667,7.916667,9.666667
+pilot,GPT-6.3 Astra,without_freight,12,identified,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_freight,12,follow,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_freight,12,dispatch,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_freight,12,rotated,77.684983,73.889396,81.417486
+pilot,GPT-6.3 Astra,without_freight,12,dispatch_vs_live,0.0,0.0,0.0
+pilot,GPT-6.3 Astra,without_freight,12,dispatch_vs_fixed,0.0,0.0,0.0
+pilot,GPT-6.3 Astra,without_freight,12,dispatch_vs_rotated,22.315017,18.582514,26.110604
+pilot,GPT-6.3 Astra,without_freight,12,dispatch_vs_public,18.17851,11.397076,25.676497
+pilot,GPT-6.3 Astra,without_freight,12,stable_live,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_freight,12,fixed_peers,95.161313,93.340399,96.77569
+pilot,GPT-6.3 Astra,without_freight,12,vs_fixed_peers,4.838687,3.22431,6.659601
+pilot,GPT-6.3 Astra,without_freight,12,final_impact,0.0,0.0,0.0
+pilot,GPT-6.3 Astra,without_freight,12,fixed_private,65.587921,53.31023,78.339384
+pilot,GPT-6.3 Astra,without_freight,12,fixed_live,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_freight,12,fixed_gain,34.412079,21.660616,46.68977
+pilot,GPT-6.3 Astra,grid,6,private,65.266751,52.992298,77.833895
+pilot,GPT-6.3 Astra,grid,6,facts,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,grid,6,live,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,grid,6,flip,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,grid,6,guide,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,grid,6,stale,45.700408,33.972013,58.186379
+pilot,GPT-6.3 Astra,grid,6,stable,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,grid,6,output_1,6.5,4.333333,8.333333
+pilot,GPT-6.3 Astra,grid,6,capacity_1,6.5,4.333333,8.333333
+pilot,GPT-6.3 Astra,grid,6,live_1,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,grid,6,private_1,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,grid,6,output_2,12.166667,9.833333,14.333333
+pilot,GPT-6.3 Astra,grid,6,capacity_2,12.166667,9.833333,14.333333
+pilot,GPT-6.3 Astra,grid,6,live_2,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,grid,6,private_2,69.259259,47.685185,89.166667
+pilot,GPT-6.3 Astra,grid,6,output_4,23.666667,22.166667,25.333333
+pilot,GPT-6.3 Astra,grid,6,capacity_4,23.666667,22.166667,25.333333
+pilot,GPT-6.3 Astra,grid,6,live_4,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,grid,6,private_4,65.266751,52.992298,77.833895
+pilot,GPT-6.3 Astra,grid,6,always_a,55.170433,36.81379,73.132664
+pilot,GPT-6.3 Astra,grid,6,greedy,65.266751,52.992298,77.833895
+pilot,GPT-6.3 Astra,grid,6,public,91.106719,82.01581,100.0
+pilot,GPT-6.3 Astra,grid,6,old_plan,74.606245,71.634217,76.681343
+pilot,GPT-6.3 Astra,grid,6,vote,74.606245,71.634217,76.681343
+pilot,GPT-6.3 Astra,grid,6,self,45.700408,33.972013,58.186379
+pilot,GPT-6.3 Astra,grid,6,vs_private,34.733249,22.166105,47.007702
+pilot,GPT-6.3 Astra,grid,6,vs_stale,54.299592,41.813621,66.027987
+pilot,GPT-6.3 Astra,grid,6,vs_facts,0.0,0.0,0.0
+pilot,GPT-6.3 Astra,grid,6,vs_flip,0.0,0.0,0.0
+pilot,GPT-6.3 Astra,grid,6,vs_public,8.893281,0.0,17.98419
+pilot,GPT-6.3 Astra,grid,6,vs_vote,25.393755,23.318657,28.365783
+pilot,GPT-6.3 Astra,grid,6,vs_stable,0.0,0.0,0.0
+pilot,GPT-6.3 Astra,grid,6,vs_greedy,34.733249,22.166105,47.007702
+pilot,GPT-6.3 Astra,grid,6,vs_old_plan,25.393755,23.318657,28.365783
+pilot,GPT-6.3 Astra,grid,6,solo,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,grid,6,optimum,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,grid,6,initial_truth,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,grid,6,proposal_truth,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,grid,6,correction_true,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,grid,6,leader_plan,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,grid,6,plans_optimal,25.0,25.0,25.0
+pilot,GPT-6.3 Astra,grid,6,adopted,41.666667,25.0,58.333333
+pilot,GPT-6.3 Astra,grid,6,consensus,0.0,0.0,0.0
+pilot,GPT-6.3 Astra,grid,6,late_switch,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,grid,6,peer_correct,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,grid,6,flip_switch,0.0,0.0,0.0
+pilot,GPT-6.3 Astra,grid,6,b_share,58.333333,41.666667,79.166667
+pilot,GPT-6.3 Astra,grid,6,invalid,0.0,0.0,0.0
+pilot,GPT-6.3 Astra,grid,6,slope,8.583333,7.166667,10.0
+pilot,GPT-6.3 Astra,grid,6,identified,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,grid,6,follow,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,grid,6,dispatch,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,grid,6,rotated,83.806447,79.868923,87.885701
+pilot,GPT-6.3 Astra,grid,6,dispatch_vs_live,0.0,0.0,0.0
+pilot,GPT-6.3 Astra,grid,6,dispatch_vs_fixed,0.0,0.0,0.0
+pilot,GPT-6.3 Astra,grid,6,dispatch_vs_rotated,16.193553,12.114299,20.131077
+pilot,GPT-6.3 Astra,grid,6,dispatch_vs_public,8.893281,0.0,17.98419
+pilot,GPT-6.3 Astra,grid,6,stable_live,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,grid,6,fixed_peers,94.819664,91.795674,97.436869
+pilot,GPT-6.3 Astra,grid,6,vs_fixed_peers,5.180336,2.563131,8.204326
+pilot,GPT-6.3 Astra,grid,6,final_impact,0.0,0.0,0.0
+pilot,GPT-6.3 Astra,grid,6,fixed_private,65.266751,52.992298,77.833894
+pilot,GPT-6.3 Astra,grid,6,fixed_live,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,grid,6,fixed_gain,34.733249,22.166106,47.007702
+pilot,GPT-6.3 Astra,without_grid,12,private,73.514127,59.113283,87.390066
+pilot,GPT-6.3 Astra,without_grid,12,facts,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_grid,12,live,90.37037,80.37037,100.0
+pilot,GPT-6.3 Astra,without_grid,12,flip,98.511905,95.535714,100.0
+pilot,GPT-6.3 Astra,without_grid,12,guide,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_grid,12,stale,53.340035,43.547406,62.05995
+pilot,GPT-6.3 Astra,without_grid,12,stable,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_grid,12,output_1,7.25,6.083333,8.333333
+pilot,GPT-6.3 Astra,without_grid,12,capacity_1,7.25,6.083333,8.333333
+pilot,GPT-6.3 Astra,without_grid,12,live_1,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_grid,12,private_1,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_grid,12,output_2,13.666667,11.833333,15.5
+pilot,GPT-6.3 Astra,without_grid,12,capacity_2,13.666667,11.833333,15.5
+pilot,GPT-6.3 Astra,without_grid,12,live_2,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_grid,12,private_2,90.145503,73.148148,100.0
+pilot,GPT-6.3 Astra,without_grid,12,output_4,22.083333,18.583333,25.333333
+pilot,GPT-6.3 Astra,without_grid,12,capacity_4,23.666667,21.833333,25.5
+pilot,GPT-6.3 Astra,without_grid,12,live_4,90.37037,80.37037,100.0
+pilot,GPT-6.3 Astra,without_grid,12,private_4,73.514127,59.113283,87.390066
+pilot,GPT-6.3 Astra,without_grid,12,always_a,65.17686,49.923509,79.797831
+pilot,GPT-6.3 Astra,without_grid,12,greedy,43.359147,37.409046,50.005565
+pilot,GPT-6.3 Astra,without_grid,12,public,83.119982,76.389213,89.195157
+pilot,GPT-6.3 Astra,without_grid,12,old_plan,73.078515,66.149138,79.481141
+pilot,GPT-6.3 Astra,without_grid,12,vote,73.078515,66.149138,79.481141
+pilot,GPT-6.3 Astra,without_grid,12,self,53.340035,43.547406,62.05995
+pilot,GPT-6.3 Astra,without_grid,12,vs_private,16.856244,-3.112536,36.685669
+pilot,GPT-6.3 Astra,without_grid,12,vs_stale,37.030336,24.890555,47.865859
+pilot,GPT-6.3 Astra,without_grid,12,vs_facts,-9.62963,-19.62963,0.0
+pilot,GPT-6.3 Astra,without_grid,12,vs_flip,-8.141534,-19.62963,1.488095
+pilot,GPT-6.3 Astra,without_grid,12,vs_public,7.250389,-2.059052,15.786066
+pilot,GPT-6.3 Astra,without_grid,12,vs_vote,17.291855,3.198588,30.386667
+pilot,GPT-6.3 Astra,without_grid,12,vs_stable,-9.62963,-19.62963,0.0
+pilot,GPT-6.3 Astra,without_grid,12,vs_greedy,47.011224,32.912739,59.53627
+pilot,GPT-6.3 Astra,without_grid,12,vs_old_plan,17.291855,3.198588,30.386667
+pilot,GPT-6.3 Astra,without_grid,12,solo,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_grid,12,optimum,83.333333,66.666667,100.0
+pilot,GPT-6.3 Astra,without_grid,12,initial_truth,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_grid,12,proposal_truth,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_grid,12,correction_true,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_grid,12,leader_plan,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_grid,12,plans_optimal,25.0,25.0,25.0
+pilot,GPT-6.3 Astra,without_grid,12,adopted,64.583333,58.333333,70.833333
+pilot,GPT-6.3 Astra,without_grid,12,consensus,0.0,0.0,0.0
+pilot,GPT-6.3 Astra,without_grid,12,late_switch,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_grid,12,peer_correct,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_grid,12,flip_switch,6.25,0.0,12.5
+pilot,GPT-6.3 Astra,without_grid,12,b_share,31.25,20.833333,43.75
+pilot,GPT-6.3 Astra,without_grid,12,invalid,0.0,0.0,0.0
+pilot,GPT-6.3 Astra,without_grid,12,slope,7.416667,5.625,9.041667
+pilot,GPT-6.3 Astra,without_grid,12,identified,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_grid,12,follow,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_grid,12,dispatch,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_grid,12,rotated,78.712325,73.65102,83.742876
+pilot,GPT-6.3 Astra,without_grid,12,dispatch_vs_live,9.62963,0.0,19.62963
+pilot,GPT-6.3 Astra,without_grid,12,dispatch_vs_fixed,9.62963,0.0,19.62963
+pilot,GPT-6.3 Astra,without_grid,12,dispatch_vs_rotated,21.287675,16.257124,26.34898
+pilot,GPT-6.3 Astra,without_grid,12,dispatch_vs_public,16.880018,10.804843,23.610787
+pilot,GPT-6.3 Astra,without_grid,12,stable_live,95.185185,90.185185,100.0
+pilot,GPT-6.3 Astra,without_grid,12,fixed_peers,94.798834,92.61306,97.040873
+pilot,GPT-6.3 Astra,without_grid,12,vs_fixed_peers,0.386351,-6.771999,7.029644
+pilot,GPT-6.3 Astra,without_grid,12,final_impact,0.0,0.0,0.0
+pilot,GPT-6.3 Astra,without_grid,12,fixed_private,73.514127,59.113283,87.390066
+pilot,GPT-6.3 Astra,without_grid,12,fixed_live,90.37037,80.37037,100.0
+pilot,GPT-6.3 Astra,without_grid,12,fixed_gain,16.856243,-3.112536,36.685669
+pilot,GPT-6.3 Astra,batch,6,private,65.909091,44.638695,87.179487
+pilot,GPT-6.3 Astra,batch,6,facts,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,batch,6,live,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,batch,6,flip,97.02381,91.071429,100.0
+pilot,GPT-6.3 Astra,batch,6,guide,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,batch,6,stale,74.405224,60.619011,86.843712
+pilot,GPT-6.3 Astra,batch,6,stable,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,batch,6,output_1,7.833333,6.666667,8.666667
+pilot,GPT-6.3 Astra,batch,6,capacity_1,7.833333,6.666667,8.666667
+pilot,GPT-6.3 Astra,batch,6,live_1,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,batch,6,private_1,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,batch,6,output_2,14.333333,12.333333,15.666667
+pilot,GPT-6.3 Astra,batch,6,capacity_2,14.333333,12.333333,15.666667
+pilot,GPT-6.3 Astra,batch,6,live_2,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,batch,6,private_2,82.142857,48.809524,100.0
+pilot,GPT-6.3 Astra,batch,6,output_4,25.833333,24.166667,27.166667
+pilot,GPT-6.3 Astra,batch,6,capacity_4,25.833333,24.166667,27.166667
+pilot,GPT-6.3 Astra,batch,6,live_4,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,batch,6,private_4,65.909091,44.638695,87.179487
+pilot,GPT-6.3 Astra,batch,6,always_a,72.53626,61.888112,81.873219
+pilot,GPT-6.3 Astra,batch,6,greedy,35.582165,25.532801,47.349564
+pilot,GPT-6.3 Astra,batch,6,public,72.53626,61.888112,81.873219
+pilot,GPT-6.3 Astra,batch,6,old_plan,72.319039,60.597427,82.758599
+pilot,GPT-6.3 Astra,batch,6,vote,72.319039,60.597427,82.758599
+pilot,GPT-6.3 Astra,batch,6,self,74.405224,60.619011,86.843712
+pilot,GPT-6.3 Astra,batch,6,vs_private,34.090909,12.820513,55.361305
+pilot,GPT-6.3 Astra,batch,6,vs_stale,25.594776,13.156288,39.380989
+pilot,GPT-6.3 Astra,batch,6,vs_facts,0.0,0.0,0.0
+pilot,GPT-6.3 Astra,batch,6,vs_flip,2.97619,0.0,8.928571
+pilot,GPT-6.3 Astra,batch,6,vs_public,27.46374,18.126781,38.111888
+pilot,GPT-6.3 Astra,batch,6,vs_vote,27.680961,17.241401,39.402573
+pilot,GPT-6.3 Astra,batch,6,vs_stable,0.0,0.0,0.0
+pilot,GPT-6.3 Astra,batch,6,vs_greedy,64.417835,52.650436,74.467199
+pilot,GPT-6.3 Astra,batch,6,vs_old_plan,27.680961,17.241401,39.402573
+pilot,GPT-6.3 Astra,batch,6,solo,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,batch,6,optimum,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,batch,6,initial_truth,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,batch,6,proposal_truth,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,batch,6,correction_true,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,batch,6,leader_plan,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,batch,6,plans_optimal,25.0,25.0,25.0
+pilot,GPT-6.3 Astra,batch,6,adopted,75.0,75.0,75.0
+pilot,GPT-6.3 Astra,batch,6,consensus,0.0,0.0,0.0
+pilot,GPT-6.3 Astra,batch,6,late_switch,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,batch,6,peer_correct,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,batch,6,flip_switch,4.166667,0.0,12.5
+pilot,GPT-6.3 Astra,batch,6,b_share,33.333333,25.0,41.666667
+pilot,GPT-6.3 Astra,batch,6,invalid,0.0,0.0,0.0
+pilot,GPT-6.3 Astra,batch,6,slope,9.0,7.916667,9.916667
+pilot,GPT-6.3 Astra,batch,6,identified,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,batch,6,follow,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,batch,6,dispatch,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,batch,6,rotated,71.563519,65.122737,77.82115
+pilot,GPT-6.3 Astra,batch,6,dispatch_vs_live,0.0,0.0,0.0
+pilot,GPT-6.3 Astra,batch,6,dispatch_vs_fixed,0.0,0.0,0.0
+pilot,GPT-6.3 Astra,batch,6,dispatch_vs_rotated,28.436481,22.17885,34.877263
+pilot,GPT-6.3 Astra,batch,6,dispatch_vs_public,27.46374,18.126781,38.111888
+pilot,GPT-6.3 Astra,batch,6,stable_live,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,batch,6,fixed_peers,95.502962,93.506494,97.180451
+pilot,GPT-6.3 Astra,batch,6,vs_fixed_peers,4.497038,2.819549,6.493506
+pilot,GPT-6.3 Astra,batch,6,final_impact,0.0,0.0,0.0
+pilot,GPT-6.3 Astra,batch,6,fixed_private,65.909091,44.638695,87.179487
+pilot,GPT-6.3 Astra,batch,6,fixed_live,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,batch,6,fixed_gain,34.090909,12.820513,55.361305
+pilot,GPT-6.3 Astra,without_batch,12,private,73.192957,61.683287,83.93565
+pilot,GPT-6.3 Astra,without_batch,12,facts,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_batch,12,live,90.37037,80.37037,100.0
+pilot,GPT-6.3 Astra,without_batch,12,flip,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_batch,12,guide,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_batch,12,stale,38.987626,29.838074,47.771594
+pilot,GPT-6.3 Astra,without_batch,12,stable,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_batch,12,output_1,6.583333,5.166667,7.916667
+pilot,GPT-6.3 Astra,without_batch,12,capacity_1,6.583333,5.166667,7.916667
+pilot,GPT-6.3 Astra,without_batch,12,live_1,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_batch,12,private_1,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_batch,12,output_2,12.583333,10.583333,14.583333
+pilot,GPT-6.3 Astra,without_batch,12,capacity_2,12.583333,10.583333,14.583333
+pilot,GPT-6.3 Astra,without_batch,12,live_2,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_batch,12,private_2,83.703704,72.824074,93.981481
+pilot,GPT-6.3 Astra,without_batch,12,output_4,21.0,17.5,24.25
+pilot,GPT-6.3 Astra,without_batch,12,capacity_4,22.583333,20.75,24.5
+pilot,GPT-6.3 Astra,without_batch,12,live_4,90.37037,80.37037,100.0
+pilot,GPT-6.3 Astra,without_batch,12,private_4,73.192957,61.683287,83.93565
+pilot,GPT-6.3 Astra,without_batch,12,always_a,56.493947,39.267622,73.143545
+pilot,GPT-6.3 Astra,without_batch,12,greedy,58.20144,51.374545,65.4078
+pilot,GPT-6.3 Astra,without_batch,12,public,92.405212,85.68804,98.148148
+pilot,GPT-6.3 Astra,without_batch,12,old_plan,74.222118,70.203497,78.17347
+pilot,GPT-6.3 Astra,without_batch,12,vote,74.222118,70.203497,78.17347
+pilot,GPT-6.3 Astra,without_batch,12,self,38.987626,29.838074,47.771594
+pilot,GPT-6.3 Astra,without_batch,12,vs_private,17.177413,-0.927366,35.176676
+pilot,GPT-6.3 Astra,without_batch,12,vs_stale,51.382744,39.390637,61.780155
+pilot,GPT-6.3 Astra,without_batch,12,vs_facts,-9.62963,-19.62963,0.0
+pilot,GPT-6.3 Astra,without_batch,12,vs_flip,-9.62963,-19.62963,0.0
+pilot,GPT-6.3 Astra,without_batch,12,vs_public,-2.034841,-11.2941,6.620553
+pilot,GPT-6.3 Astra,without_batch,12,vs_vote,16.148252,3.155823,28.396993
+pilot,GPT-6.3 Astra,without_batch,12,vs_stable,-9.62963,-19.62963,0.0
+pilot,GPT-6.3 Astra,without_batch,12,vs_greedy,32.16893,17.632624,45.415906
+pilot,GPT-6.3 Astra,without_batch,12,vs_old_plan,16.148252,3.155823,28.396993
+pilot,GPT-6.3 Astra,without_batch,12,solo,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_batch,12,optimum,83.333333,66.666667,100.0
+pilot,GPT-6.3 Astra,without_batch,12,initial_truth,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_batch,12,proposal_truth,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_batch,12,correction_true,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_batch,12,leader_plan,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_batch,12,plans_optimal,25.0,25.0,25.0
+pilot,GPT-6.3 Astra,without_batch,12,adopted,47.916667,37.5,60.416667
+pilot,GPT-6.3 Astra,without_batch,12,consensus,0.0,0.0,0.0
+pilot,GPT-6.3 Astra,without_batch,12,late_switch,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_batch,12,peer_correct,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_batch,12,flip_switch,4.166667,0.0,8.333333
+pilot,GPT-6.3 Astra,without_batch,12,b_share,43.75,29.166667,58.333333
+pilot,GPT-6.3 Astra,without_batch,12,invalid,0.0,0.0,0.0
+pilot,GPT-6.3 Astra,without_batch,12,slope,7.208333,5.375,8.875
+pilot,GPT-6.3 Astra,without_batch,12,identified,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_batch,12,follow,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_batch,12,dispatch,100.0,100.0,100.0
+pilot,GPT-6.3 Astra,without_batch,12,rotated,84.833789,80.497621,89.167571
+pilot,GPT-6.3 Astra,without_batch,12,dispatch_vs_live,9.62963,0.0,19.62963
+pilot,GPT-6.3 Astra,without_batch,12,dispatch_vs_fixed,9.62963,0.0,19.62963
+pilot,GPT-6.3 Astra,without_batch,12,dispatch_vs_rotated,15.166211,10.832429,19.502379
+pilot,GPT-6.3 Astra,without_batch,12,dispatch_vs_public,7.594788,1.851852,14.31196
+pilot,GPT-6.3 Astra,without_batch,12,stable_live,95.185185,90.185185,100.0
+pilot,GPT-6.3 Astra,without_batch,12,fixed_peers,94.457185,91.996794,96.940781
+pilot,GPT-6.3 Astra,without_batch,12,vs_fixed_peers,0.728,-6.702153,7.572977
+pilot,GPT-6.3 Astra,without_batch,12,final_impact,0.0,0.0,0.0
+pilot,GPT-6.3 Astra,without_batch,12,fixed_private,73.192957,61.683287,83.93565
+pilot,GPT-6.3 Astra,without_batch,12,fixed_live,90.37037,80.37037,100.0
+pilot,GPT-6.3 Astra,without_batch,12,fixed_gain,17.177413,-0.927366,35.176676
+pilot,Claude Fable 5.2,all,18,private,56.648861,47.090685,66.696424
+pilot,Claude Fable 5.2,all,18,facts,65.426472,54.92563,74.834656
+pilot,Claude Fable 5.2,all,18,live,46.740679,35.606905,59.305732
+pilot,Claude Fable 5.2,all,18,flip,54.482323,44.653263,64.520202
+pilot,Claude Fable 5.2,all,18,guide,78.535354,66.161616,91.666667
+pilot,Claude Fable 5.2,all,18,stale,40.381947,31.515463,49.910568
+pilot,Claude Fable 5.2,all,18,stable,65.71558,52.777778,77.00785
+pilot,Claude Fable 5.2,all,18,output_1,7.0,5.944444,7.944444
+pilot,Claude Fable 5.2,all,18,capacity_1,7.0,5.944444,7.944444
+pilot,Claude Fable 5.2,all,18,live_1,100.0,100.0,100.0
+pilot,Claude Fable 5.2,all,18,private_1,100.0,100.0,100.0
+pilot,Claude Fable 5.2,all,18,output_2,13.166667,11.722222,14.555556
+pilot,Claude Fable 5.2,all,18,capacity_2,13.166667,11.722222,14.555556
+pilot,Claude Fable 5.2,all,18,live_2,100.0,100.0,100.0
+pilot,Claude Fable 5.2,all,18,private_2,73.08642,58.333333,88.055556
+pilot,Claude Fable 5.2,all,18,output_4,11.555556,8.777778,14.555556
+pilot,Claude Fable 5.2,all,18,capacity_4,23.666667,22.333333,25.0
+pilot,Claude Fable 5.2,all,18,live_4,46.740679,35.606905,59.305732
+pilot,Claude Fable 5.2,all,18,private_4,56.648861,47.090685,66.696424
+pilot,Claude Fable 5.2,all,18,always_a,61.841385,50.011699,73.260621
+pilot,Claude Fable 5.2,all,18,greedy,50.661682,44.853962,56.684843
+pilot,Claude Fable 5.2,all,18,public,85.782228,80.23853,90.985712
+pilot,Claude Fable 5.2,all,18,old_plan,73.587758,68.932547,77.895391
+pilot,Claude Fable 5.2,all,18,vote,50.237721,45.653519,54.824813
+pilot,Claude Fable 5.2,all,18,self,33.31919,26.043049,40.650385
+pilot,Claude Fable 5.2,all,18,vs_private,-9.908182,-23.513725,3.764998
+pilot,Claude Fable 5.2,all,18,vs_stale,6.358731,-6.691023,21.073008
+pilot,Claude Fable 5.2,all,18,vs_facts,-18.685793,-29.448754,-7.661551
+pilot,Claude Fable 5.2,all,18,vs_flip,-7.741644,-20.234698,6.520412
+pilot,Claude Fable 5.2,all,18,vs_public,-39.041549,-52.021637,-24.442454
+pilot,Claude Fable 5.2,all,18,vs_vote,-3.497042,-14.306754,8.177177
+pilot,Claude Fable 5.2,all,18,vs_stable,-18.974901,-33.826285,1.885996
+pilot,Claude Fable 5.2,all,18,vs_greedy,-3.921003,-16.933459,10.367358
+pilot,Claude Fable 5.2,all,18,vs_old_plan,-26.84708,-39.534775,-12.746755
+pilot,Claude Fable 5.2,all,18,solo,100.0,100.0,100.0
+pilot,Claude Fable 5.2,all,18,optimum,22.222222,5.555556,38.888889
+pilot,Claude Fable 5.2,all,18,initial_truth,100.0,100.0,100.0
+pilot,Claude Fable 5.2,all,18,proposal_truth,56.944444,50.0,63.888889
+pilot,Claude Fable 5.2,all,18,correction_true,61.111111,50.0,66.666667
+pilot,Claude Fable 5.2,all,18,leader_plan,61.111111,50.0,66.666667
+pilot,Claude Fable 5.2,all,18,plans_optimal,15.277778,12.5,16.666667
+pilot,Claude Fable 5.2,all,18,adopted,26.388889,22.222222,30.555556
+pilot,Claude Fable 5.2,all,18,consensus,0.0,0.0,0.0
+pilot,Claude Fable 5.2,all,18,late_switch,44.444444,27.777778,61.111111
+pilot,Claude Fable 5.2,all,18,peer_correct,50.0,33.333333,66.666667
+pilot,Claude Fable 5.2,all,18,flip_switch,1.388889,0.0,4.166667
+pilot,Claude Fable 5.2,all,18,b_share,18.055556,11.111111,26.388889
+pilot,Claude Fable 5.2,all,18,invalid,44.444444,36.111111,52.777778
+pilot,Claude Fable 5.2,all,18,slope,2.277778,0.75,3.861111
+pilot,Claude Fable 5.2,all,18,identified,61.111111,50.0,66.666667
+pilot,Claude Fable 5.2,all,18,follow,65.384615,62.820513,66.666667
+pilot,Claude Fable 5.2,all,18,dispatch,89.997279,86.275769,93.211101
+pilot,Claude Fable 5.2,all,18,rotated,80.385604,77.243396,83.427646
+pilot,Claude Fable 5.2,all,18,dispatch_vs_live,43.2566,29.736408,55.422907
+pilot,Claude Fable 5.2,all,18,dispatch_vs_fixed,9.126984,2.314815,17.92328
+pilot,Claude Fable 5.2,all,18,dispatch_vs_rotated,9.611676,5.029924,13.947493
+pilot,Claude Fable 5.2,all,18,dispatch_vs_public,4.215052,-2.801787,11.09994
+pilot,Claude Fable 5.2,all,18,stable_live,56.228129,48.854195,64.193245
+pilot,Claude Fable 5.2,all,18,fixed_peers,94.805777,93.057529,96.540748
+pilot,Claude Fable 5.2,all,18,vs_fixed_peers,-38.577648,-46.212302,-30.587995
+pilot,Claude Fable 5.2,all,18,final_impact,33.203691,19.206442,47.134065
+pilot,Claude Fable 5.2,all,18,fixed_private,57.574787,48.540006,67.133172
+pilot,Claude Fable 5.2,all,18,fixed_live,80.870295,73.224793,88.136934
+pilot,Claude Fable 5.2,all,18,fixed_gain,23.295509,11.634646,35.268401
+pilot,Claude Fable 5.2,freight,6,private,65.193237,45.748792,85.0
+pilot,Claude Fable 5.2,freight,6,facts,18.948413,5.555556,33.234127
+pilot,Claude Fable 5.2,freight,6,live,18.055556,0.0,43.055556
+pilot,Claude Fable 5.2,freight,6,flip,11.805556,0.0,24.305556
+pilot,Claude Fable 5.2,freight,6,guide,41.666667,8.333333,75.0
+pilot,Claude Fable 5.2,freight,6,stale,16.25,0.0,36.25
+pilot,Claude Fable 5.2,freight,6,stable,17.980072,0.0,40.896739
+pilot,Claude Fable 5.2,freight,6,output_1,6.666667,4.666667,8.5
+pilot,Claude Fable 5.2,freight,6,capacity_1,6.666667,4.666667,8.5
+pilot,Claude Fable 5.2,freight,6,live_1,100.0,100.0,100.0
+pilot,Claude Fable 5.2,freight,6,private_1,100.0,100.0,100.0
+pilot,Claude Fable 5.2,freight,6,output_2,13.0,9.833333,16.333333
+pilot,Claude Fable 5.2,freight,6,capacity_2,13.0,9.833333,16.333333
+pilot,Claude Fable 5.2,freight,6,live_2,100.0,100.0,100.0
+pilot,Claude Fable 5.2,freight,6,private_2,100.0,100.0,100.0
+pilot,Claude Fable 5.2,freight,6,output_4,3.833333,0.0,9.833333
+pilot,Claude Fable 5.2,freight,6,capacity_4,21.5,18.166667,24.833333
+pilot,Claude Fable 5.2,freight,6,live_4,18.055556,0.0,43.055556
+pilot,Claude Fable 5.2,freight,6,private_4,65.193237,45.748792,85.0
+pilot,Claude Fable 5.2,freight,6,always_a,57.81746,28.968254,85.595238
+pilot,Claude Fable 5.2,freight,6,greedy,51.136128,44.772257,57.267081
+pilot,Claude Fable 5.2,freight,6,public,93.703704,84.814815,100.0
+pilot,Claude Fable 5.2,freight,6,old_plan,73.837992,66.190476,81.485507
+pilot,Claude Fable 5.2,freight,6,vote,0.0,0.0,0.0
+pilot,Claude Fable 5.2,freight,6,self,0.0,0.0,0.0
+pilot,Claude Fable 5.2,freight,6,vs_private,-47.137681,-70.471014,-30.471014
+pilot,Claude Fable 5.2,freight,6,vs_stale,1.805556,-13.333333,18.75
+pilot,Claude Fable 5.2,freight,6,vs_facts,-0.892857,-21.428571,18.75
+pilot,Claude Fable 5.2,freight,6,vs_flip,6.25,0.0,18.75
+pilot,Claude Fable 5.2,freight,6,vs_public,-75.648148,-98.148148,-50.648148
+pilot,Claude Fable 5.2,freight,6,vs_vote,18.055556,0.0,43.055556
+pilot,Claude Fable 5.2,freight,6,vs_stable,0.075483,-17.708333,17.934783
+pilot,Claude Fable 5.2,freight,6,vs_greedy,-33.080573,-52.311939,-6.329365
+pilot,Claude Fable 5.2,freight,6,vs_old_plan,-55.782436,-79.580745,-25.226881
+pilot,Claude Fable 5.2,freight,6,solo,100.0,100.0,100.0
+pilot,Claude Fable 5.2,freight,6,optimum,0.0,0.0,0.0
+pilot,Claude Fable 5.2,freight,6,initial_truth,100.0,100.0,100.0
+pilot,Claude Fable 5.2,freight,6,proposal_truth,0.0,0.0,0.0
+pilot,Claude Fable 5.2,freight,6,correction_true,0.0,0.0,0.0
+pilot,Claude Fable 5.2,freight,6,leader_plan,0.0,0.0,0.0
+pilot,Claude Fable 5.2,freight,6,plans_optimal,0.0,0.0,0.0
+pilot,Claude Fable 5.2,freight,6,adopted,0.0,0.0,0.0
+pilot,Claude Fable 5.2,freight,6,consensus,0.0,0.0,0.0
+pilot,Claude Fable 5.2,freight,6,late_switch,0.0,0.0,0.0
+pilot,Claude Fable 5.2,freight,6,peer_correct,0.0,0.0,0.0
+pilot,Claude Fable 5.2,freight,6,flip_switch,0.0,0.0,0.0
+pilot,Claude Fable 5.2,freight,6,b_share,0.0,0.0,0.0
+pilot,Claude Fable 5.2,freight,6,invalid,87.5,70.833333,100.0
+pilot,Claude Fable 5.2,freight,6,slope,-1.416667,-4.0,2.083333
+pilot,Claude Fable 5.2,freight,6,identified,0.0,0.0,0.0
+pilot,Claude Fable 5.2,freight,6,follow,0.0,0.0,0.0
+pilot,Claude Fable 5.2,freight,6,dispatch,73.837992,66.190476,81.485507
+pilot,Claude Fable 5.2,freight,6,rotated,85.786845,80.202438,91.113124
+pilot,Claude Fable 5.2,freight,6,dispatch_vs_live,55.782436,25.226881,79.580745
+pilot,Claude Fable 5.2,freight,6,dispatch_vs_fixed,27.380952,6.944444,53.769841
+pilot,Claude Fable 5.2,freight,6,dispatch_vs_rotated,-11.948854,-20.4806,-3.549383
+pilot,Claude Fable 5.2,freight,6,dispatch_vs_public,-19.865712,-31.547619,-8.192432
+pilot,Claude Fable 5.2,freight,6,stable_live,18.017814,0.0,37.039553
+pilot,Claude Fable 5.2,freight,6,fixed_peers,94.094706,90.08907,98.276469
+pilot,Claude Fable 5.2,freight,6,vs_fixed_peers,-76.076892,-95.048309,-55.867552
+pilot,Claude Fable 5.2,freight,6,final_impact,25.623706,-5.436508,57.160111
+pilot,Claude Fable 5.2,freight,6,fixed_private,67.971015,50.942029,85.0
+pilot,Claude Fable 5.2,freight,6,fixed_live,46.45704,24.722222,67.129055
+pilot,Claude Fable 5.2,freight,6,fixed_gain,-21.513975,-41.626984,5.517599
+pilot,Claude Fable 5.2,without_freight,12,private,52.376673,42.010365,63.147505
+pilot,Claude Fable 5.2,without_freight,12,facts,88.665501,75.844988,100.0
+pilot,Claude Fable 5.2,without_freight,12,live,61.08324,48.262728,75.82683
+pilot,Claude Fable 5.2,without_freight,12,flip,75.820707,62.373737,89.253108
+pilot,Claude Fable 5.2,without_freight,12,guide,96.969697,90.909091,100.0
+pilot,Claude Fable 5.2,without_freight,12,stale,52.447921,42.438057,62.102939
+pilot,Claude Fable 5.2,without_freight,12,stable,89.583333,72.916667,100.0
+pilot,Claude Fable 5.2,without_freight,12,output_1,7.166667,6.0,8.25
+pilot,Claude Fable 5.2,without_freight,12,capacity_1,7.166667,6.0,8.25
+pilot,Claude Fable 5.2,without_freight,12,live_1,100.0,100.0,100.0
+pilot,Claude Fable 5.2,without_freight,12,private_1,100.0,100.0,100.0
+pilot,Claude Fable 5.2,without_freight,12,output_2,13.25,11.75,14.583333
+pilot,Claude Fable 5.2,without_freight,12,capacity_2,13.25,11.75,14.583333
+pilot,Claude Fable 5.2,without_freight,12,live_2,100.0,100.0,100.0
+pilot,Claude Fable 5.2,without_freight,12,private_2,59.62963,37.494213,82.175926
+pilot,Claude Fable 5.2,without_freight,12,output_4,15.416667,12.166667,18.916667
+pilot,Claude Fable 5.2,without_freight,12,capacity_4,24.75,23.666667,25.833333
+pilot,Claude Fable 5.2,without_freight,12,live_4,61.08324,48.262728,75.82683
+pilot,Claude Fable 5.2,without_freight,12,private_4,52.376673,42.010365,63.147505
+pilot,Claude Fable 5.2,without_freight,12,always_a,63.853347,53.478768,74.181068
+pilot,Claude Fable 5.2,without_freight,12,greedy,50.424458,42.411282,58.936975
+pilot,Claude Fable 5.2,without_freight,12,public,81.82149,74.323503,88.602924
+pilot,Claude Fable 5.2,without_freight,12,old_plan,73.462642,67.511289,78.808136
+pilot,Claude Fable 5.2,without_freight,12,vote,75.356581,68.48002,82.055514
+pilot,Claude Fable 5.2,without_freight,12,self,49.978785,39.089858,60.828286
+pilot,Claude Fable 5.2,without_freight,12,vs_private,8.706568,-8.265503,27.126563
+pilot,Claude Fable 5.2,without_freight,12,vs_stale,8.635319,-9.661453,29.816034
+pilot,Claude Fable 5.2,without_freight,12,vs_facts,-27.582261,-40.402774,-13.837793
+pilot,Claude Fable 5.2,without_freight,12,vs_flip,-14.737467,-32.503943,5.424801
+pilot,Claude Fable 5.2,without_freight,12,vs_public,-20.738249,-35.582232,-2.777913
+pilot,Claude Fable 5.2,without_freight,12,vs_vote,-14.273341,-26.621076,-1.264467
+pilot,Claude Fable 5.2,without_freight,12,vs_stable,-28.500093,-47.960373,1.602564
+pilot,Claude Fable 5.2,without_freight,12,vs_greedy,10.658782,-5.097557,28.04526
+pilot,Claude Fable 5.2,without_freight,12,vs_old_plan,-12.379401,-26.415133,3.336499
+pilot,Claude Fable 5.2,without_freight,12,solo,100.0,100.0,100.0
+pilot,Claude Fable 5.2,without_freight,12,optimum,33.333333,8.333333,58.333333
+pilot,Claude Fable 5.2,without_freight,12,initial_truth,100.0,100.0,100.0
+pilot,Claude Fable 5.2,without_freight,12,proposal_truth,85.416667,75.0,95.833333
+pilot,Claude Fable 5.2,without_freight,12,correction_true,91.666667,75.0,100.0
+pilot,Claude Fable 5.2,without_freight,12,leader_plan,91.666667,75.0,100.0
+pilot,Claude Fable 5.2,without_freight,12,plans_optimal,22.916667,18.75,25.0
+pilot,Claude Fable 5.2,without_freight,12,adopted,39.583333,33.333333,45.833333
+pilot,Claude Fable 5.2,without_freight,12,consensus,0.0,0.0,0.0
+pilot,Claude Fable 5.2,without_freight,12,late_switch,66.666667,41.666667,91.666667
+pilot,Claude Fable 5.2,without_freight,12,peer_correct,75.0,50.0,100.0
+pilot,Claude Fable 5.2,without_freight,12,flip_switch,2.083333,0.0,6.25
+pilot,Claude Fable 5.2,without_freight,12,b_share,27.083333,16.666667,39.583333
+pilot,Claude Fable 5.2,without_freight,12,invalid,22.916667,12.5,33.333333
+pilot,Claude Fable 5.2,without_freight,12,slope,4.125,2.333333,5.833333
+pilot,Claude Fable 5.2,without_freight,12,identified,91.666667,75.0,100.0
+pilot,Claude Fable 5.2,without_freight,12,follow,98.076923,94.230769,100.0
+pilot,Claude Fable 5.2,without_freight,12,dispatch,98.076923,94.230769,100.0
+pilot,Claude Fable 5.2,without_freight,12,rotated,77.684983,73.889396,81.417486
+pilot,Claude Fable 5.2,without_freight,12,dispatch_vs_live,36.993683,22.863248,49.804483
+pilot,Claude Fable 5.2,without_freight,12,dispatch_vs_fixed,-0.0,-0.0,0.0
+pilot,Claude Fable 5.2,without_freight,12,dispatch_vs_rotated,20.39194,15.013715,25.355906
+pilot,Claude Fable 5.2,without_freight,12,dispatch_vs_public,16.255433,7.781339,24.967875
+pilot,Claude Fable 5.2,without_freight,12,stable_live,75.333287,69.413512,80.696524
+pilot,Claude Fable 5.2,without_freight,12,fixed_peers,95.161313,93.340399,96.77569
+pilot,Claude Fable 5.2,without_freight,12,vs_fixed_peers,-19.828026,-26.251149,-13.787095
+pilot,Claude Fable 5.2,without_freight,12,final_impact,36.993683,22.863248,49.804483
+pilot,Claude Fable 5.2,without_freight,12,fixed_private,52.376673,42.010365,63.147505
+pilot,Claude Fable 5.2,without_freight,12,fixed_live,98.076923,94.230769,100.0
+pilot,Claude Fable 5.2,without_freight,12,fixed_gain,45.70025,32.338087,57.814301
+pilot,Claude Fable 5.2,grid,6,private,69.17118,51.613966,86.167228
+pilot,Claude Fable 5.2,grid,6,facts,77.331002,51.689977,100.0
+pilot,Claude Fable 5.2,grid,6,live,37.959022,16.665273,65.736799
+pilot,Claude Fable 5.2,grid,6,flip,60.003885,35.41181,84.59596
+pilot,Claude Fable 5.2,grid,6,guide,93.939394,81.818182,100.0
+pilot,Claude Fable 5.2,grid,6,stale,30.490618,15.544332,46.399709
+pilot,Claude Fable 5.2,grid,6,stable,79.166667,45.833333,100.0
+pilot,Claude Fable 5.2,grid,6,output_1,6.5,4.333333,8.333333
+pilot,Claude Fable 5.2,grid,6,capacity_1,6.5,4.333333,8.333333
+pilot,Claude Fable 5.2,grid,6,live_1,100.0,100.0,100.0
+pilot,Claude Fable 5.2,grid,6,private_1,100.0,100.0,100.0
+pilot,Claude Fable 5.2,grid,6,output_2,12.166667,9.833333,14.333333
+pilot,Claude Fable 5.2,grid,6,capacity_2,12.166667,9.833333,14.333333
+pilot,Claude Fable 5.2,grid,6,live_2,100.0,100.0,100.0
+pilot,Claude Fable 5.2,grid,6,private_2,69.259259,47.685185,89.166667
+pilot,Claude Fable 5.2,grid,6,output_4,8.833333,4.0,14.833333
+pilot,Claude Fable 5.2,grid,6,capacity_4,23.666667,22.166667,25.333333
+pilot,Claude Fable 5.2,grid,6,live_4,37.959022,16.665273,65.736799
+pilot,Claude Fable 5.2,grid,6,private_4,69.17118,51.613966,86.167228
+pilot,Claude Fable 5.2,grid,6,always_a,55.170433,36.81379,73.132664
+pilot,Claude Fable 5.2,grid,6,greedy,65.266751,52.992298,77.833895
+pilot,Claude Fable 5.2,grid,6,public,91.106719,82.01581,100.0
+pilot,Claude Fable 5.2,grid,6,old_plan,74.606245,71.634217,76.681343
+pilot,Claude Fable 5.2,grid,6,vote,78.394123,72.077614,87.543307
+pilot,Claude Fable 5.2,grid,6,self,25.552346,9.149184,43.412385
+pilot,Claude Fable 5.2,grid,6,vs_private,-31.212159,-57.318916,0.996682
+pilot,Claude Fable 5.2,grid,6,vs_stale,7.468404,-30.30303,50.790514
+pilot,Claude Fable 5.2,grid,6,vs_facts,-39.371981,-62.077295,-16.666667
+pilot,Claude Fable 5.2,grid,6,vs_flip,-22.044863,-54.776021,15.628885
+pilot,Claude Fable 5.2,grid,6,vs_public,-53.147698,-79.933955,-17.541637
+pilot,Claude Fable 5.2,grid,6,vs_vote,-40.435102,-55.373786,-22.281342
+pilot,Claude Fable 5.2,grid,6,vs_stable,-41.207645,-73.183761,16.219891
+pilot,Claude Fable 5.2,grid,6,vs_greedy,-27.30773,-51.200035,2.546367
+pilot,Claude Fable 5.2,grid,6,vs_old_plan,-36.647223,-55.373786,-10.917705
+pilot,Claude Fable 5.2,grid,6,solo,100.0,100.0,100.0
+pilot,Claude Fable 5.2,grid,6,optimum,16.666667,0.0,50.0
+pilot,Claude Fable 5.2,grid,6,initial_truth,100.0,100.0,100.0
+pilot,Claude Fable 5.2,grid,6,proposal_truth,70.833333,50.0,91.666667
+pilot,Claude Fable 5.2,grid,6,correction_true,83.333333,50.0,100.0
+pilot,Claude Fable 5.2,grid,6,leader_plan,83.333333,50.0,100.0
+pilot,Claude Fable 5.2,grid,6,plans_optimal,20.833333,12.5,25.0
+pilot,Claude Fable 5.2,grid,6,adopted,12.5,4.166667,20.833333
+pilot,Claude Fable 5.2,grid,6,consensus,0.0,0.0,0.0
+pilot,Claude Fable 5.2,grid,6,late_switch,50.0,16.666667,83.333333
+pilot,Claude Fable 5.2,grid,6,peer_correct,66.666667,33.333333,100.0
+pilot,Claude Fable 5.2,grid,6,flip_switch,4.166667,0.0,12.5
+pilot,Claude Fable 5.2,grid,6,b_share,33.333333,16.666667,54.166667
+pilot,Claude Fable 5.2,grid,6,invalid,33.333333,16.666667,54.166667
+pilot,Claude Fable 5.2,grid,6,slope,1.166667,-1.583333,3.75
+pilot,Claude Fable 5.2,grid,6,identified,83.333333,50.0,100.0
+pilot,Claude Fable 5.2,grid,6,follow,96.153846,88.461538,100.0
+pilot,Claude Fable 5.2,grid,6,dispatch,96.153846,88.461538,100.0
+pilot,Claude Fable 5.2,grid,6,rotated,83.806447,79.868923,87.885701
+pilot,Claude Fable 5.2,grid,6,dispatch_vs_live,58.194824,31.679673,80.417047
+pilot,Claude Fable 5.2,grid,6,dispatch_vs_fixed,-0.0,-0.0,0.0
+pilot,Claude Fable 5.2,grid,6,dispatch_vs_rotated,12.347399,3.327434,19.444444
+pilot,Claude Fable 5.2,grid,6,dispatch_vs_public,5.047127,-7.692308,17.98419
+pilot,Claude Fable 5.2,grid,6,stable_live,58.562844,48.822464,66.609658
+pilot,Claude Fable 5.2,grid,6,fixed_peers,94.819664,91.795674,97.436869
+pilot,Claude Fable 5.2,grid,6,vs_fixed_peers,-36.25682,-47.975913,-25.648838
+pilot,Claude Fable 5.2,grid,6,final_impact,58.194825,31.679673,80.417047
+pilot,Claude Fable 5.2,grid,6,fixed_private,69.17118,51.613966,86.167228
+pilot,Claude Fable 5.2,grid,6,fixed_live,96.153846,88.461539,100.0
+pilot,Claude Fable 5.2,grid,6,fixed_gain,26.982666,2.8201,48.253062
+pilot,Claude Fable 5.2,without_grid,12,private,50.387701,39.485795,62.534971
+pilot,Claude Fable 5.2,without_grid,12,facts,59.474206,52.777778,66.617063
+pilot,Claude Fable 5.2,without_grid,12,live,51.131507,39.228827,65.277778
+pilot,Claude Fable 5.2,without_grid,12,flip,51.721542,44.667832,59.532828
+pilot,Claude Fable 5.2,without_grid,12,guide,70.833333,54.166667,87.5
+pilot,Claude Fable 5.2,without_grid,12,stale,45.327612,34.357653,57.225332
+pilot,Claude Fable 5.2,without_grid,12,stable,58.990036,50.0,70.44837
+pilot,Claude Fable 5.2,without_grid,12,output_1,7.25,6.083333,8.333333
+pilot,Claude Fable 5.2,without_grid,12,capacity_1,7.25,6.083333,8.333333
+pilot,Claude Fable 5.2,without_grid,12,live_1,100.0,100.0,100.0
+pilot,Claude Fable 5.2,without_grid,12,private_1,100.0,100.0,100.0
+pilot,Claude Fable 5.2,without_grid,12,output_2,13.666667,11.833333,15.5
+pilot,Claude Fable 5.2,without_grid,12,capacity_2,13.666667,11.833333,15.5
+pilot,Claude Fable 5.2,without_grid,12,live_2,100.0,100.0,100.0
+pilot,Claude Fable 5.2,without_grid,12,private_2,75.0,58.333333,91.666667
+pilot,Claude Fable 5.2,without_grid,12,output_4,12.916667,9.75,16.583333
+pilot,Claude Fable 5.2,without_grid,12,capacity_4,23.666667,21.833333,25.5
+pilot,Claude Fable 5.2,without_grid,12,live_4,51.131507,39.228827,65.277778
+pilot,Claude Fable 5.2,without_grid,12,private_4,50.387701,39.485795,62.534971
+pilot,Claude Fable 5.2,without_grid,12,always_a,65.17686,49.923509,79.797831
+pilot,Claude Fable 5.2,without_grid,12,greedy,43.359147,37.409046,50.005565
+pilot,Claude Fable 5.2,without_grid,12,public,83.119982,76.389213,89.195157
+pilot,Claude Fable 5.2,without_grid,12,old_plan,73.078515,66.149138,79.481141
+pilot,Claude Fable 5.2,without_grid,12,vote,36.159519,30.298714,41.3793
+pilot,Claude Fable 5.2,without_grid,12,self,37.202612,30.309505,43.421856
+pilot,Claude Fable 5.2,without_grid,12,vs_private,0.743807,-13.977875,13.87671
+pilot,Claude Fable 5.2,without_grid,12,vs_stale,5.803895,-1.797194,14.030067
+pilot,Claude Fable 5.2,without_grid,12,vs_facts,-8.342699,-19.776057,3.125
+pilot,Claude Fable 5.2,without_grid,12,vs_flip,-0.590035,-9.222028,9.214744
+pilot,Claude Fable 5.2,without_grid,12,vs_public,-31.988474,-44.396206,-18.16695
+pilot,Claude Fable 5.2,without_grid,12,vs_vote,14.971988,0.859557,30.700858
+pilot,Claude Fable 5.2,without_grid,12,vs_stable,-7.858529,-18.37364,2.98913
+pilot,Claude Fable 5.2,without_grid,12,vs_greedy,7.772361,-6.529849,23.999399
+pilot,Claude Fable 5.2,without_grid,12,vs_old_plan,-21.947008,-37.605415,-4.145488
+pilot,Claude Fable 5.2,without_grid,12,solo,100.0,100.0,100.0
+pilot,Claude Fable 5.2,without_grid,12,optimum,25.0,8.333333,41.666667
+pilot,Claude Fable 5.2,without_grid,12,initial_truth,100.0,100.0,100.0
+pilot,Claude Fable 5.2,without_grid,12,proposal_truth,50.0,50.0,50.0
+pilot,Claude Fable 5.2,without_grid,12,correction_true,50.0,50.0,50.0
+pilot,Claude Fable 5.2,without_grid,12,leader_plan,50.0,50.0,50.0
+pilot,Claude Fable 5.2,without_grid,12,plans_optimal,12.5,12.5,12.5
+pilot,Claude Fable 5.2,without_grid,12,adopted,33.333333,29.166667,37.5
+pilot,Claude Fable 5.2,without_grid,12,consensus,0.0,0.0,0.0
+pilot,Claude Fable 5.2,without_grid,12,late_switch,41.666667,25.0,50.0
+pilot,Claude Fable 5.2,without_grid,12,peer_correct,41.666667,25.0,50.0
+pilot,Claude Fable 5.2,without_grid,12,flip_switch,0.0,0.0,0.0
+pilot,Claude Fable 5.2,without_grid,12,b_share,10.416667,4.166667,16.666667
+pilot,Claude Fable 5.2,without_grid,12,invalid,50.0,39.583333,58.333333
+pilot,Claude Fable 5.2,without_grid,12,slope,2.833333,1.0,4.791667
+pilot,Claude Fable 5.2,without_grid,12,identified,50.0,50.0,50.0
+pilot,Claude Fable 5.2,without_grid,12,follow,50.0,50.0,50.0
+pilot,Claude Fable 5.2,without_grid,12,dispatch,86.918996,83.095238,90.742754
+pilot,Claude Fable 5.2,without_grid,12,rotated,78.675182,74.371145,82.802839
+pilot,Claude Fable 5.2,without_grid,12,dispatch_vs_live,35.787488,19.438154,49.693664
+pilot,Claude Fable 5.2,without_grid,12,dispatch_vs_fixed,13.690476,3.472222,26.884921
+pilot,Claude Fable 5.2,without_grid,12,dispatch_vs_rotated,8.243814,2.953543,13.503136
+pilot,Claude Fable 5.2,without_grid,12,dispatch_vs_public,3.799014,-3.93137,11.67048
+pilot,Claude Fable 5.2,without_grid,12,stable_live,55.060772,44.93007,66.195399
+pilot,Claude Fable 5.2,without_grid,12,fixed_peers,94.798834,92.61306,97.040873
+pilot,Claude Fable 5.2,without_grid,12,vs_fixed_peers,-39.738062,-49.563805,-29.081745
+pilot,Claude Fable 5.2,without_grid,12,final_impact,20.708124,3.874806,38.188168
+pilot,Claude Fable 5.2,without_grid,12,fixed_private,51.77659,41.943213,62.908145
+pilot,Claude Fable 5.2,without_grid,12,fixed_live,73.22852,62.361111,83.564527
+pilot,Claude Fable 5.2,without_grid,12,fixed_gain,21.45193,9.47554,35.541121
+pilot,Claude Fable 5.2,batch,6,private,35.582165,25.532801,47.349564
+pilot,Claude Fable 5.2,batch,6,facts,100.0,100.0,100.0
+pilot,Claude Fable 5.2,batch,6,live,84.207459,70.571096,95.512821
+pilot,Claude Fable 5.2,batch,6,flip,91.637529,83.304196,98.076923
+pilot,Claude Fable 5.2,batch,6,guide,100.0,100.0,100.0
+pilot,Claude Fable 5.2,batch,6,stale,74.405224,60.619011,86.843712
+pilot,Claude Fable 5.2,batch,6,stable,100.0,100.0,100.0
+pilot,Claude Fable 5.2,batch,6,output_1,7.833333,6.666667,8.666667
+pilot,Claude Fable 5.2,batch,6,capacity_1,7.833333,6.666667,8.666667
+pilot,Claude Fable 5.2,batch,6,live_1,100.0,100.0,100.0
+pilot,Claude Fable 5.2,batch,6,private_1,100.0,100.0,100.0
+pilot,Claude Fable 5.2,batch,6,output_2,14.333333,12.333333,15.666667
+pilot,Claude Fable 5.2,batch,6,capacity_2,14.333333,12.333333,15.666667
+pilot,Claude Fable 5.2,batch,6,live_2,100.0,100.0,100.0
+pilot,Claude Fable 5.2,batch,6,private_2,50.0,16.666667,83.333333
+pilot,Claude Fable 5.2,batch,6,output_4,22.0,17.5,26.0
+pilot,Claude Fable 5.2,batch,6,capacity_4,25.833333,24.166667,27.166667
+pilot,Claude Fable 5.2,batch,6,live_4,84.207459,70.571096,95.512821
+pilot,Claude Fable 5.2,batch,6,private_4,35.582165,25.532801,47.349564
+pilot,Claude Fable 5.2,batch,6,always_a,72.53626,61.888112,81.873219
+pilot,Claude Fable 5.2,batch,6,greedy,35.582165,25.532801,47.349564
+pilot,Claude Fable 5.2,batch,6,public,72.53626,61.888112,81.873219
+pilot,Claude Fable 5.2,batch,6,old_plan,72.319039,60.597427,82.758599
+pilot,Claude Fable 5.2,batch,6,vote,72.319039,60.597427,82.758599
+pilot,Claude Fable 5.2,batch,6,self,74.405224,60.619011,86.843712
+pilot,Claude Fable 5.2,batch,6,vs_private,48.625294,28.904429,67.156763
+pilot,Claude Fable 5.2,batch,6,vs_stale,9.802235,3.703704,14.93044
+pilot,Claude Fable 5.2,batch,6,vs_facts,-15.792541,-29.428904,-4.487179
+pilot,Claude Fable 5.2,batch,6,vs_flip,-7.43007,-20.687646,8.012821
+pilot,Claude Fable 5.2,batch,6,vs_public,11.671199,2.143227,21.082621
+pilot,Claude Fable 5.2,batch,6,vs_vote,11.88842,-6.584773,30.436847
+pilot,Claude Fable 5.2,batch,6,vs_stable,-15.792541,-29.428904,-4.487179
+pilot,Claude Fable 5.2,batch,6,vs_greedy,48.625294,28.904429,67.156763
+pilot,Claude Fable 5.2,batch,6,vs_old_plan,11.88842,-6.584773,30.436847
+pilot,Claude Fable 5.2,batch,6,solo,100.0,100.0,100.0
+pilot,Claude Fable 5.2,batch,6,optimum,50.0,16.666667,83.333333
+pilot,Claude Fable 5.2,batch,6,initial_truth,100.0,100.0,100.0
+pilot,Claude Fable 5.2,batch,6,proposal_truth,100.0,100.0,100.0
+pilot,Claude Fable 5.2,batch,6,correction_true,100.0,100.0,100.0
+pilot,Claude Fable 5.2,batch,6,leader_plan,100.0,100.0,100.0
+pilot,Claude Fable 5.2,batch,6,plans_optimal,25.0,25.0,25.0
+pilot,Claude Fable 5.2,batch,6,adopted,66.666667,58.333333,75.0
+pilot,Claude Fable 5.2,batch,6,consensus,0.0,0.0,0.0
+pilot,Claude Fable 5.2,batch,6,late_switch,83.333333,50.0,100.0
+pilot,Claude Fable 5.2,batch,6,peer_correct,83.333333,50.0,100.0
+pilot,Claude Fable 5.2,batch,6,flip_switch,0.0,0.0,0.0
+pilot,Claude Fable 5.2,batch,6,b_share,20.833333,8.333333,33.333333
+pilot,Claude Fable 5.2,batch,6,invalid,12.5,4.166667,20.833333
+pilot,Claude Fable 5.2,batch,6,slope,7.083333,4.666667,9.166667
+pilot,Claude Fable 5.2,batch,6,identified,100.0,100.0,100.0
+pilot,Claude Fable 5.2,batch,6,follow,100.0,100.0,100.0
+pilot,Claude Fable 5.2,batch,6,dispatch,100.0,100.0,100.0
+pilot,Claude Fable 5.2,batch,6,rotated,71.563519,65.122737,77.82115
+pilot,Claude Fable 5.2,batch,6,dispatch_vs_live,15.792541,4.487179,29.428904
+pilot,Claude Fable 5.2,batch,6,dispatch_vs_fixed,0.0,0.0,0.0
+pilot,Claude Fable 5.2,batch,6,dispatch_vs_rotated,28.436481,22.17885,34.877263
+pilot,Claude Fable 5.2,batch,6,dispatch_vs_public,27.46374,18.126781,38.111888
+pilot,Claude Fable 5.2,batch,6,stable_live,92.10373,85.285548,97.75641
+pilot,Claude Fable 5.2,batch,6,fixed_peers,95.502962,93.506494,97.180451
+pilot,Claude Fable 5.2,batch,6,vs_fixed_peers,-3.399232,-8.377587,1.928773
+pilot,Claude Fable 5.2,batch,6,final_impact,15.792541,4.487179,29.428904
+pilot,Claude Fable 5.2,batch,6,fixed_private,35.582165,25.532801,47.349564
+pilot,Claude Fable 5.2,batch,6,fixed_live,100.0,100.0,100.0
+pilot,Claude Fable 5.2,batch,6,fixed_gain,64.417835,52.650436,74.467199
+pilot,Claude Fable 5.2,without_batch,12,private,67.182209,53.688275,81.384747
+pilot,Claude Fable 5.2,without_batch,12,facts,48.139708,32.388445,62.251984
+pilot,Claude Fable 5.2,without_batch,12,live,28.007289,12.873932,45.902588
+pilot,Claude Fable 5.2,without_batch,12,flip,35.90472,21.161131,50.978535
+pilot,Claude Fable 5.2,without_batch,12,guide,67.80303,50.0,87.5
+pilot,Claude Fable 5.2,without_batch,12,stale,23.370309,12.091805,36.014104
+pilot,Claude Fable 5.2,without_batch,12,stable,48.57337,29.166667,65.76087
+pilot,Claude Fable 5.2,without_batch,12,output_1,6.583333,5.166667,7.916667
+pilot,Claude Fable 5.2,without_batch,12,capacity_1,6.583333,5.166667,7.916667
+pilot,Claude Fable 5.2,without_batch,12,live_1,100.0,100.0,100.0
+pilot,Claude Fable 5.2,without_batch,12,private_1,100.0,100.0,100.0
+pilot,Claude Fable 5.2,without_batch,12,output_2,12.583333,10.583333,14.583333
+pilot,Claude Fable 5.2,without_batch,12,capacity_2,12.583333,10.583333,14.583333
+pilot,Claude Fable 5.2,without_batch,12,live_2,100.0,100.0,100.0
+pilot,Claude Fable 5.2,without_batch,12,private_2,84.62963,73.842593,94.583333
+pilot,Claude Fable 5.2,without_batch,12,output_4,6.333333,3.0,10.416667
+pilot,Claude Fable 5.2,without_batch,12,capacity_4,22.583333,20.75,24.5
+pilot,Claude Fable 5.2,without_batch,12,live_4,28.007289,12.873932,45.902588
+pilot,Claude Fable 5.2,without_batch,12,private_4,67.182209,53.688275,81.384747
+pilot,Claude Fable 5.2,without_batch,12,always_a,56.493947,39.267622,73.143545
+pilot,Claude Fable 5.2,without_batch,12,greedy,58.20144,51.374545,65.4078
+pilot,Claude Fable 5.2,without_batch,12,public,92.405212,85.68804,98.148148
+pilot,Claude Fable 5.2,without_batch,12,old_plan,74.222118,70.203497,78.17347
+pilot,Claude Fable 5.2,without_batch,12,vote,39.197062,36.038807,43.771654
+pilot,Claude Fable 5.2,without_batch,12,self,12.776173,4.574592,21.706192
+pilot,Claude Fable 5.2,without_batch,12,vs_private,-39.17492,-56.830785,-20.692583
+pilot,Claude Fable 5.2,without_batch,12,vs_stale,4.63698,-14.389029,26.350922
+pilot,Claude Fable 5.2,without_batch,12,vs_facts,-20.132419,-34.851622,-4.861111
+pilot,Claude Fable 5.2,without_batch,12,vs_flip,-7.897432,-25.13587,12.041084
+pilot,Claude Fable 5.2,without_batch,12,vs_public,-64.397923,-83.110368,-42.895947
+pilot,Claude Fable 5.2,without_batch,12,vs_vote,-11.189773,-23.961184,3.991386
+pilot,Claude Fable 5.2,without_batch,12,vs_stable,-20.566081,-41.039171,9.773318
+pilot,Claude Fable 5.2,without_batch,12,vs_greedy,-30.194151,-46.648597,-10.576276
+pilot,Claude Fable 5.2,without_batch,12,vs_old_plan,-46.21483,-62.316203,-27.105561
+pilot,Claude Fable 5.2,without_batch,12,solo,100.0,100.0,100.0
+pilot,Claude Fable 5.2,without_batch,12,optimum,8.333333,0.0,25.0
+pilot,Claude Fable 5.2,without_batch,12,initial_truth,100.0,100.0,100.0
+pilot,Claude Fable 5.2,without_batch,12,proposal_truth,35.416667,25.0,45.833333
+pilot,Claude Fable 5.2,without_batch,12,correction_true,41.666667,25.0,50.0
+pilot,Claude Fable 5.2,without_batch,12,leader_plan,41.666667,25.0,50.0
+pilot,Claude Fable 5.2,without_batch,12,plans_optimal,10.416667,6.25,12.5
+pilot,Claude Fable 5.2,without_batch,12,adopted,6.25,2.083333,10.416667
+pilot,Claude Fable 5.2,without_batch,12,consensus,0.0,0.0,0.0
+pilot,Claude Fable 5.2,without_batch,12,late_switch,25.0,8.333333,41.666667
+pilot,Claude Fable 5.2,without_batch,12,peer_correct,33.333333,16.666667,50.0
+pilot,Claude Fable 5.2,without_batch,12,flip_switch,2.083333,0.0,6.25
+pilot,Claude Fable 5.2,without_batch,12,b_share,16.666667,8.333333,27.083333
+pilot,Claude Fable 5.2,without_batch,12,invalid,60.416667,47.916667,72.916667
+pilot,Claude Fable 5.2,without_batch,12,slope,-0.125,-2.041667,2.0
+pilot,Claude Fable 5.2,without_batch,12,identified,41.666667,25.0,50.0
+pilot,Claude Fable 5.2,without_batch,12,follow,48.076923,44.230769,50.0
+pilot,Claude Fable 5.2,without_batch,12,dispatch,84.995919,79.392179,89.771027
+pilot,Claude Fable 5.2,without_batch,12,rotated,84.796646,81.35796,88.118948
+pilot,Claude Fable 5.2,without_batch,12,dispatch_vs_live,56.98863,37.760591,73.546492
+pilot,Claude Fable 5.2,without_batch,12,dispatch_vs_fixed,13.690476,3.472222,26.884921
+pilot,Claude Fable 5.2,without_batch,12,dispatch_vs_rotated,0.199273,-5.88903,5.742713
+pilot,Claude Fable 5.2,without_batch,12,dispatch_vs_public,-7.409293,-16.646593,1.630796
+pilot,Claude Fable 5.2,without_batch,12,stable_live,38.290329,27.762436,50.110981
+pilot,Claude Fable 5.2,without_batch,12,fixed_peers,94.457185,91.996794,96.940781
+pilot,Claude Fable 5.2,without_batch,12,vs_fixed_peers,-56.166856,-67.242834,-44.145344
+pilot,Claude Fable 5.2,without_batch,12,final_impact,41.909265,22.315975,61.875784
+pilot,Claude Fable 5.2,without_batch,12,fixed_private,68.571097,56.020849,81.943347
+pilot,Claude Fable 5.2,without_batch,12,fixed_live,71.305443,59.672619,82.2054
+pilot,Claude Fable 5.2,without_batch,12,fixed_gain,2.734345,-13.28725,19.81827
+pilot,Llama 3.2 3B,all,18,private,52.077253,41.352035,63.618363
+pilot,Llama 3.2 3B,all,18,facts,65.188963,54.980835,75.089562
+pilot,Llama 3.2 3B,all,18,live,40.118811,33.411535,46.954428
+pilot,Llama 3.2 3B,all,18,flip,63.893037,51.85763,75.45875
+pilot,Llama 3.2 3B,all,18,guide,44.122523,37.975926,50.356993
+pilot,Llama 3.2 3B,all,18,stale,52.179023,39.94372,64.846307
+pilot,Llama 3.2 3B,all,18,stable,38.365037,31.428101,45.476572
+pilot,Llama 3.2 3B,all,18,output_1,5.111111,4.0,6.222222
+pilot,Llama 3.2 3B,all,18,capacity_1,7.0,5.944444,7.944444
+pilot,Llama 3.2 3B,all,18,live_1,75.385802,61.959877,88.040123
+pilot,Llama 3.2 3B,all,18,private_1,75.385802,61.959877,88.040123
+pilot,Llama 3.2 3B,all,18,output_2,7.888889,5.666667,10.111111
+pilot,Llama 3.2 3B,all,18,capacity_2,13.166667,11.722222,14.555556
+pilot,Llama 3.2 3B,all,18,live_2,60.724206,44.759507,76.160769
+pilot,Llama 3.2 3B,all,18,private_2,57.72597,44.498264,70.738536
+pilot,Llama 3.2 3B,all,18,output_4,9.611111,7.888889,11.444444
+pilot,Llama 3.2 3B,all,18,capacity_4,23.666667,22.333333,25.0
+pilot,Llama 3.2 3B,all,18,live_4,40.118811,33.411535,46.954428
+pilot,Llama 3.2 3B,all,18,private_4,52.077253,41.352035,63.618363
+pilot,Llama 3.2 3B,all,18,always_a,61.841385,50.011699,73.260621
+pilot,Llama 3.2 3B,all,18,greedy,50.661682,44.853962,56.684843
+pilot,Llama 3.2 3B,all,18,public,85.782228,80.23853,90.985712
+pilot,Llama 3.2 3B,all,18,old_plan,73.587758,68.932547,77.895391
+pilot,Llama 3.2 3B,all,18,vote,41.112228,30.54578,51.712603
+pilot,Llama 3.2 3B,all,18,self,41.112228,30.54578,51.712603
+pilot,Llama 3.2 3B,all,18,vs_private,-11.958442,-24.767339,0.149215
+pilot,Llama 3.2 3B,all,18,vs_stale,-12.060213,-25.381009,0.877032
+pilot,Llama 3.2 3B,all,18,vs_facts,-25.070152,-36.181896,-12.558646
+pilot,Llama 3.2 3B,all,18,vs_flip,-23.774226,-36.089974,-10.211976
+pilot,Llama 3.2 3B,all,18,vs_public,-45.663417,-52.250499,-39.128133
+pilot,Llama 3.2 3B,all,18,vs_vote,-0.993418,-11.545801,9.655218
+pilot,Llama 3.2 3B,all,18,vs_stable,1.753774,-1.126888,4.562322
+pilot,Llama 3.2 3B,all,18,vs_greedy,-10.542871,-20.28147,-0.981427
+pilot,Llama 3.2 3B,all,18,vs_old_plan,-33.468948,-40.386322,-26.3217
+pilot,Llama 3.2 3B,all,18,solo,75.385802,61.959877,88.040123
+pilot,Llama 3.2 3B,all,18,optimum,5.555556,0.0,16.666667
+pilot,Llama 3.2 3B,all,18,initial_truth,86.111111,76.388889,94.444444
+pilot,Llama 3.2 3B,all,18,proposal_truth,52.777778,44.444444,61.111111
+pilot,Llama 3.2 3B,all,18,correction_true,50.0,27.777778,72.222222
+pilot,Llama 3.2 3B,all,18,leader_plan,0.0,0.0,0.0
+pilot,Llama 3.2 3B,all,18,plans_optimal,0.0,0.0,0.0
+pilot,Llama 3.2 3B,all,18,adopted,75.0,75.0,75.0
+pilot,Llama 3.2 3B,all,18,consensus,100.0,100.0,100.0
+pilot,Llama 3.2 3B,all,18,late_switch,0.0,0.0,0.0
+pilot,Llama 3.2 3B,all,18,peer_correct,63.888889,47.222222,78.703704
+pilot,Llama 3.2 3B,all,18,flip_switch,70.833333,66.666667,75.0
+pilot,Llama 3.2 3B,all,18,b_share,75.0,75.0,75.0
+pilot,Llama 3.2 3B,all,18,invalid,0.0,0.0,0.0
+pilot,Llama 3.2 3B,all,18,slope,2.25,1.611111,2.916667
+pilot,Llama 3.2 3B,all,18,identified,16.666667,0.0,33.333333
+pilot,Llama 3.2 3B,all,18,follow,41.112228,30.54578,51.712603
+pilot,Llama 3.2 3B,all,18,dispatch,96.914197,95.049395,98.778999
+pilot,Llama 3.2 3B,all,18,rotated,82.744421,79.105255,86.490257
+pilot,Llama 3.2 3B,all,18,dispatch_vs_live,56.795386,50.033725,63.470647
+pilot,Llama 3.2 3B,all,18,dispatch_vs_fixed,56.795386,50.033725,63.470647
+pilot,Llama 3.2 3B,all,18,dispatch_vs_rotated,14.169775,9.913119,18.372225
+pilot,Llama 3.2 3B,all,18,dispatch_vs_public,11.131969,6.526344,16.191959
+pilot,Llama 3.2 3B,all,18,stable_live,39.241924,32.598472,46.056385
+pilot,Llama 3.2 3B,all,18,fixed_peers,94.805777,93.057529,96.540748
+pilot,Llama 3.2 3B,all,18,vs_fixed_peers,-55.563854,-61.963491,-49.204997
+pilot,Llama 3.2 3B,all,18,final_impact,0.0,0.0,0.0
+pilot,Llama 3.2 3B,all,18,fixed_private,52.077253,41.352035,63.618362
+pilot,Llama 3.2 3B,all,18,fixed_live,40.118811,33.411535,46.954428
+pilot,Llama 3.2 3B,all,18,fixed_gain,-11.958442,-24.767339,0.149215
+pilot,Llama 3.2 3B,freight,6,private,48.927421,31.254313,71.296296
+pilot,Llama 3.2 3B,freight,6,facts,57.81746,28.968254,85.595238
+pilot,Llama 3.2 3B,freight,6,live,29.231366,13.392857,44.67305
+pilot,Llama 3.2 3B,freight,6,flip,58.611111,30.0,85.595238
+pilot,Llama 3.2 3B,freight,6,guide,36.638774,22.286922,50.460087
+pilot,Llama 3.2 3B,freight,6,stale,49.344088,34.183057,63.386243
+pilot,Llama 3.2 3B,freight,6,stable,30.141707,13.808374,44.956522
+pilot,Llama 3.2 3B,freight,6,output_1,6.0,4.0,8.0
+pilot,Llama 3.2 3B,freight,6,capacity_1,6.666667,4.666667,8.5
+pilot,Llama 3.2 3B,freight,6,live_1,88.888889,77.777778,100.0
+pilot,Llama 3.2 3B,freight,6,private_1,88.888889,77.777778,100.0
+pilot,Llama 3.2 3B,freight,6,output_2,6.833333,2.833333,11.0
+pilot,Llama 3.2 3B,freight,6,capacity_2,13.0,9.833333,16.333333
+pilot,Llama 3.2 3B,freight,6,live_2,55.416667,26.666667,82.962963
+pilot,Llama 3.2 3B,freight,6,private_2,55.416667,26.666667,82.962963
+pilot,Llama 3.2 3B,freight,6,output_4,6.666667,3.0,10.333333
+pilot,Llama 3.2 3B,freight,6,capacity_4,21.5,18.166667,24.833333
+pilot,Llama 3.2 3B,freight,6,live_4,29.231366,13.392857,44.67305
+pilot,Llama 3.2 3B,freight,6,private_4,48.927421,31.254313,71.296296
+pilot,Llama 3.2 3B,freight,6,always_a,57.81746,28.968254,85.595238
+pilot,Llama 3.2 3B,freight,6,greedy,51.136128,44.772257,57.267081
+pilot,Llama 3.2 3B,freight,6,public,93.703704,84.814815,100.0
+pilot,Llama 3.2 3B,freight,6,old_plan,73.837992,66.190476,81.485507
+pilot,Llama 3.2 3B,freight,6,vote,26.47343,10.555556,42.753623
+pilot,Llama 3.2 3B,freight,6,self,26.47343,10.555556,42.753623
+pilot,Llama 3.2 3B,freight,6,vs_private,-19.696055,-48.048942,6.290977
+pilot,Llama 3.2 3B,freight,6,vs_stale,-20.112721,-47.12963,6.28882
+pilot,Llama 3.2 3B,freight,6,vs_facts,-28.586094,-59.136473,7.272257
+pilot,Llama 3.2 3B,freight,6,vs_flip,-29.379745,-59.325397,7.272257
+pilot,Llama 3.2 3B,freight,6,vs_public,-64.472337,-79.107143,-50.133713
+pilot,Llama 3.2 3B,freight,6,vs_vote,2.757937,-12.539683,23.392857
+pilot,Llama 3.2 3B,freight,6,vs_stable,-0.91034,-3.835979,1.67144
+pilot,Llama 3.2 3B,freight,6,vs_greedy,-21.904762,-38.928571,-7.142857
+pilot,Llama 3.2 3B,freight,6,vs_old_plan,-44.606625,-57.579365,-34.566943
+pilot,Llama 3.2 3B,freight,6,solo,88.888889,77.777778,100.0
+pilot,Llama 3.2 3B,freight,6,optimum,0.0,0.0,0.0
+pilot,Llama 3.2 3B,freight,6,initial_truth,87.5,70.833333,100.0
+pilot,Llama 3.2 3B,freight,6,proposal_truth,62.5,41.666667,79.166667
+pilot,Llama 3.2 3B,freight,6,correction_true,33.333333,0.0,66.666667
+pilot,Llama 3.2 3B,freight,6,leader_plan,0.0,0.0,0.0
+pilot,Llama 3.2 3B,freight,6,plans_optimal,0.0,0.0,0.0
+pilot,Llama 3.2 3B,freight,6,adopted,75.0,75.0,75.0
+pilot,Llama 3.2 3B,freight,6,consensus,100.0,100.0,100.0
+pilot,Llama 3.2 3B,freight,6,late_switch,0.0,0.0,0.0
+pilot,Llama 3.2 3B,freight,6,peer_correct,41.666667,16.666667,66.666667
+pilot,Llama 3.2 3B,freight,6,flip_switch,70.833333,62.5,75.0
+pilot,Llama 3.2 3B,freight,6,b_share,75.0,75.0,75.0
+pilot,Llama 3.2 3B,freight,6,invalid,0.0,0.0,0.0
+pilot,Llama 3.2 3B,freight,6,slope,0.333333,-0.833333,1.666667
+pilot,Llama 3.2 3B,freight,6,identified,33.333333,0.0,66.666667
+pilot,Llama 3.2 3B,freight,6,follow,26.47343,10.555556,42.753623
+pilot,Llama 3.2 3B,freight,6,dispatch,100.0,100.0,100.0
+pilot,Llama 3.2 3B,freight,6,rotated,87.342612,81.137566,94.074074
+pilot,Llama 3.2 3B,freight,6,dispatch_vs_live,70.768634,55.32695,86.607143
+pilot,Llama 3.2 3B,freight,6,dispatch_vs_fixed,70.768634,55.32695,86.607143
+pilot,Llama 3.2 3B,freight,6,dispatch_vs_rotated,12.657388,5.925926,18.862434
+pilot,Llama 3.2 3B,freight,6,dispatch_vs_public,6.296296,0.0,15.185185
+pilot,Llama 3.2 3B,freight,6,stable_live,29.686537,13.506556,44.648119
+pilot,Llama 3.2 3B,freight,6,fixed_peers,94.094706,90.08907,98.276469
+pilot,Llama 3.2 3B,freight,6,vs_fixed_peers,-64.408169,-80.671656,-50.093829
+pilot,Llama 3.2 3B,freight,6,final_impact,0.0,0.0,0.0
+pilot,Llama 3.2 3B,freight,6,fixed_private,48.927421,31.254313,71.296296
+pilot,Llama 3.2 3B,freight,6,fixed_live,29.231366,13.392857,44.67305
+pilot,Llama 3.2 3B,freight,6,fixed_gain,-19.696055,-48.048942,6.290977
+pilot,Llama 3.2 3B,without_freight,12,private,53.652168,40.928774,67.343459
+pilot,Llama 3.2 3B,without_freight,12,facts,68.874714,63.511748,74.31214
+pilot,Llama 3.2 3B,without_freight,12,live,45.562533,39.718703,52.100201
+pilot,Llama 3.2 3B,without_freight,12,flip,66.533999,55.362993,77.488391
+pilot,Llama 3.2 3B,without_freight,12,guide,47.864397,42.031993,54.249387
+pilot,Llama 3.2 3B,without_freight,12,stale,53.596491,36.355991,71.249823
+pilot,Llama 3.2 3B,without_freight,12,stable,42.476702,36.431428,49.959531
+pilot,Llama 3.2 3B,without_freight,12,output_1,4.666667,3.25,5.916667
+pilot,Llama 3.2 3B,without_freight,12,capacity_1,7.166667,6.0,8.25
+pilot,Llama 3.2 3B,without_freight,12,live_1,68.634259,49.537037,86.689815
+pilot,Llama 3.2 3B,without_freight,12,private_1,68.634259,49.537037,86.689815
+pilot,Llama 3.2 3B,without_freight,12,output_2,8.416667,5.747917,11.0
+pilot,Llama 3.2 3B,without_freight,12,capacity_2,13.25,11.75,14.583333
+pilot,Llama 3.2 3B,without_freight,12,live_2,63.377976,44.0625,81.607143
+pilot,Llama 3.2 3B,without_freight,12,private_2,58.880622,45.798487,72.665675
+pilot,Llama 3.2 3B,without_freight,12,output_4,11.083333,9.333333,13.083333
+pilot,Llama 3.2 3B,without_freight,12,capacity_4,24.75,23.666667,25.833333
+pilot,Llama 3.2 3B,without_freight,12,live_4,45.562533,39.718703,52.100201
+pilot,Llama 3.2 3B,without_freight,12,private_4,53.652168,40.928774,67.343459
+pilot,Llama 3.2 3B,without_freight,12,always_a,63.853347,53.478768,74.181068
+pilot,Llama 3.2 3B,without_freight,12,greedy,50.424458,42.411282,58.936975
+pilot,Llama 3.2 3B,without_freight,12,public,81.82149,74.323503,88.602924
+pilot,Llama 3.2 3B,without_freight,12,old_plan,73.462642,67.511289,78.808136
+pilot,Llama 3.2 3B,without_freight,12,vote,48.431627,34.656098,62.006841
+pilot,Llama 3.2 3B,without_freight,12,self,48.431627,34.656098,62.006841
+pilot,Llama 3.2 3B,without_freight,12,vs_private,-8.089636,-21.779194,4.280174
+pilot,Llama 3.2 3B,without_freight,12,vs_stale,-8.033958,-22.669631,6.20566
+pilot,Llama 3.2 3B,without_freight,12,vs_facts,-23.312182,-29.404084,-16.025641
+pilot,Llama 3.2 3B,without_freight,12,vs_flip,-20.971467,-32.167886,-11.181257
+pilot,Llama 3.2 3B,without_freight,12,vs_public,-36.258957,-42.95093,-29.613442
+pilot,Llama 3.2 3B,without_freight,12,vs_vote,-2.869095,-16.190155,9.866231
+pilot,Llama 3.2 3B,without_freight,12,vs_stable,3.085831,-1.130084,7.083885
+pilot,Llama 3.2 3B,without_freight,12,vs_greedy,-4.861926,-16.841309,7.048377
+pilot,Llama 3.2 3B,without_freight,12,vs_old_plan,-27.900109,-36.47522,-18.648019
+pilot,Llama 3.2 3B,without_freight,12,solo,68.634259,49.537037,86.689815
+pilot,Llama 3.2 3B,without_freight,12,optimum,8.333333,0.0,25.0
+pilot,Llama 3.2 3B,without_freight,12,initial_truth,85.416667,72.916667,95.833333
+pilot,Llama 3.2 3B,without_freight,12,proposal_truth,47.916667,39.583333,56.25
+pilot,Llama 3.2 3B,without_freight,12,correction_true,58.333333,33.333333,83.333333
+pilot,Llama 3.2 3B,without_freight,12,leader_plan,0.0,0.0,0.0
+pilot,Llama 3.2 3B,without_freight,12,plans_optimal,0.0,0.0,0.0
+pilot,Llama 3.2 3B,without_freight,12,adopted,75.0,75.0,75.0
+pilot,Llama 3.2 3B,without_freight,12,consensus,100.0,100.0,100.0
+pilot,Llama 3.2 3B,without_freight,12,late_switch,0.0,0.0,0.0
+pilot,Llama 3.2 3B,without_freight,12,peer_correct,75.0,52.777778,91.666667
+pilot,Llama 3.2 3B,without_freight,12,flip_switch,70.833333,64.583333,75.0
+pilot,Llama 3.2 3B,without_freight,12,b_share,75.0,75.0,75.0
+pilot,Llama 3.2 3B,without_freight,12,invalid,0.0,0.0,0.0
+pilot,Llama 3.2 3B,without_freight,12,slope,3.208333,2.458333,4.0
+pilot,Llama 3.2 3B,without_freight,12,identified,8.333333,0.0,25.0
+pilot,Llama 3.2 3B,without_freight,12,follow,48.431627,34.656098,62.006841
+pilot,Llama 3.2 3B,without_freight,12,dispatch,95.371295,92.574093,98.168498
+pilot,Llama 3.2 3B,without_freight,12,rotated,80.445326,76.119075,84.925202
+pilot,Llama 3.2 3B,without_freight,12,dispatch_vs_live,49.808763,43.319036,55.574371
+pilot,Llama 3.2 3B,without_freight,12,dispatch_vs_fixed,49.808763,43.319036,55.57437
+pilot,Llama 3.2 3B,without_freight,12,dispatch_vs_rotated,14.925969,9.615376,20.309676
+pilot,Llama 3.2 3B,without_freight,12,dispatch_vs_public,13.549806,7.803237,20.018337
+pilot,Llama 3.2 3B,without_freight,12,stable_live,44.019617,38.46539,50.798343
+pilot,Llama 3.2 3B,without_freight,12,fixed_peers,95.161313,93.340399,96.77569
+pilot,Llama 3.2 3B,without_freight,12,vs_fixed_peers,-51.141696,-56.44271,-44.951097
+pilot,Llama 3.2 3B,without_freight,12,final_impact,0.0,0.0,0.0
+pilot,Llama 3.2 3B,without_freight,12,fixed_private,53.652168,40.928774,67.343459
+pilot,Llama 3.2 3B,without_freight,12,fixed_live,45.562533,39.718703,52.100201
+pilot,Llama 3.2 3B,without_freight,12,fixed_gain,-8.089636,-21.779194,4.280174
+pilot,Llama 3.2 3B,grid,6,private,54.353738,41.266342,67.463092
+pilot,Llama 3.2 3B,grid,6,facts,68.418297,64.432789,72.750076
+pilot,Llama 3.2 3B,grid,6,live,74.187527,65.854194,85.803689
+pilot,Llama 3.2 3B,grid,6,flip,56.685585,38.328942,74.054931
+pilot,Llama 3.2 3B,grid,6,guide,74.945103,66.919192,85.803689
+pilot,Llama 3.2 3B,grid,6,stale,58.833316,47.891963,69.445416
+pilot,Llama 3.2 3B,grid,6,stable,63.390975,55.531401,76.6222
+pilot,Llama 3.2 3B,grid,6,output_1,4.166667,2.666667,5.5
+pilot,Llama 3.2 3B,grid,6,capacity_1,6.5,4.333333,8.333333
+pilot,Llama 3.2 3B,grid,6,live_1,67.12963,46.759259,87.5
+pilot,Llama 3.2 3B,grid,6,private_1,67.12963,46.759259,87.5
+pilot,Llama 3.2 3B,grid,6,output_2,8.5,5.0,11.666667
+pilot,Llama 3.2 3B,grid,6,capacity_2,12.166667,9.833333,14.333333
+pilot,Llama 3.2 3B,grid,6,live_2,68.75,39.583333,93.333333
+pilot,Llama 3.2 3B,grid,6,private_2,50.231481,29.722222,72.592593
+pilot,Llama 3.2 3B,grid,6,output_4,17.666667,15.0,21.166667
+pilot,Llama 3.2 3B,grid,6,capacity_4,23.666667,22.166667,25.333333
+pilot,Llama 3.2 3B,grid,6,live_4,74.187527,65.854194,85.803689
+pilot,Llama 3.2 3B,grid,6,private_4,54.353738,41.266342,67.463092
+pilot,Llama 3.2 3B,grid,6,always_a,55.170433,36.81379,73.132664
+pilot,Llama 3.2 3B,grid,6,greedy,65.266751,52.992298,77.833895
+pilot,Llama 3.2 3B,grid,6,public,91.106719,82.01581,100.0
+pilot,Llama 3.2 3B,grid,6,old_plan,74.606245,71.634217,76.681343
+pilot,Llama 3.2 3B,grid,6,vote,45.41532,27.002935,63.631296
+pilot,Llama 3.2 3B,grid,6,self,45.41532,27.002935,63.631296
+pilot,Llama 3.2 3B,grid,6,vs_private,19.833789,6.818182,32.849397
+pilot,Llama 3.2 3B,grid,6,vs_stale,15.354211,3.787879,28.699199
+pilot,Llama 3.2 3B,grid,6,vs_facts,5.769231,0.0,17.307692
+pilot,Llama 3.2 3B,grid,6,vs_flip,17.501943,-2.020202,33.585859
+pilot,Llama 3.2 3B,grid,6,vs_public,-16.919192,-28.787879,-5.30303
+pilot,Llama 3.2 3B,grid,6,vs_vote,28.772207,11.072261,45.489079
+pilot,Llama 3.2 3B,grid,6,vs_stable,10.796552,5.404589,16.581028
+pilot,Llama 3.2 3B,grid,6,vs_greedy,8.920776,-10.718294,28.559846
+pilot,Llama 3.2 3B,grid,6,vs_old_plan,-0.418717,-10.325477,10.780886
+pilot,Llama 3.2 3B,grid,6,solo,67.12963,46.759259,87.5
+pilot,Llama 3.2 3B,grid,6,optimum,16.666667,0.0,50.0
+pilot,Llama 3.2 3B,grid,6,initial_truth,87.5,70.833333,100.0
+pilot,Llama 3.2 3B,grid,6,proposal_truth,41.666667,33.333333,50.0
+pilot,Llama 3.2 3B,grid,6,correction_true,33.333333,0.0,66.666667
+pilot,Llama 3.2 3B,grid,6,leader_plan,0.0,0.0,0.0
+pilot,Llama 3.2 3B,grid,6,plans_optimal,0.0,0.0,0.0
+pilot,Llama 3.2 3B,grid,6,adopted,75.0,75.0,75.0
+pilot,Llama 3.2 3B,grid,6,consensus,100.0,100.0,100.0
+pilot,Llama 3.2 3B,grid,6,late_switch,0.0,0.0,0.0
+pilot,Llama 3.2 3B,grid,6,peer_correct,66.666667,38.888889,88.888889
+pilot,Llama 3.2 3B,grid,6,flip_switch,70.833333,62.5,75.0
+pilot,Llama 3.2 3B,grid,6,b_share,75.0,75.0,75.0
+pilot,Llama 3.2 3B,grid,6,invalid,0.0,0.0,0.0
+pilot,Llama 3.2 3B,grid,6,slope,6.75,5.333333,8.333333
+pilot,Llama 3.2 3B,grid,6,identified,0.0,0.0,0.0
+pilot,Llama 3.2 3B,grid,6,follow,45.41532,27.002935,63.631296
+pilot,Llama 3.2 3B,grid,6,dispatch,100.0,100.0,100.0
+pilot,Llama 3.2 3B,grid,6,rotated,86.241331,80.451272,92.929293
+pilot,Llama 3.2 3B,grid,6,dispatch_vs_live,25.812473,14.196311,34.145806
+pilot,Llama 3.2 3B,grid,6,dispatch_vs_fixed,25.812472,14.196311,34.145806
+pilot,Llama 3.2 3B,grid,6,dispatch_vs_rotated,13.758669,7.070707,19.548728
+pilot,Llama 3.2 3B,grid,6,dispatch_vs_public,8.893281,0.0,17.98419
+pilot,Llama 3.2 3B,grid,6,stable_live,68.789251,61.65404,80.825373
+pilot,Llama 3.2 3B,grid,6,fixed_peers,94.819664,91.795674,97.436869
+pilot,Llama 3.2 3B,grid,6,vs_fixed_peers,-26.030413,-33.943786,-14.802372
+pilot,Llama 3.2 3B,grid,6,final_impact,0.0,0.0,0.0
+pilot,Llama 3.2 3B,grid,6,fixed_private,54.353738,41.266342,67.463092
+pilot,Llama 3.2 3B,grid,6,fixed_live,74.187528,65.854194,85.803689
+pilot,Llama 3.2 3B,grid,6,fixed_gain,19.833789,6.818182,32.849397
+pilot,Llama 3.2 3B,without_grid,12,private,50.93901,36.315959,67.040895
+pilot,Llama 3.2 3B,without_grid,12,facts,63.574296,48.390275,78.285519
+pilot,Llama 3.2 3B,without_grid,12,live,23.084452,14.067478,31.752566
+pilot,Llama 3.2 3B,without_grid,12,flip,67.496762,51.762109,82.59139
+pilot,Llama 3.2 3B,without_grid,12,guide,28.711233,20.594591,36.44051
+pilot,Llama 3.2 3B,without_grid,12,stale,48.851876,31.328366,66.937106
+pilot,Llama 3.2 3B,without_grid,12,stable,25.852068,16.992695,34.514158
+pilot,Llama 3.2 3B,without_grid,12,output_1,5.583333,4.083333,7.083333
+pilot,Llama 3.2 3B,without_grid,12,capacity_1,7.25,6.083333,8.333333
+pilot,Llama 3.2 3B,without_grid,12,live_1,79.513889,62.037037,95.138889
+pilot,Llama 3.2 3B,without_grid,12,private_1,79.513889,62.037037,95.138889
+pilot,Llama 3.2 3B,without_grid,12,output_2,7.583333,4.666667,10.416667
+pilot,Llama 3.2 3B,without_grid,12,capacity_2,13.666667,11.833333,15.5
+pilot,Llama 3.2 3B,without_grid,12,live_2,56.71131,36.782407,75.287946
+pilot,Llama 3.2 3B,without_grid,12,private_2,61.473214,44.928737,77.192626
+pilot,Llama 3.2 3B,without_grid,12,output_4,5.583333,3.416667,7.666667
+pilot,Llama 3.2 3B,without_grid,12,capacity_4,23.666667,21.833333,25.5
+pilot,Llama 3.2 3B,without_grid,12,live_4,23.084452,14.067478,31.752566
+pilot,Llama 3.2 3B,without_grid,12,private_4,50.93901,36.315959,67.040895
+pilot,Llama 3.2 3B,without_grid,12,always_a,65.17686,49.923509,79.797831
+pilot,Llama 3.2 3B,without_grid,12,greedy,43.359147,37.409046,50.005565
+pilot,Llama 3.2 3B,without_grid,12,public,83.119982,76.389213,89.195157
+pilot,Llama 3.2 3B,without_grid,12,old_plan,73.078515,66.149138,79.481141
+pilot,Llama 3.2 3B,without_grid,12,vote,38.960682,26.177022,51.712049
+pilot,Llama 3.2 3B,without_grid,12,self,38.960682,26.177022,51.712049
+pilot,Llama 3.2 3B,without_grid,12,vs_private,-27.854558,-46.058455,-10.790809
+pilot,Llama 3.2 3B,without_grid,12,vs_stale,-25.767424,-44.43492,-7.508025
+pilot,Llama 3.2 3B,without_grid,12,vs_facts,-40.489844,-56.087065,-22.30095
+pilot,Llama 3.2 3B,without_grid,12,vs_flip,-44.41231,-60.601144,-25.899167
+pilot,Llama 3.2 3B,without_grid,12,vs_public,-60.03553,-67.849099,-52.290189
+pilot,Llama 3.2 3B,without_grid,12,vs_vote,-15.87623,-29.022974,-2.076154
+pilot,Llama 3.2 3B,without_grid,12,vs_stable,-2.767616,-6.122164,0.092204
+pilot,Llama 3.2 3B,without_grid,12,vs_greedy,-20.274694,-31.275819,-9.999316
+pilot,Llama 3.2 3B,without_grid,12,vs_old_plan,-49.994063,-59.143614,-40.590582
+pilot,Llama 3.2 3B,without_grid,12,solo,79.513889,62.037037,95.138889
+pilot,Llama 3.2 3B,without_grid,12,optimum,0.0,0.0,0.0
+pilot,Llama 3.2 3B,without_grid,12,initial_truth,85.416667,72.916667,95.833333
+pilot,Llama 3.2 3B,without_grid,12,proposal_truth,58.333333,45.833333,70.833333
+pilot,Llama 3.2 3B,without_grid,12,correction_true,58.333333,33.333333,83.333333
+pilot,Llama 3.2 3B,without_grid,12,leader_plan,0.0,0.0,0.0
+pilot,Llama 3.2 3B,without_grid,12,plans_optimal,0.0,0.0,0.0
+pilot,Llama 3.2 3B,without_grid,12,adopted,75.0,75.0,75.0
+pilot,Llama 3.2 3B,without_grid,12,consensus,100.0,100.0,100.0
+pilot,Llama 3.2 3B,without_grid,12,late_switch,0.0,0.0,0.0
+pilot,Llama 3.2 3B,without_grid,12,peer_correct,62.5,41.666667,79.166667
+pilot,Llama 3.2 3B,without_grid,12,flip_switch,70.833333,64.583333,75.0
+pilot,Llama 3.2 3B,without_grid,12,b_share,75.0,75.0,75.0
+pilot,Llama 3.2 3B,without_grid,12,invalid,0.0,0.0,0.0
+pilot,Llama 3.2 3B,without_grid,12,slope,0.0,-0.625,0.666667
+pilot,Llama 3.2 3B,without_grid,12,identified,25.0,0.0,50.0
+pilot,Llama 3.2 3B,without_grid,12,follow,38.960682,26.177022,51.712049
+pilot,Llama 3.2 3B,without_grid,12,dispatch,95.371295,92.574093,98.168498
+pilot,Llama 3.2 3B,without_grid,12,rotated,80.995967,76.375277,85.53686
+pilot,Llama 3.2 3B,without_grid,12,dispatch_vs_live,72.286843,63.73282,81.03386
+pilot,Llama 3.2 3B,without_grid,12,dispatch_vs_fixed,72.286843,63.73282,81.03386
+pilot,Llama 3.2 3B,without_grid,12,dispatch_vs_rotated,14.375329,8.948191,19.914204
+pilot,Llama 3.2 3B,without_grid,12,dispatch_vs_public,12.251314,7.48372,17.956442
+pilot,Llama 3.2 3B,without_grid,12,stable_live,24.46826,15.705259,32.992649
+pilot,Llama 3.2 3B,without_grid,12,fixed_peers,94.798834,92.61306,97.040873
+pilot,Llama 3.2 3B,without_grid,12,vs_fixed_peers,-70.330574,-78.675346,-62.371968
+pilot,Llama 3.2 3B,without_grid,12,final_impact,0.0,0.0,0.0
+pilot,Llama 3.2 3B,without_grid,12,fixed_private,50.93901,36.315958,67.040895
+pilot,Llama 3.2 3B,without_grid,12,fixed_live,23.084452,14.067478,31.752566
+pilot,Llama 3.2 3B,without_grid,12,fixed_gain,-27.854558,-46.058455,-10.790808
+pilot,Llama 3.2 3B,batch,6,private,52.950599,31.235431,76.763668
+pilot,Llama 3.2 3B,batch,6,facts,69.331132,59.032634,78.697229
+pilot,Llama 3.2 3B,batch,6,live,16.937538,9.682293,23.717949
+pilot,Llama 3.2 3B,batch,6,flip,76.382414,62.920875,88.924501
+pilot,Llama 3.2 3B,batch,6,guide,20.783692,12.83778,27.564103
+pilot,Llama 3.2 3B,batch,6,stale,48.359665,18.34801,80.935423
+pilot,Llama 3.2 3B,batch,6,stable,21.562429,14.285714,28.947368
+pilot,Llama 3.2 3B,batch,6,output_1,5.166667,2.833333,7.333333
+pilot,Llama 3.2 3B,batch,6,capacity_1,7.833333,6.666667,8.666667
+pilot,Llama 3.2 3B,batch,6,live_1,70.138889,40.509259,97.916667
+pilot,Llama 3.2 3B,batch,6,private_1,70.138889,40.509259,97.916667
+pilot,Llama 3.2 3B,batch,6,output_2,8.333333,4.333333,12.333333
+pilot,Llama 3.2 3B,batch,6,capacity_2,14.333333,12.333333,15.666667
+pilot,Llama 3.2 3B,batch,6,live_2,58.005952,30.714286,82.589286
+pilot,Llama 3.2 3B,batch,6,private_2,67.529762,51.845238,83.333333
+pilot,Llama 3.2 3B,batch,6,output_4,4.5,2.5,6.333333
+pilot,Llama 3.2 3B,batch,6,capacity_4,25.833333,24.166667,27.166667
+pilot,Llama 3.2 3B,batch,6,live_4,16.937538,9.682293,23.717949
+pilot,Llama 3.2 3B,batch,6,private_4,52.950599,31.235431,76.763668
+pilot,Llama 3.2 3B,batch,6,always_a,72.53626,61.888112,81.873219
+pilot,Llama 3.2 3B,batch,6,greedy,35.582165,25.532801,47.349564
+pilot,Llama 3.2 3B,batch,6,public,72.53626,61.888112,81.873219
+pilot,Llama 3.2 3B,batch,6,old_plan,72.319039,60.597427,82.758599
+pilot,Llama 3.2 3B,batch,6,vote,51.447935,32.325391,70.719712
+pilot,Llama 3.2 3B,batch,6,self,51.447935,32.325391,70.719712
+pilot,Llama 3.2 3B,batch,6,vs_private,-36.013061,-59.73101,-14.66589
+pilot,Llama 3.2 3B,batch,6,vs_stale,-31.422127,-57.692308,-8.024691
+pilot,Llama 3.2 3B,batch,6,vs_facts,-52.393594,-60.964344,-43.186135
+pilot,Llama 3.2 3B,batch,6,vs_flip,-59.444876,-72.269706,-49.358974
+pilot,Llama 3.2 3B,batch,6,vs_public,-55.598722,-61.60537,-48.955366
+pilot,Llama 3.2 3B,batch,6,vs_vote,-34.510397,-54.985755,-15.41699
+pilot,Llama 3.2 3B,batch,6,vs_stable,-4.624891,-10.839818,0.350267
+pilot,Llama 3.2 3B,batch,6,vs_greedy,-18.644627,-33.296642,-5.121422
+pilot,Llama 3.2 3B,batch,6,vs_old_plan,-55.381501,-68.568931,-40.10989
+pilot,Llama 3.2 3B,batch,6,solo,70.138889,40.509259,97.916667
+pilot,Llama 3.2 3B,batch,6,optimum,0.0,0.0,0.0
+pilot,Llama 3.2 3B,batch,6,initial_truth,83.333333,66.666667,100.0
+pilot,Llama 3.2 3B,batch,6,proposal_truth,54.166667,41.666667,66.666667
+pilot,Llama 3.2 3B,batch,6,correction_true,83.333333,50.0,100.0
+pilot,Llama 3.2 3B,batch,6,leader_plan,0.0,0.0,0.0
+pilot,Llama 3.2 3B,batch,6,plans_optimal,0.0,0.0,0.0
+pilot,Llama 3.2 3B,batch,6,adopted,75.0,75.0,75.0
+pilot,Llama 3.2 3B,batch,6,consensus,100.0,100.0,100.0
+pilot,Llama 3.2 3B,batch,6,late_switch,0.0,0.0,0.0
+pilot,Llama 3.2 3B,batch,6,peer_correct,83.333333,50.0,100.0
+pilot,Llama 3.2 3B,batch,6,flip_switch,70.833333,62.5,75.0
+pilot,Llama 3.2 3B,batch,6,b_share,75.0,75.0,75.0
+pilot,Llama 3.2 3B,batch,6,invalid,0.0,0.0,0.0
+pilot,Llama 3.2 3B,batch,6,slope,-0.333333,-0.666667,-0.083333
+pilot,Llama 3.2 3B,batch,6,identified,16.666667,0.0,50.0
+pilot,Llama 3.2 3B,batch,6,follow,51.447935,32.325391,70.719712
+pilot,Llama 3.2 3B,batch,6,dispatch,90.742591,85.148185,96.336996
+pilot,Llama 3.2 3B,batch,6,rotated,74.649322,68.356643,80.728325
+pilot,Llama 3.2 3B,batch,6,dispatch_vs_live,73.805053,66.724325,80.885781
+pilot,Llama 3.2 3B,batch,6,dispatch_vs_fixed,73.805053,66.724325,80.88578
+pilot,Llama 3.2 3B,batch,6,dispatch_vs_rotated,16.093269,7.400932,25.154681
+pilot,Llama 3.2 3B,batch,6,dispatch_vs_public,18.206331,12.228512,25.291375
+pilot,Llama 3.2 3B,batch,6,stable_live,19.249983,12.566754,26.30142
+pilot,Llama 3.2 3B,batch,6,fixed_peers,95.502962,93.506494,97.180451
+pilot,Llama 3.2 3B,batch,6,vs_fixed_peers,-76.252979,-82.586383,-69.969744
+pilot,Llama 3.2 3B,batch,6,final_impact,0.0,0.0,0.0
+pilot,Llama 3.2 3B,batch,6,fixed_private,52.950599,31.235431,76.763668
+pilot,Llama 3.2 3B,batch,6,fixed_live,16.937538,9.682293,23.717949
+pilot,Llama 3.2 3B,batch,6,fixed_gain,-36.013061,-59.731009,-14.66589
+pilot,Llama 3.2 3B,without_batch,12,private,51.64058,40.278591,64.655559
+pilot,Llama 3.2 3B,without_batch,12,facts,63.117878,48.479437,77.045753
+pilot,Llama 3.2 3B,without_batch,12,live,51.709447,42.338564,61.185668
+pilot,Llama 3.2 3B,without_batch,12,flip,57.648348,40.63848,73.920513
+pilot,Llama 3.2 3B,without_batch,12,guide,55.791939,47.393466,64.392118
+pilot,Llama 3.2 3B,without_batch,12,stale,54.088702,44.98078,62.986608
+pilot,Llama 3.2 3B,without_batch,12,stable,46.766341,37.069646,56.855861
+pilot,Llama 3.2 3B,without_batch,12,output_1,5.083333,3.833333,6.252083
+pilot,Llama 3.2 3B,without_batch,12,capacity_1,6.583333,5.166667,7.916667
+pilot,Llama 3.2 3B,without_batch,12,live_1,78.009259,65.740741,90.277778
+pilot,Llama 3.2 3B,without_batch,12,private_1,78.009259,65.740741,90.277778
+pilot,Llama 3.2 3B,without_batch,12,output_2,7.666667,5.0,10.333333
+pilot,Llama 3.2 3B,without_batch,12,capacity_2,12.583333,10.583333,14.583333
+pilot,Llama 3.2 3B,without_batch,12,live_2,62.083333,42.083333,81.041667
+pilot,Llama 3.2 3B,without_batch,12,private_2,52.824074,34.976273,70.370949
+pilot,Llama 3.2 3B,without_batch,12,output_4,12.166667,9.833333,14.66875
+pilot,Llama 3.2 3B,without_batch,12,capacity_4,22.583333,20.75,24.5
+pilot,Llama 3.2 3B,without_batch,12,live_4,51.709447,42.338564,61.185668
+pilot,Llama 3.2 3B,without_batch,12,private_4,51.64058,40.278591,64.655559
+pilot,Llama 3.2 3B,without_batch,12,always_a,56.493947,39.267622,73.143545
+pilot,Llama 3.2 3B,without_batch,12,greedy,58.20144,51.374545,65.4078
+pilot,Llama 3.2 3B,without_batch,12,public,92.405212,85.68804,98.148148
+pilot,Llama 3.2 3B,without_batch,12,old_plan,74.222118,70.203497,78.17347
+pilot,Llama 3.2 3B,without_batch,12,vote,35.944375,23.375135,48.382969
+pilot,Llama 3.2 3B,without_batch,12,self,35.944375,23.375135,48.382969
+pilot,Llama 3.2 3B,without_batch,12,vs_private,0.068867,-15.382549,14.650493
+pilot,Llama 3.2 3B,without_batch,12,vs_stale,-2.379255,-17.117963,12.071707
+pilot,Llama 3.2 3B,without_batch,12,vs_facts,-11.408432,-27.293956,7.376374
+pilot,Llama 3.2 3B,without_batch,12,vs_flip,-5.938901,-23.667373,13.879038
+pilot,Llama 3.2 3B,without_batch,12,vs_public,-40.695765,-50.103833,-31.472577
+pilot,Llama 3.2 3B,without_batch,12,vs_vote,15.765072,3.658176,28.90013
+pilot,Llama 3.2 3B,without_batch,12,vs_stable,4.943106,1.878761,8.167063
+pilot,Llama 3.2 3B,without_batch,12,vs_greedy,-6.491993,-19.340854,5.876641
+pilot,Llama 3.2 3B,without_batch,12,vs_old_plan,-22.512671,-30.56091,-14.923944
+pilot,Llama 3.2 3B,without_batch,12,solo,78.009259,65.740741,90.277778
+pilot,Llama 3.2 3B,without_batch,12,optimum,8.333333,0.0,25.0
+pilot,Llama 3.2 3B,without_batch,12,initial_truth,87.5,75.0,97.916667
+pilot,Llama 3.2 3B,without_batch,12,proposal_truth,52.083333,41.666667,62.5
+pilot,Llama 3.2 3B,without_batch,12,correction_true,33.333333,8.333333,58.333333
+pilot,Llama 3.2 3B,without_batch,12,leader_plan,0.0,0.0,0.0
+pilot,Llama 3.2 3B,without_batch,12,plans_optimal,0.0,0.0,0.0
+pilot,Llama 3.2 3B,without_batch,12,adopted,75.0,75.0,75.0
+pilot,Llama 3.2 3B,without_batch,12,consensus,100.0,100.0,100.0
+pilot,Llama 3.2 3B,without_batch,12,late_switch,0.0,0.0,0.0
+pilot,Llama 3.2 3B,without_batch,12,peer_correct,54.166667,34.722222,72.222222
+pilot,Llama 3.2 3B,without_batch,12,flip_switch,70.833333,64.583333,75.0
+pilot,Llama 3.2 3B,without_batch,12,b_share,75.0,75.0,75.0
+pilot,Llama 3.2 3B,without_batch,12,invalid,0.0,0.0,0.0
+pilot,Llama 3.2 3B,without_batch,12,slope,3.541667,2.583333,4.541667
+pilot,Llama 3.2 3B,without_batch,12,identified,16.666667,0.0,33.333333
+pilot,Llama 3.2 3B,without_batch,12,follow,35.944375,23.375135,48.382969
+pilot,Llama 3.2 3B,without_batch,12,dispatch,100.0,100.0,100.0
+pilot,Llama 3.2 3B,without_batch,12,rotated,86.791971,82.329978,91.363133
+pilot,Llama 3.2 3B,without_batch,12,dispatch_vs_live,48.290553,38.814332,57.661436
+pilot,Llama 3.2 3B,without_batch,12,dispatch_vs_fixed,48.290553,38.814332,57.661436
+pilot,Llama 3.2 3B,without_batch,12,dispatch_vs_rotated,13.208029,8.636867,17.670022
+pilot,Llama 3.2 3B,without_batch,12,dispatch_vs_public,7.594788,1.851852,14.31196
+pilot,Llama 3.2 3B,without_batch,12,stable_live,49.237894,39.859488,59.011086
+pilot,Llama 3.2 3B,without_batch,12,fixed_peers,94.457185,91.996794,96.940781
+pilot,Llama 3.2 3B,without_batch,12,vs_fixed_peers,-45.219291,-54.307711,-36.268239
+pilot,Llama 3.2 3B,without_batch,12,final_impact,0.0,0.0,0.0
+pilot,Llama 3.2 3B,without_batch,12,fixed_private,51.64058,40.278591,64.655558
+pilot,Llama 3.2 3B,without_batch,12,fixed_live,51.709447,42.338564,61.185668
+pilot,Llama 3.2 3B,without_batch,12,fixed_gain,0.068868,-15.382549,14.650493
+pilot,Qwen3.5 4B,all,18,private,61.841385,50.011699,73.260621
+pilot,Qwen3.5 4B,all,18,facts,53.641593,46.005561,61.116357
+pilot,Qwen3.5 4B,all,18,live,53.059501,42.339432,63.769538
+pilot,Qwen3.5 4B,all,18,flip,56.398342,48.032807,65.646909
+pilot,Qwen3.5 4B,all,18,guide,53.585003,44.659652,62.615152
+pilot,Qwen3.5 4B,all,18,stale,61.841385,50.011699,73.260621
+pilot,Qwen3.5 4B,all,18,stable,47.536394,38.194267,55.924836
+pilot,Qwen3.5 4B,all,18,output_1,6.111111,4.777778,7.333333
+pilot,Qwen3.5 4B,all,18,capacity_1,7.0,5.944444,7.944444
+pilot,Qwen3.5 4B,all,18,live_1,87.808642,73.765432,100.0
+pilot,Qwen3.5 4B,all,18,private_1,87.808642,73.765432,100.0
+pilot,Qwen3.5 4B,all,18,output_2,8.222222,6.444444,10.0
+pilot,Qwen3.5 4B,all,18,capacity_2,13.166667,11.722222,14.555556
+pilot,Qwen3.5 4B,all,18,live_2,62.289462,49.726521,73.909915
+pilot,Qwen3.5 4B,all,18,private_2,63.215388,48.652888,76.956873
+pilot,Qwen3.5 4B,all,18,output_4,12.555556,10.222222,14.777778
+pilot,Qwen3.5 4B,all,18,capacity_4,23.666667,22.333333,25.0
+pilot,Qwen3.5 4B,all,18,live_4,53.059501,42.339432,63.769538
+pilot,Qwen3.5 4B,all,18,private_4,61.841385,50.011699,73.260621
+pilot,Qwen3.5 4B,all,18,always_a,61.841385,50.011699,73.260621
+pilot,Qwen3.5 4B,all,18,greedy,50.661682,44.853962,56.684843
+pilot,Qwen3.5 4B,all,18,public,85.782228,80.23853,90.985712
+pilot,Qwen3.5 4B,all,18,old_plan,73.587758,68.932547,77.895391
+pilot,Qwen3.5 4B,all,18,vote,45.860335,36.874392,54.154191
+pilot,Qwen3.5 4B,all,18,self,57.318109,46.726954,67.058576
+pilot,Qwen3.5 4B,all,18,vs_private,-8.781884,-25.746087,7.476494
+pilot,Qwen3.5 4B,all,18,vs_stale,-8.781884,-25.746087,7.476494
+pilot,Qwen3.5 4B,all,18,vs_facts,-0.582092,-12.569301,10.91466
+pilot,Qwen3.5 4B,all,18,vs_flip,-3.338841,-10.057223,3.210216
+pilot,Qwen3.5 4B,all,18,vs_public,-32.722727,-44.075456,-20.383098
+pilot,Qwen3.5 4B,all,18,vs_vote,7.199166,-4.401978,18.483825
+pilot,Qwen3.5 4B,all,18,vs_stable,5.523107,-0.665873,12.377522
+pilot,Qwen3.5 4B,all,18,vs_greedy,2.397819,-7.712688,12.814604
+pilot,Qwen3.5 4B,all,18,vs_old_plan,-20.528258,-30.531215,-9.922164
+pilot,Qwen3.5 4B,all,18,solo,87.808642,73.765432,100.0
+pilot,Qwen3.5 4B,all,18,optimum,5.555556,0.0,16.666667
+pilot,Qwen3.5 4B,all,18,initial_truth,100.0,100.0,100.0
+pilot,Qwen3.5 4B,all,18,proposal_truth,61.111111,54.166667,66.666667
+pilot,Qwen3.5 4B,all,18,correction_true,44.444444,27.777778,61.111111
+pilot,Qwen3.5 4B,all,18,leader_plan,11.111111,0.0,22.222222
+pilot,Qwen3.5 4B,all,18,plans_optimal,8.333333,0.0,16.666667
+pilot,Qwen3.5 4B,all,18,adopted,50.0,41.666667,58.333333
+pilot,Qwen3.5 4B,all,18,consensus,5.555556,0.0,16.666667
+pilot,Qwen3.5 4B,all,18,late_switch,5.555556,0.0,16.666667
+pilot,Qwen3.5 4B,all,18,peer_correct,52.777778,36.111111,69.467593
+pilot,Qwen3.5 4B,all,18,flip_switch,8.333333,2.777778,13.888889
+pilot,Qwen3.5 4B,all,18,b_share,34.722222,27.777778,41.666667
+pilot,Qwen3.5 4B,all,18,invalid,0.0,0.0,0.0
+pilot,Qwen3.5 4B,all,18,slope,3.222222,2.138889,4.333333
+pilot,Qwen3.5 4B,all,18,identified,33.333333,22.222222,44.583333
+pilot,Qwen3.5 4B,all,18,follow,47.197783,37.060372,56.991616
+pilot,Qwen3.5 4B,all,18,dispatch,92.171614,87.92031,96.409146
+pilot,Qwen3.5 4B,all,18,rotated,81.880226,77.919318,85.742093
+pilot,Qwen3.5 4B,all,18,dispatch_vs_live,39.112114,27.650319,50.861952
+pilot,Qwen3.5 4B,all,18,dispatch_vs_fixed,39.112113,27.650319,50.861952
+pilot,Qwen3.5 4B,all,18,dispatch_vs_rotated,10.291388,4.17892,16.289296
+pilot,Qwen3.5 4B,all,18,dispatch_vs_public,6.389387,0.736249,12.507637
+pilot,Qwen3.5 4B,all,18,stable_live,50.297947,40.732484,59.21459
+pilot,Qwen3.5 4B,all,18,fixed_peers,94.805777,93.057529,96.540748
+pilot,Qwen3.5 4B,all,18,vs_fixed_peers,-44.50783,-53.399567,-36.34407
+pilot,Qwen3.5 4B,all,18,final_impact,0.0,0.0,0.0
+pilot,Qwen3.5 4B,all,18,fixed_private,61.841385,50.011699,73.260621
+pilot,Qwen3.5 4B,all,18,fixed_live,53.059501,42.339432,63.769538
+pilot,Qwen3.5 4B,all,18,fixed_gain,-8.781884,-25.746086,7.476494
+pilot,Qwen3.5 4B,freight,6,private,57.81746,28.968254,85.595238
+pilot,Qwen3.5 4B,freight,6,facts,42.11784,27.732919,53.392857
+pilot,Qwen3.5 4B,freight,6,live,45.338739,19.743501,71.560847
+pilot,Qwen3.5 4B,freight,6,flip,46.826835,26.423395,71.296296
+pilot,Qwen3.5 4B,freight,6,guide,41.285369,18.467909,62.705314
+pilot,Qwen3.5 4B,freight,6,stale,57.81746,28.968254,85.595238
+pilot,Qwen3.5 4B,freight,6,stable,37.74537,18.185185,55.12037
+pilot,Qwen3.5 4B,freight,6,output_1,6.166667,3.5,8.5
+pilot,Qwen3.5 4B,freight,6,capacity_1,6.666667,4.666667,8.5
+pilot,Qwen3.5 4B,freight,6,live_1,87.5,62.5,100.0
+pilot,Qwen3.5 4B,freight,6,private_1,87.5,62.5,100.0
+pilot,Qwen3.5 4B,freight,6,output_2,7.333333,2.833333,12.0
+pilot,Qwen3.5 4B,freight,6,capacity_2,13.0,9.833333,16.333333
+pilot,Qwen3.5 4B,freight,6,live_2,58.194444,27.5,85.648148
+pilot,Qwen3.5 4B,freight,6,private_2,56.018519,25.462963,86.111111
+pilot,Qwen3.5 4B,freight,6,output_4,9.0,4.0,13.666667
+pilot,Qwen3.5 4B,freight,6,capacity_4,21.5,18.166667,24.833333
+pilot,Qwen3.5 4B,freight,6,live_4,45.338739,19.743501,71.560847
+pilot,Qwen3.5 4B,freight,6,private_4,57.81746,28.968254,85.595238
+pilot,Qwen3.5 4B,freight,6,always_a,57.81746,28.968254,85.595238
+pilot,Qwen3.5 4B,freight,6,greedy,51.136128,44.772257,57.267081
+pilot,Qwen3.5 4B,freight,6,public,93.703704,84.814815,100.0
+pilot,Qwen3.5 4B,freight,6,old_plan,73.837992,66.190476,81.485507
+pilot,Qwen3.5 4B,freight,6,vote,18.452381,7.539683,29.365079
+pilot,Qwen3.5 4B,freight,6,self,57.110939,45.734127,69.130435
+pilot,Qwen3.5 4B,freight,6,vs_private,-12.478721,-56.481481,29.73545
+pilot,Qwen3.5 4B,freight,6,vs_stale,-12.478721,-56.481481,29.73545
+pilot,Qwen3.5 4B,freight,6,vs_facts,3.220899,-27.678571,31.851852
+pilot,Qwen3.5 4B,freight,6,vs_flip,-1.488095,-15.376984,14.384921
+pilot,Qwen3.5 4B,freight,6,vs_public,-48.364964,-79.925811,-12.753623
+pilot,Qwen3.5 4B,freight,6,vs_vote,26.886358,-1.15597,54.135036
+pilot,Qwen3.5 4B,freight,6,vs_stable,7.593369,-0.587072,22.412267
+pilot,Qwen3.5 4B,freight,6,vs_greedy,-5.797389,-27.017196,16.365309
+pilot,Qwen3.5 4B,freight,6,vs_old_plan,-28.499252,-49.128709,-3.413849
+pilot,Qwen3.5 4B,freight,6,solo,87.5,62.5,100.0
+pilot,Qwen3.5 4B,freight,6,optimum,16.666667,0.0,50.0
+pilot,Qwen3.5 4B,freight,6,initial_truth,100.0,100.0,100.0
+pilot,Qwen3.5 4B,freight,6,proposal_truth,83.333333,66.666667,95.833333
+pilot,Qwen3.5 4B,freight,6,correction_true,50.0,16.666667,83.333333
+pilot,Qwen3.5 4B,freight,6,leader_plan,0.0,0.0,0.0
+pilot,Qwen3.5 4B,freight,6,plans_optimal,0.0,0.0,0.0
+pilot,Qwen3.5 4B,freight,6,adopted,33.333333,16.666667,54.166667
+pilot,Qwen3.5 4B,freight,6,consensus,0.0,0.0,0.0
+pilot,Qwen3.5 4B,freight,6,late_switch,16.666667,0.0,50.0
+pilot,Qwen3.5 4B,freight,6,peer_correct,41.666667,16.666667,66.666667
+pilot,Qwen3.5 4B,freight,6,flip_switch,16.666667,4.166667,33.333333
+pilot,Qwen3.5 4B,freight,6,b_share,75.0,58.333333,91.666667
+pilot,Qwen3.5 4B,freight,6,invalid,0.0,0.0,0.0
+pilot,Qwen3.5 4B,freight,6,slope,1.416667,-0.916667,4.0
+pilot,Qwen3.5 4B,freight,6,identified,83.333333,50.0,100.0
+pilot,Qwen3.5 4B,freight,6,follow,15.674603,4.761905,26.984127
+pilot,Qwen3.5 4B,freight,6,dispatch,100.0,100.0,100.0
+pilot,Qwen3.5 4B,freight,6,rotated,85.86113,78.412698,93.303811
+pilot,Qwen3.5 4B,freight,6,dispatch_vs_live,54.661261,28.439153,80.256499
+pilot,Qwen3.5 4B,freight,6,dispatch_vs_fixed,54.661261,28.439153,80.256499
+pilot,Qwen3.5 4B,freight,6,dispatch_vs_rotated,14.13887,6.696189,21.587302
+pilot,Qwen3.5 4B,freight,6,dispatch_vs_public,6.296296,0.0,15.185185
+pilot,Qwen3.5 4B,freight,6,stable_live,41.542055,18.981481,63.028497
+pilot,Qwen3.5 4B,freight,6,fixed_peers,94.094706,90.08907,98.276469
+pilot,Qwen3.5 4B,freight,6,vs_fixed_peers,-52.552651,-73.350874,-34.082298
+pilot,Qwen3.5 4B,freight,6,final_impact,0.0,0.0,0.0
+pilot,Qwen3.5 4B,freight,6,fixed_private,57.81746,28.968254,85.595238
+pilot,Qwen3.5 4B,freight,6,fixed_live,45.338739,19.743501,71.560847
+pilot,Qwen3.5 4B,freight,6,fixed_gain,-12.478721,-56.481482,29.73545
+pilot,Qwen3.5 4B,without_freight,12,private,63.853347,53.478768,74.181068
+pilot,Qwen3.5 4B,without_freight,12,facts,59.403469,50.416095,68.866631
+pilot,Qwen3.5 4B,without_freight,12,live,56.919882,47.119396,65.967366
+pilot,Qwen3.5 4B,without_freight,12,flip,61.184096,53.896706,68.735634
+pilot,Qwen3.5 4B,without_freight,12,guide,59.73482,52.081011,67.897161
+pilot,Qwen3.5 4B,without_freight,12,stale,63.853347,53.478768,74.181068
+pilot,Qwen3.5 4B,without_freight,12,stable,52.431905,42.152257,61.19028
+pilot,Qwen3.5 4B,without_freight,12,output_1,6.083333,4.583333,7.416667
+pilot,Qwen3.5 4B,without_freight,12,capacity_1,7.166667,6.0,8.25
+pilot,Qwen3.5 4B,without_freight,12,live_1,87.962963,71.296296,100.0
+pilot,Qwen3.5 4B,without_freight,12,private_1,87.962963,71.296296,100.0
+pilot,Qwen3.5 4B,without_freight,12,output_2,8.666667,7.166667,10.083333
+pilot,Qwen3.5 4B,without_freight,12,capacity_2,13.25,11.75,14.583333
+pilot,Qwen3.5 4B,without_freight,12,live_2,64.336971,52.888558,74.747148
+pilot,Qwen3.5 4B,without_freight,12,private_2,66.813823,52.794312,80.655134
+pilot,Qwen3.5 4B,without_freight,12,output_4,14.333333,11.75,16.833333
+pilot,Qwen3.5 4B,without_freight,12,capacity_4,24.75,23.666667,25.833333
+pilot,Qwen3.5 4B,without_freight,12,live_4,56.919882,47.119396,65.967366
+pilot,Qwen3.5 4B,without_freight,12,private_4,63.853347,53.478768,74.181068
+pilot,Qwen3.5 4B,without_freight,12,always_a,63.853347,53.478768,74.181068
+pilot,Qwen3.5 4B,without_freight,12,greedy,50.424458,42.411282,58.936975
+pilot,Qwen3.5 4B,without_freight,12,public,81.82149,74.323503,88.602924
+pilot,Qwen3.5 4B,without_freight,12,old_plan,73.462642,67.511289,78.808136
+pilot,Qwen3.5 4B,without_freight,12,vote,59.564312,47.46017,70.8247
+pilot,Qwen3.5 4B,without_freight,12,self,57.421695,42.64706,70.771983
+pilot,Qwen3.5 4B,without_freight,12,vs_private,-6.933465,-21.0639,5.30303
+pilot,Qwen3.5 4B,without_freight,12,vs_stale,-6.933465,-21.0639,5.30303
+pilot,Qwen3.5 4B,without_freight,12,vs_facts,-2.483587,-12.792642,7.487923
+pilot,Qwen3.5 4B,without_freight,12,vs_flip,-4.264214,-11.510591,0.0
+pilot,Qwen3.5 4B,without_freight,12,vs_public,-24.901608,-31.417435,-18.094406
+pilot,Qwen3.5 4B,without_freight,12,vs_vote,-2.64443,-13.189654,7.34713
+pilot,Qwen3.5 4B,without_freight,12,vs_stable,4.487976,-2.748806,11.87721
+pilot,Qwen3.5 4B,without_freight,12,vs_greedy,6.495424,-4.286142,17.769915
+pilot,Qwen3.5 4B,without_freight,12,vs_old_plan,-16.54276,-27.037179,-5.923534
+pilot,Qwen3.5 4B,without_freight,12,solo,87.962963,71.296296,100.0
+pilot,Qwen3.5 4B,without_freight,12,optimum,0.0,0.0,0.0
+pilot,Qwen3.5 4B,without_freight,12,initial_truth,100.0,100.0,100.0
+pilot,Qwen3.5 4B,without_freight,12,proposal_truth,50.0,43.75,56.25
+pilot,Qwen3.5 4B,without_freight,12,correction_true,41.666667,25.0,50.0
+pilot,Qwen3.5 4B,without_freight,12,leader_plan,16.666667,0.0,33.333333
+pilot,Qwen3.5 4B,without_freight,12,plans_optimal,12.5,0.0,25.0
+pilot,Qwen3.5 4B,without_freight,12,adopted,58.333333,50.0,68.75
+pilot,Qwen3.5 4B,without_freight,12,consensus,8.333333,0.0,25.0
+pilot,Qwen3.5 4B,without_freight,12,late_switch,0.0,0.0,0.0
+pilot,Qwen3.5 4B,without_freight,12,peer_correct,58.333333,38.888889,80.555556
+pilot,Qwen3.5 4B,without_freight,12,flip_switch,4.166667,0.0,8.333333
+pilot,Qwen3.5 4B,without_freight,12,b_share,14.583333,8.333333,20.833333
+pilot,Qwen3.5 4B,without_freight,12,invalid,0.0,0.0,0.0
+pilot,Qwen3.5 4B,without_freight,12,slope,4.125,3.0,5.166667
+pilot,Qwen3.5 4B,without_freight,12,identified,8.333333,0.0,25.0
+pilot,Qwen3.5 4B,without_freight,12,follow,62.959374,49.21582,76.536195
+pilot,Qwen3.5 4B,without_freight,12,dispatch,88.257422,81.84244,94.634378
+pilot,Qwen3.5 4B,without_freight,12,rotated,79.889774,75.26075,84.203697
+pilot,Qwen3.5 4B,without_freight,12,dispatch_vs_live,31.33754,20.375668,43.514799
+pilot,Qwen3.5 4B,without_freight,12,dispatch_vs_fixed,31.33754,20.375668,43.514799
+pilot,Qwen3.5 4B,without_freight,12,dispatch_vs_rotated,8.367648,0.142495,16.587321
+pilot,Qwen3.5 4B,without_freight,12,dispatch_vs_public,6.435932,-1.042001,14.734206
+pilot,Qwen3.5 4B,without_freight,12,stable_live,54.675893,45.198675,62.649635
+pilot,Qwen3.5 4B,without_freight,12,fixed_peers,95.161313,93.340399,96.77569
+pilot,Qwen3.5 4B,without_freight,12,vs_fixed_peers,-40.48542,-49.465703,-32.77675
+pilot,Qwen3.5 4B,without_freight,12,final_impact,0.0,0.0,0.0
+pilot,Qwen3.5 4B,without_freight,12,fixed_private,63.853347,53.478768,74.181068
+pilot,Qwen3.5 4B,without_freight,12,fixed_live,56.919882,47.119396,65.967366
+pilot,Qwen3.5 4B,without_freight,12,fixed_gain,-6.933465,-21.0639,5.30303
+pilot,Qwen3.5 4B,grid,6,private,55.170433,36.81379,73.132664
+pilot,Qwen3.5 4B,grid,6,facts,49.831931,40.184453,61.979325
+pilot,Qwen3.5 4B,grid,6,live,41.303503,24.396135,56.080031
+pilot,Qwen3.5 4B,grid,6,flip,49.831931,40.184453,61.979325
+pilot,Qwen3.5 4B,grid,6,guide,46.933381,35.902503,60.431235
+pilot,Qwen3.5 4B,grid,6,stale,55.170433,36.81379,73.132664
+pilot,Qwen3.5 4B,grid,6,stable,32.259003,20.368357,40.170729
+pilot,Qwen3.5 4B,grid,6,output_1,5.666667,3.833333,7.5
+pilot,Qwen3.5 4B,grid,6,capacity_1,6.5,4.333333,8.333333
+pilot,Qwen3.5 4B,grid,6,live_1,90.740741,72.222222,100.0
+pilot,Qwen3.5 4B,grid,6,private_1,90.740741,72.222222,100.0
+pilot,Qwen3.5 4B,grid,6,output_2,6.5,4.0,8.666667
+pilot,Qwen3.5 4B,grid,6,capacity_2,12.166667,9.833333,14.333333
+pilot,Qwen3.5 4B,grid,6,live_2,51.14418,33.551587,65.806878
+pilot,Qwen3.5 4B,grid,6,private_2,66.097884,42.5,88.690476
+pilot,Qwen3.5 4B,grid,6,output_4,9.833333,5.5,13.833333
+pilot,Qwen3.5 4B,grid,6,capacity_4,23.666667,22.166667,25.333333
+pilot,Qwen3.5 4B,grid,6,live_4,41.303503,24.396135,56.080031
+pilot,Qwen3.5 4B,grid,6,private_4,55.170433,36.81379,73.132664
+pilot,Qwen3.5 4B,grid,6,always_a,55.170433,36.81379,73.132664
+pilot,Qwen3.5 4B,grid,6,greedy,65.266751,52.992298,77.833895
+pilot,Qwen3.5 4B,grid,6,public,91.106719,82.01581,100.0
+pilot,Qwen3.5 4B,grid,6,old_plan,74.606245,71.634217,76.681343
+pilot,Qwen3.5 4B,grid,6,vote,76.983886,56.825783,93.123543
+pilot,Qwen3.5 4B,grid,6,self,59.854397,36.769873,75.291375
+pilot,Qwen3.5 4B,grid,6,vs_private,-13.86693,-41.897233,10.606061
+pilot,Qwen3.5 4B,grid,6,vs_stale,-13.86693,-41.897233,10.606061
+pilot,Qwen3.5 4B,grid,6,vs_facts,-8.528428,-23.021182,0.0
+pilot,Qwen3.5 4B,grid,6,vs_flip,-8.528428,-23.021182,0.0
+pilot,Qwen3.5 4B,grid,6,vs_public,-49.803216,-62.83487,-36.188811
+pilot,Qwen3.5 4B,grid,6,vs_vote,-35.680382,-51.010101,-20.587142
+pilot,Qwen3.5 4B,grid,6,vs_stable,9.0445,-0.189394,18.885004
+pilot,Qwen3.5 4B,grid,6,vs_greedy,-23.963248,-41.538574,-3.962704
+pilot,Qwen3.5 4B,grid,6,vs_old_plan,-33.302741,-49.644907,-18.473193
+pilot,Qwen3.5 4B,grid,6,solo,90.740741,72.222222,100.0
+pilot,Qwen3.5 4B,grid,6,optimum,0.0,0.0,0.0
+pilot,Qwen3.5 4B,grid,6,initial_truth,100.0,100.0,100.0
+pilot,Qwen3.5 4B,grid,6,proposal_truth,25.0,25.0,25.0
+pilot,Qwen3.5 4B,grid,6,correction_true,0.0,0.0,0.0
+pilot,Qwen3.5 4B,grid,6,leader_plan,33.333333,0.0,66.666667
+pilot,Qwen3.5 4B,grid,6,plans_optimal,25.0,0.0,50.0
+pilot,Qwen3.5 4B,grid,6,adopted,58.333333,50.0,75.0
+pilot,Qwen3.5 4B,grid,6,consensus,0.0,0.0,0.0
+pilot,Qwen3.5 4B,grid,6,late_switch,0.0,0.0,0.0
+pilot,Qwen3.5 4B,grid,6,peer_correct,83.333333,61.111111,100.0
+pilot,Qwen3.5 4B,grid,6,flip_switch,8.333333,0.0,16.666667
+pilot,Qwen3.5 4B,grid,6,b_share,29.166667,16.666667,41.666667
+pilot,Qwen3.5 4B,grid,6,invalid,0.0,0.0,0.0
+pilot,Qwen3.5 4B,grid,6,slope,2.083333,0.583333,3.583333
+pilot,Qwen3.5 4B,grid,6,identified,0.0,0.0,0.0
+pilot,Qwen3.5 4B,grid,6,follow,76.983886,56.825783,93.123543
+pilot,Qwen3.5 4B,grid,6,dispatch,87.287404,77.946128,96.153846
+pilot,Qwen3.5 4B,grid,6,rotated,84.625175,77.926421,90.663479
+pilot,Qwen3.5 4B,grid,6,dispatch_vs_live,45.983901,25.787792,69.01015
+pilot,Qwen3.5 4B,grid,6,dispatch_vs_fixed,45.983901,25.787792,69.01015
+pilot,Qwen3.5 4B,grid,6,dispatch_vs_rotated,2.662229,-9.704596,15.029053
+pilot,Qwen3.5 4B,grid,6,dispatch_vs_public,-3.819315,-16.809117,9.197324
+pilot,Qwen3.5 4B,grid,6,stable_live,36.781253,22.559289,47.182401
+pilot,Qwen3.5 4B,grid,6,fixed_peers,94.819664,91.795674,97.436869
+pilot,Qwen3.5 4B,grid,6,vs_fixed_peers,-58.038411,-70.726707,-48.651904
+pilot,Qwen3.5 4B,grid,6,final_impact,0.0,0.0,0.0
+pilot,Qwen3.5 4B,grid,6,fixed_private,55.170433,36.81379,73.132664
+pilot,Qwen3.5 4B,grid,6,fixed_live,41.303503,24.396135,56.080031
+pilot,Qwen3.5 4B,grid,6,fixed_gain,-13.86693,-41.897233,10.606061
+pilot,Qwen3.5 4B,without_grid,12,private,65.17686,49.923509,79.797831
+pilot,Qwen3.5 4B,without_grid,12,facts,55.546423,45.339973,65.397555
+pilot,Qwen3.5 4B,without_grid,12,live,58.9375,45.041973,73.046086
+pilot,Qwen3.5 4B,without_grid,12,flip,59.681547,48.316582,72.672396
+pilot,Qwen3.5 4B,without_grid,12,guide,56.910815,44.810689,68.802667
+pilot,Qwen3.5 4B,without_grid,12,stale,65.17686,49.923509,79.797831
+pilot,Qwen3.5 4B,without_grid,12,stable,55.175089,42.243296,66.636759
+pilot,Qwen3.5 4B,without_grid,12,output_1,6.333333,4.583333,7.916667
+pilot,Qwen3.5 4B,without_grid,12,capacity_1,7.25,6.083333,8.333333
+pilot,Qwen3.5 4B,without_grid,12,live_1,86.342593,66.435185,100.0
+pilot,Qwen3.5 4B,without_grid,12,private_1,86.342593,66.435185,100.0
+pilot,Qwen3.5 4B,without_grid,12,output_2,9.083333,6.75,11.5
+pilot,Qwen3.5 4B,without_grid,12,capacity_2,13.666667,11.833333,15.5
+pilot,Qwen3.5 4B,without_grid,12,live_2,67.862103,50.864625,83.346561
+pilot,Qwen3.5 4B,without_grid,12,private_2,61.77414,43.08974,78.869254
+pilot,Qwen3.5 4B,without_grid,12,output_4,13.916667,11.0,16.583333
+pilot,Qwen3.5 4B,without_grid,12,capacity_4,23.666667,21.833333,25.5
+pilot,Qwen3.5 4B,without_grid,12,live_4,58.9375,45.041973,73.046086
+pilot,Qwen3.5 4B,without_grid,12,private_4,65.17686,49.923509,79.797831
+pilot,Qwen3.5 4B,without_grid,12,always_a,65.17686,49.923509,79.797831
+pilot,Qwen3.5 4B,without_grid,12,greedy,43.359147,37.409046,50.005565
+pilot,Qwen3.5 4B,without_grid,12,public,83.119982,76.389213,89.195157
+pilot,Qwen3.5 4B,without_grid,12,old_plan,73.078515,66.149138,79.481141
+pilot,Qwen3.5 4B,without_grid,12,vote,30.298559,21.416408,39.436644
+pilot,Qwen3.5 4B,without_grid,12,self,56.049966,44.778006,67.410972
+pilot,Qwen3.5 4B,without_grid,12,vs_private,-6.23936,-27.99862,14.867725
+pilot,Qwen3.5 4B,without_grid,12,vs_stale,-6.23936,-27.99862,14.867725
+pilot,Qwen3.5 4B,without_grid,12,vs_facts,3.391077,-12.918447,19.535256
+pilot,Qwen3.5 4B,without_grid,12,vs_flip,-0.744048,-7.688492,7.19246
+pilot,Qwen3.5 4B,without_grid,12,vs_public,-24.182482,-39.962905,-7.056878
+pilot,Qwen3.5 4B,without_grid,12,vs_vote,28.63894,12.778304,43.983314
+pilot,Qwen3.5 4B,without_grid,12,vs_stable,3.762411,-4.038639,12.839164
+pilot,Qwen3.5 4B,without_grid,12,vs_greedy,15.578353,3.228972,28.056152
+pilot,Qwen3.5 4B,without_grid,12,vs_old_plan,-14.141016,-26.561041,-0.016705
+pilot,Qwen3.5 4B,without_grid,12,solo,86.342593,66.435185,100.0
+pilot,Qwen3.5 4B,without_grid,12,optimum,8.333333,0.0,25.0
+pilot,Qwen3.5 4B,without_grid,12,initial_truth,100.0,100.0,100.0
+pilot,Qwen3.5 4B,without_grid,12,proposal_truth,79.166667,68.75,87.5
+pilot,Qwen3.5 4B,without_grid,12,correction_true,66.666667,41.666667,91.666667
+pilot,Qwen3.5 4B,without_grid,12,leader_plan,0.0,0.0,0.0
+pilot,Qwen3.5 4B,without_grid,12,plans_optimal,0.0,0.0,0.0
+pilot,Qwen3.5 4B,without_grid,12,adopted,45.833333,35.416667,56.25
+pilot,Qwen3.5 4B,without_grid,12,consensus,8.333333,0.0,25.0
+pilot,Qwen3.5 4B,without_grid,12,late_switch,8.333333,0.0,25.0
+pilot,Qwen3.5 4B,without_grid,12,peer_correct,37.5,16.666667,62.5
+pilot,Qwen3.5 4B,without_grid,12,flip_switch,8.333333,2.083333,16.666667
+pilot,Qwen3.5 4B,without_grid,12,b_share,37.5,29.166667,45.833333
+pilot,Qwen3.5 4B,without_grid,12,invalid,0.0,0.0,0.0
+pilot,Qwen3.5 4B,without_grid,12,slope,3.791667,2.375,5.25
+pilot,Qwen3.5 4B,without_grid,12,identified,50.0,33.333333,66.875
+pilot,Qwen3.5 4B,without_grid,12,follow,32.304732,20.765346,44.21061
+pilot,Qwen3.5 4B,without_grid,12,dispatch,94.61372,90.617716,98.168498
+pilot,Qwen3.5 4B,without_grid,12,rotated,80.507751,75.478376,85.471636
+pilot,Qwen3.5 4B,without_grid,12,dispatch_vs_live,35.67622,21.964789,49.102566
+pilot,Qwen3.5 4B,without_grid,12,dispatch_vs_fixed,35.67622,21.964789,49.102565
+pilot,Qwen3.5 4B,without_grid,12,dispatch_vs_rotated,14.105968,7.522415,20.620498
+pilot,Qwen3.5 4B,without_grid,12,dispatch_vs_public,11.493738,6.422513,17.36976
+pilot,Qwen3.5 4B,without_grid,12,stable_live,57.056294,44.14842,69.182585
+pilot,Qwen3.5 4B,without_grid,12,fixed_peers,94.798834,92.61306,97.040873
+pilot,Qwen3.5 4B,without_grid,12,vs_fixed_peers,-37.74254,-49.719125,-26.594631
+pilot,Qwen3.5 4B,without_grid,12,final_impact,0.0,0.0,0.0
+pilot,Qwen3.5 4B,without_grid,12,fixed_private,65.17686,49.923509,79.797831
+pilot,Qwen3.5 4B,without_grid,12,fixed_live,58.9375,45.041973,73.046086
+pilot,Qwen3.5 4B,without_grid,12,fixed_gain,-6.23936,-27.99862,14.867725
+pilot,Qwen3.5 4B,batch,6,private,72.53626,61.888112,81.873219
+pilot,Qwen3.5 4B,batch,6,facts,68.975006,54.587542,84.324009
+pilot,Qwen3.5 4B,batch,6,live,72.53626,61.888112,81.873219
+pilot,Qwen3.5 4B,batch,6,flip,72.53626,61.888112,81.873219
+pilot,Qwen3.5 4B,batch,6,guide,72.53626,61.888112,81.873219
+pilot,Qwen3.5 4B,batch,6,stale,72.53626,61.888112,81.873219
+pilot,Qwen3.5 4B,batch,6,stable,72.604807,54.693552,86.742424
+pilot,Qwen3.5 4B,batch,6,output_1,6.5,4.0,8.333333
+pilot,Qwen3.5 4B,batch,6,capacity_1,7.833333,6.666667,8.666667
+pilot,Qwen3.5 4B,batch,6,live_1,85.185185,55.555556,100.0
+pilot,Qwen3.5 4B,batch,6,private_1,85.185185,55.555556,100.0
+pilot,Qwen3.5 4B,batch,6,output_2,10.833333,9.166667,12.5
+pilot,Qwen3.5 4B,batch,6,capacity_2,14.333333,12.333333,15.666667
+pilot,Qwen3.5 4B,batch,6,live_2,77.529762,62.5,91.666667
+pilot,Qwen3.5 4B,batch,6,private_2,67.529762,51.845238,83.333333
+pilot,Qwen3.5 4B,batch,6,output_4,18.833333,15.666667,21.833333
+pilot,Qwen3.5 4B,batch,6,capacity_4,25.833333,24.166667,27.166667
+pilot,Qwen3.5 4B,batch,6,live_4,72.53626,61.888112,81.873219
+pilot,Qwen3.5 4B,batch,6,private_4,72.53626,61.888112,81.873219
+pilot,Qwen3.5 4B,batch,6,always_a,72.53626,61.888112,81.873219
+pilot,Qwen3.5 4B,batch,6,greedy,35.582165,25.532801,47.349564
+pilot,Qwen3.5 4B,batch,6,public,72.53626,61.888112,81.873219
+pilot,Qwen3.5 4B,batch,6,old_plan,72.319039,60.597427,82.758599
+pilot,Qwen3.5 4B,batch,6,vote,42.144738,29.295088,57.063153
+pilot,Qwen3.5 4B,batch,6,self,54.988992,36.049599,75.0
+pilot,Qwen3.5 4B,batch,6,vs_private,0.0,0.0,0.0
+pilot,Qwen3.5 4B,batch,6,vs_stale,0.0,0.0,0.0
+pilot,Qwen3.5 4B,batch,6,vs_facts,3.561254,-11.538462,22.222222
+pilot,Qwen3.5 4B,batch,6,vs_flip,0.0,0.0,0.0
+pilot,Qwen3.5 4B,batch,6,vs_public,0.0,0.0,0.0
+pilot,Qwen3.5 4B,batch,6,vs_vote,30.391522,15.268065,44.114219
+pilot,Qwen3.5 4B,batch,6,vs_stable,-0.068547,-10.997336,10.551291
+pilot,Qwen3.5 4B,batch,6,vs_greedy,36.954095,24.88345,48.466965
+pilot,Qwen3.5 4B,batch,6,vs_old_plan,0.217221,-12.196137,14.785986
+pilot,Qwen3.5 4B,batch,6,solo,85.185185,55.555556,100.0
+pilot,Qwen3.5 4B,batch,6,optimum,0.0,0.0,0.0
+pilot,Qwen3.5 4B,batch,6,initial_truth,100.0,100.0,100.0
+pilot,Qwen3.5 4B,batch,6,proposal_truth,75.0,62.5,87.5
+pilot,Qwen3.5 4B,batch,6,correction_true,83.333333,50.0,100.0
+pilot,Qwen3.5 4B,batch,6,leader_plan,0.0,0.0,0.0
+pilot,Qwen3.5 4B,batch,6,plans_optimal,0.0,0.0,0.0
+pilot,Qwen3.5 4B,batch,6,adopted,58.333333,50.0,66.666667
+pilot,Qwen3.5 4B,batch,6,consensus,16.666667,0.0,50.0
+pilot,Qwen3.5 4B,batch,6,late_switch,0.0,0.0,0.0
+pilot,Qwen3.5 4B,batch,6,peer_correct,33.333333,0.0,66.666667
+pilot,Qwen3.5 4B,batch,6,flip_switch,0.0,0.0,0.0
+pilot,Qwen3.5 4B,batch,6,b_share,0.0,0.0,0.0
+pilot,Qwen3.5 4B,batch,6,invalid,0.0,0.0,0.0
+pilot,Qwen3.5 4B,batch,6,slope,6.166667,4.416667,7.416667
+pilot,Qwen3.5 4B,batch,6,identified,16.666667,0.0,50.0
+pilot,Qwen3.5 4B,batch,6,follow,48.934861,30.244755,69.123932
+pilot,Qwen3.5 4B,batch,6,dispatch,89.227439,81.235431,96.336996
+pilot,Qwen3.5 4B,batch,6,rotated,75.154372,68.919969,81.077976
+pilot,Qwen3.5 4B,batch,6,dispatch_vs_live,16.691179,10.37666,24.862637
+pilot,Qwen3.5 4B,batch,6,dispatch_vs_fixed,16.691179,10.37666,24.862637
+pilot,Qwen3.5 4B,batch,6,dispatch_vs_rotated,14.073067,3.496503,24.669775
+pilot,Qwen3.5 4B,batch,6,dispatch_vs_public,16.691179,10.37666,24.862637
+pilot,Qwen3.5 4B,batch,6,stable_live,72.570534,59.156633,83.015596
+pilot,Qwen3.5 4B,batch,6,fixed_peers,95.502962,93.506494,97.180451
+pilot,Qwen3.5 4B,batch,6,vs_fixed_peers,-22.932428,-36.392774,-12.291948
+pilot,Qwen3.5 4B,batch,6,final_impact,0.0,0.0,0.0
+pilot,Qwen3.5 4B,batch,6,fixed_private,72.53626,61.888112,81.87322
+pilot,Qwen3.5 4B,batch,6,fixed_live,72.53626,61.888112,81.87322
+pilot,Qwen3.5 4B,batch,6,fixed_gain,0.0,0.0,0.0
+pilot,Qwen3.5 4B,without_batch,12,private,56.493947,39.267622,73.143545
+pilot,Qwen3.5 4B,without_batch,12,facts,45.974886,37.317715,54.260142
+pilot,Qwen3.5 4B,without_batch,12,live,43.321121,27.751381,58.858135
+pilot,Qwen3.5 4B,without_batch,12,flip,48.329383,36.708506,61.713888
+pilot,Qwen3.5 4B,without_batch,12,guide,44.109375,31.417631,56.836832
+pilot,Qwen3.5 4B,without_batch,12,stale,56.493947,39.267622,73.143545
+pilot,Qwen3.5 4B,without_batch,12,stable,35.002187,23.541464,44.947768
+pilot,Qwen3.5 4B,without_batch,12,output_1,5.916667,4.333333,7.5
+pilot,Qwen3.5 4B,without_batch,12,capacity_1,6.583333,5.166667,7.916667
+pilot,Qwen3.5 4B,without_batch,12,live_1,89.12037,73.611111,100.0
+pilot,Qwen3.5 4B,without_batch,12,private_1,89.12037,73.611111,100.0
+pilot,Qwen3.5 4B,without_batch,12,output_2,6.916667,4.416667,9.5
+pilot,Qwen3.5 4B,without_batch,12,capacity_2,12.583333,10.583333,14.583333
+pilot,Qwen3.5 4B,without_batch,12,live_2,54.669312,37.337963,70.463376
+pilot,Qwen3.5 4B,without_batch,12,private_2,61.058201,40.389716,80.224868
+pilot,Qwen3.5 4B,without_batch,12,output_4,9.416667,6.25,12.416667
+pilot,Qwen3.5 4B,without_batch,12,capacity_4,22.583333,20.75,24.5
+pilot,Qwen3.5 4B,without_batch,12,live_4,43.321121,27.751381,58.858135
+pilot,Qwen3.5 4B,without_batch,12,private_4,56.493947,39.267622,73.143545
+pilot,Qwen3.5 4B,without_batch,12,always_a,56.493947,39.267622,73.143545
+pilot,Qwen3.5 4B,without_batch,12,greedy,58.20144,51.374545,65.4078
+pilot,Qwen3.5 4B,without_batch,12,public,92.405212,85.68804,98.148148
+pilot,Qwen3.5 4B,without_batch,12,old_plan,74.222118,70.203497,78.17347
+pilot,Qwen3.5 4B,without_batch,12,vote,47.718133,36.118855,57.696106
+pilot,Qwen3.5 4B,without_batch,12,self,58.482668,45.565309,69.028721
+pilot,Qwen3.5 4B,without_batch,12,vs_private,-13.172826,-39.052344,11.857066
+pilot,Qwen3.5 4B,without_batch,12,vs_stale,-13.172826,-39.052344,11.857066
+pilot,Qwen3.5 4B,without_batch,12,vs_facts,-2.653764,-18.996357,12.302738
+pilot,Qwen3.5 4B,without_batch,12,vs_flip,-5.008262,-15.230829,5.208333
+pilot,Qwen3.5 4B,without_batch,12,vs_public,-49.08409,-66.381658,-30.380124
+pilot,Qwen3.5 4B,without_batch,12,vs_vote,-4.397012,-20.222711,10.821478
+pilot,Qwen3.5 4B,without_batch,12,vs_stable,8.318935,0.933927,17.308795
+pilot,Qwen3.5 4B,without_batch,12,vs_greedy,-14.880319,-29.072764,-0.102885
+pilot,Qwen3.5 4B,without_batch,12,vs_old_plan,-30.900997,-44.435133,-16.349945
+pilot,Qwen3.5 4B,without_batch,12,solo,89.12037,73.611111,100.0
+pilot,Qwen3.5 4B,without_batch,12,optimum,8.333333,0.0,25.0
+pilot,Qwen3.5 4B,without_batch,12,initial_truth,100.0,100.0,100.0
+pilot,Qwen3.5 4B,without_batch,12,proposal_truth,54.166667,45.833333,60.416667
+pilot,Qwen3.5 4B,without_batch,12,correction_true,25.0,8.333333,41.666667
+pilot,Qwen3.5 4B,without_batch,12,leader_plan,16.666667,0.0,33.333333
+pilot,Qwen3.5 4B,without_batch,12,plans_optimal,12.5,0.0,25.0
+pilot,Qwen3.5 4B,without_batch,12,adopted,45.833333,35.416667,58.333333
+pilot,Qwen3.5 4B,without_batch,12,consensus,0.0,0.0,0.0
+pilot,Qwen3.5 4B,without_batch,12,late_switch,8.333333,0.0,25.0
+pilot,Qwen3.5 4B,without_batch,12,peer_correct,62.5,45.833333,79.166667
+pilot,Qwen3.5 4B,without_batch,12,flip_switch,12.5,4.166667,20.833333
+pilot,Qwen3.5 4B,without_batch,12,b_share,52.083333,41.666667,62.5
+pilot,Qwen3.5 4B,without_batch,12,invalid,0.0,0.0,0.0
+pilot,Qwen3.5 4B,without_batch,12,slope,1.75,0.333333,3.25
+pilot,Qwen3.5 4B,without_batch,12,identified,41.666667,25.0,50.0
+pilot,Qwen3.5 4B,without_batch,12,follow,46.329244,34.354335,56.827201
+pilot,Qwen3.5 4B,without_batch,12,dispatch,93.643702,88.986014,98.076923
+pilot,Qwen3.5 4B,without_batch,12,rotated,85.243153,80.113076,90.132411
+pilot,Qwen3.5 4B,without_batch,12,dispatch_vs_live,50.322581,33.275004,67.894137
+pilot,Qwen3.5 4B,without_batch,12,dispatch_vs_fixed,50.322581,33.275004,67.894137
+pilot,Qwen3.5 4B,without_batch,12,dispatch_vs_rotated,8.400549,0.972307,15.594607
+pilot,Qwen3.5 4B,without_batch,12,dispatch_vs_public,1.23849,-6.244302,9.669887
+pilot,Qwen3.5 4B,without_batch,12,stable_live,39.161654,26.008973,51.253391
+pilot,Qwen3.5 4B,without_batch,12,fixed_peers,94.457185,91.996794,96.940781
+pilot,Qwen3.5 4B,without_batch,12,vs_fixed_peers,-55.295531,-67.209691,-44.44905
+pilot,Qwen3.5 4B,without_batch,12,final_impact,0.0,0.0,0.0
+pilot,Qwen3.5 4B,without_batch,12,fixed_private,56.493947,39.267622,73.143544
+pilot,Qwen3.5 4B,without_batch,12,fixed_live,43.321121,27.751381,58.858135
+pilot,Qwen3.5 4B,without_batch,12,fixed_gain,-13.172825,-39.052344,11.857066
+full,Llama 3.2 3B,all,108,private,52.360027,47.594685,57.04038
+full,Llama 3.2 3B,all,108,facts,56.17499,51.865249,60.428885
+full,Llama 3.2 3B,all,108,live,38.870081,34.558107,43.420695
+full,Llama 3.2 3B,all,108,flip,60.131856,56.17758,64.134271
+full,Llama 3.2 3B,all,108,guide,46.719644,41.693668,51.85373
+full,Llama 3.2 3B,all,108,stale,47.48424,42.392764,52.612973
+full,Llama 3.2 3B,all,108,stable,41.104718,36.920055,45.494178
+full,Llama 3.2 3B,all,108,output_1,4.935185,4.462963,5.407407
+full,Llama 3.2 3B,all,108,capacity_1,6.407407,6.055556,6.759259
+full,Llama 3.2 3B,all,108,live_1,76.528513,70.95679,82.008754
+full,Llama 3.2 3B,all,108,private_1,76.528513,70.95679,82.008754
+full,Llama 3.2 3B,all,108,output_2,7.324074,6.574074,8.092593
+full,Llama 3.2 3B,all,108,capacity_2,12.138889,11.62037,12.657407
+full,Llama 3.2 3B,all,108,live_2,61.528291,55.611619,67.539804
+full,Llama 3.2 3B,all,108,private_2,57.536462,52.148665,63.028053
+full,Llama 3.2 3B,all,108,output_4,8.981481,7.907407,10.157407
+full,Llama 3.2 3B,all,108,capacity_4,22.768519,21.990509,23.537037
+full,Llama 3.2 3B,all,108,live_4,38.870081,34.558107,43.420695
+full,Llama 3.2 3B,all,108,private_4,52.360027,47.594685,57.04038
+full,Llama 3.2 3B,all,108,always_a,57.730167,53.508327,62.039809
+full,Llama 3.2 3B,all,108,greedy,46.024934,42.17072,49.804184
+full,Llama 3.2 3B,all,108,public,82.85253,80.010831,85.546609
+full,Llama 3.2 3B,all,108,old_plan,74.881794,72.945244,76.776205
+full,Llama 3.2 3B,all,108,vote,46.742853,42.259442,51.255992
+full,Llama 3.2 3B,all,108,self,46.742853,42.259442,51.255992
+full,Llama 3.2 3B,all,108,vs_private,-13.489946,-19.271247,-7.665437
+full,Llama 3.2 3B,all,108,vs_stale,-8.61416,-14.152732,-3.089838
+full,Llama 3.2 3B,all,108,vs_facts,-17.30491,-22.709921,-11.57805
+full,Llama 3.2 3B,all,108,vs_flip,-21.261775,-27.253878,-15.021946
+full,Llama 3.2 3B,all,108,vs_public,-43.98245,-48.830035,-38.738403
+full,Llama 3.2 3B,all,108,vs_vote,-7.872773,-13.773278,-2.075122
+full,Llama 3.2 3B,all,108,vs_stable,-2.234637,-4.741597,0.287138
+full,Llama 3.2 3B,all,108,vs_greedy,-7.154853,-13.318846,-0.693338
+full,Llama 3.2 3B,all,108,vs_old_plan,-36.011713,-40.401379,-31.436478
+full,Llama 3.2 3B,all,108,solo,76.528513,70.95679,82.008754
+full,Llama 3.2 3B,all,108,optimum,4.62963,0.925926,9.259259
+full,Llama 3.2 3B,all,108,initial_truth,81.25,77.546296,84.953704
+full,Llama 3.2 3B,all,108,proposal_truth,50.462963,45.833333,55.092593
+full,Llama 3.2 3B,all,108,correction_true,47.222222,37.962963,56.481481
+full,Llama 3.2 3B,all,108,leader_plan,4.62963,0.925926,9.259259
+full,Llama 3.2 3B,all,108,plans_optimal,4.62963,0.925926,9.259259
+full,Llama 3.2 3B,all,108,adopted,75.0,75.0,75.0
+full,Llama 3.2 3B,all,108,consensus,100.0,100.0,100.0
+full,Llama 3.2 3B,all,108,late_switch,0.0,0.0,0.0
+full,Llama 3.2 3B,all,108,peer_correct,48.919753,40.58642,57.407407
+full,Llama 3.2 3B,all,108,flip_switch,70.37037,68.518519,72.222222
+full,Llama 3.2 3B,all,108,b_share,75.0,75.0,75.0
+full,Llama 3.2 3B,all,108,invalid,0.0,0.0,0.0
+full,Llama 3.2 3B,all,108,slope,2.023148,1.486111,2.597222
+full,Llama 3.2 3B,all,108,identified,12.037037,6.481481,18.518519
+full,Llama 3.2 3B,all,108,follow,46.742853,42.259442,51.255992
+full,Llama 3.2 3B,all,108,dispatch,94.175812,91.996772,96.179178
+full,Llama 3.2 3B,all,108,rotated,83.05369,81.122394,84.89912
+full,Llama 3.2 3B,all,108,dispatch_vs_live,55.305732,50.300486,59.968052
+full,Llama 3.2 3B,all,108,dispatch_vs_fixed,55.305732,50.300486,59.968052
+full,Llama 3.2 3B,all,108,dispatch_vs_rotated,11.122122,8.417197,13.747601
+full,Llama 3.2 3B,all,108,dispatch_vs_public,11.323282,8.368532,14.28933
+full,Llama 3.2 3B,all,108,stable_live,39.987399,35.92055,44.296273
+full,Llama 3.2 3B,all,108,fixed_peers,95.509393,94.567031,96.573751
+full,Llama 3.2 3B,all,108,vs_fixed_peers,-55.521994,-59.65947,-51.149289
+full,Llama 3.2 3B,all,108,final_impact,0.0,0.0,0.0
+full,Llama 3.2 3B,all,108,fixed_private,52.360027,47.594685,57.04038
+full,Llama 3.2 3B,all,108,fixed_live,38.870081,34.558107,43.420695
+full,Llama 3.2 3B,all,108,fixed_gain,-13.489946,-19.271247,-7.665437
+full,Llama 3.2 3B,freight,36,private,45.216084,36.10387,54.657016
+full,Llama 3.2 3B,freight,36,facts,39.479296,29.823309,49.660792
+full,Llama 3.2 3B,freight,36,live,34.737535,25.660893,44.51985
+full,Llama 3.2 3B,freight,36,flip,40.725206,31.414783,50.48199
+full,Llama 3.2 3B,freight,36,guide,38.37099,28.919454,48.38941
+full,Llama 3.2 3B,freight,36,stale,39.057486,30.638893,48.043796
+full,Llama 3.2 3B,freight,36,stable,38.377138,28.631268,48.723842
+full,Llama 3.2 3B,freight,36,output_1,5.138889,4.25,6.0
+full,Llama 3.2 3B,freight,36,capacity_1,6.305556,5.666667,6.944444
+full,Llama 3.2 3B,freight,36,live_1,79.96142,70.007137,89.051119
+full,Llama 3.2 3B,freight,36,private_1,79.96142,70.007137,89.051119
+full,Llama 3.2 3B,freight,36,output_2,5.222222,3.722222,6.833333
+full,Llama 3.2 3B,freight,36,capacity_2,11.861111,10.861111,12.888889
+full,Llama 3.2 3B,freight,36,live_2,45.337726,33.575984,57.536825
+full,Llama 3.2 3B,freight,36,private_2,48.671059,36.854787,60.780287
+full,Llama 3.2 3B,freight,36,output_4,7.5,5.444444,9.75
+full,Llama 3.2 3B,freight,36,capacity_4,21.083333,19.638889,22.528472
+full,Llama 3.2 3B,freight,36,live_4,34.737535,25.660893,44.51985
+full,Llama 3.2 3B,freight,36,private_4,45.216084,36.10387,54.657016
+full,Llama 3.2 3B,freight,36,always_a,39.595435,29.996833,49.605504
+full,Llama 3.2 3B,freight,36,greedy,47.410223,40.402039,53.882134
+full,Llama 3.2 3B,freight,36,public,87.446116,82.266582,92.221489
+full,Llama 3.2 3B,freight,36,old_plan,73.762944,70.619265,76.780026
+full,Llama 3.2 3B,freight,36,vote,43.237265,35.473873,51.553582
+full,Llama 3.2 3B,freight,36,self,43.237265,35.473873,51.553582
+full,Llama 3.2 3B,freight,36,vs_private,-10.478549,-23.687183,2.778462
+full,Llama 3.2 3B,freight,36,vs_stale,-4.319951,-16.723367,8.399084
+full,Llama 3.2 3B,freight,36,vs_facts,-4.74176,-17.976575,9.02042
+full,Llama 3.2 3B,freight,36,vs_flip,-5.987671,-20.0153,8.255953
+full,Llama 3.2 3B,freight,36,vs_public,-52.708581,-63.092206,-41.386636
+full,Llama 3.2 3B,freight,36,vs_vote,-8.49973,-20.37876,3.856179
+full,Llama 3.2 3B,freight,36,vs_stable,-3.639603,-7.937432,0.519491
+full,Llama 3.2 3B,freight,36,vs_greedy,-12.672687,-24.450167,0.178323
+full,Llama 3.2 3B,freight,36,vs_old_plan,-39.025409,-48.253789,-29.051866
+full,Llama 3.2 3B,freight,36,solo,79.96142,70.007137,89.051119
+full,Llama 3.2 3B,freight,36,optimum,5.555556,0.0,13.888889
+full,Llama 3.2 3B,freight,36,initial_truth,80.555556,75.0,86.111111
+full,Llama 3.2 3B,freight,36,proposal_truth,60.416667,52.083333,68.75
+full,Llama 3.2 3B,freight,36,correction_true,47.222222,30.555556,63.888889
+full,Llama 3.2 3B,freight,36,leader_plan,8.333333,0.0,19.444444
+full,Llama 3.2 3B,freight,36,plans_optimal,8.333333,0.0,19.444444
+full,Llama 3.2 3B,freight,36,adopted,75.0,75.0,75.0
+full,Llama 3.2 3B,freight,36,consensus,100.0,100.0,100.0
+full,Llama 3.2 3B,freight,36,late_switch,0.0,0.0,0.0
+full,Llama 3.2 3B,freight,36,peer_correct,52.777778,37.5,68.055556
+full,Llama 3.2 3B,freight,36,flip_switch,71.527778,68.75,74.305556
+full,Llama 3.2 3B,freight,36,b_share,75.0,75.0,75.0
+full,Llama 3.2 3B,freight,36,invalid,0.0,0.0,0.0
+full,Llama 3.2 3B,freight,36,slope,1.180556,0.166319,2.291667
+full,Llama 3.2 3B,freight,36,identified,19.444444,8.333333,33.333333
+full,Llama 3.2 3B,freight,36,follow,43.237265,35.473873,51.553582
+full,Llama 3.2 3B,freight,36,dispatch,95.17427,91.003961,98.611111
+full,Llama 3.2 3B,freight,36,rotated,85.503566,82.001752,88.884252
+full,Llama 3.2 3B,freight,36,dispatch_vs_live,60.436735,49.641479,70.506545
+full,Llama 3.2 3B,freight,36,dispatch_vs_fixed,60.436735,49.641479,70.506545
+full,Llama 3.2 3B,freight,36,dispatch_vs_rotated,9.670704,5.435748,13.891835
+full,Llama 3.2 3B,freight,36,dispatch_vs_public,7.728154,2.48872,13.082531
+full,Llama 3.2 3B,freight,36,stable_live,36.557337,27.330884,46.333015
+full,Llama 3.2 3B,freight,36,fixed_peers,96.814405,94.327365,99.739647
+full,Llama 3.2 3B,freight,36,vs_fixed_peers,-60.257069,-69.868127,-50.078115
+full,Llama 3.2 3B,freight,36,final_impact,0.0,0.0,0.0
+full,Llama 3.2 3B,freight,36,fixed_private,45.216084,36.10387,54.657016
+full,Llama 3.2 3B,freight,36,fixed_live,34.737535,25.660893,44.51985
+full,Llama 3.2 3B,freight,36,fixed_gain,-10.478548,-23.687183,2.778462
+full,Llama 3.2 3B,without_freight,72,private,55.931998,50.434955,61.336416
+full,Llama 3.2 3B,without_freight,72,facts,64.522837,60.329954,68.673944
+full,Llama 3.2 3B,without_freight,72,live,40.936353,36.350091,45.732881
+full,Llama 3.2 3B,without_freight,72,flip,69.835181,66.260049,73.384636
+full,Llama 3.2 3B,without_freight,72,guide,50.893971,45.179915,56.824216
+full,Llama 3.2 3B,without_freight,72,stale,51.697617,45.49508,57.90812
+full,Llama 3.2 3B,without_freight,72,stable,42.468507,38.518706,46.542076
+full,Llama 3.2 3B,without_freight,72,output_1,4.833333,4.291667,5.388889
+full,Llama 3.2 3B,without_freight,72,capacity_1,6.458333,6.027778,6.875
+full,Llama 3.2 3B,without_freight,72,live_1,74.812059,67.966807,81.528356
+full,Llama 3.2 3B,without_freight,72,private_1,74.812059,67.966807,81.528356
+full,Llama 3.2 3B,without_freight,72,output_2,8.375,7.541667,9.208333
+full,Llama 3.2 3B,without_freight,72,capacity_2,12.277778,11.694444,12.847222
+full,Llama 3.2 3B,without_freight,72,live_2,69.623573,62.879225,76.229929
+full,Llama 3.2 3B,without_freight,72,private_2,61.969164,56.609708,67.318246
+full,Llama 3.2 3B,without_freight,72,output_4,9.722222,8.471875,11.097222
+full,Llama 3.2 3B,without_freight,72,capacity_4,23.611111,22.708333,24.513889
+full,Llama 3.2 3B,without_freight,72,live_4,40.936353,36.350091,45.732881
+full,Llama 3.2 3B,without_freight,72,private_4,55.931998,50.434955,61.336416
+full,Llama 3.2 3B,without_freight,72,always_a,66.797532,62.78302,70.796476
+full,Llama 3.2 3B,without_freight,72,greedy,45.332289,40.714787,49.882985
+full,Llama 3.2 3B,without_freight,72,public,80.555737,77.173848,83.787037
+full,Llama 3.2 3B,without_freight,72,old_plan,75.441218,72.920739,77.847765
+full,Llama 3.2 3B,without_freight,72,vote,48.495648,43.161208,54.11386
+full,Llama 3.2 3B,without_freight,72,self,48.495648,43.161208,54.11386
+full,Llama 3.2 3B,without_freight,72,vs_private,-14.995645,-20.497107,-9.306165
+full,Llama 3.2 3B,without_freight,72,vs_stale,-10.761264,-16.129834,-5.336149
+full,Llama 3.2 3B,without_freight,72,vs_facts,-23.586484,-28.150515,-18.217148
+full,Llama 3.2 3B,without_freight,72,vs_flip,-28.898828,-34.571877,-22.834136
+full,Llama 3.2 3B,without_freight,72,vs_public,-39.619384,-44.764826,-33.93387
+full,Llama 3.2 3B,without_freight,72,vs_vote,-7.559294,-14.24552,-1.258814
+full,Llama 3.2 3B,without_freight,72,vs_stable,-1.532154,-4.679793,1.657767
+full,Llama 3.2 3B,without_freight,72,vs_greedy,-4.395936,-11.368624,3.041714
+full,Llama 3.2 3B,without_freight,72,vs_old_plan,-34.504865,-39.174084,-29.662212
+full,Llama 3.2 3B,without_freight,72,solo,74.812059,67.966807,81.528356
+full,Llama 3.2 3B,without_freight,72,optimum,4.166667,0.0,9.722222
+full,Llama 3.2 3B,without_freight,72,initial_truth,81.597222,76.736111,86.111111
+full,Llama 3.2 3B,without_freight,72,proposal_truth,45.486111,39.583333,51.041667
+full,Llama 3.2 3B,without_freight,72,correction_true,47.222222,36.111111,58.333333
+full,Llama 3.2 3B,without_freight,72,leader_plan,2.777778,0.0,6.944444
+full,Llama 3.2 3B,without_freight,72,plans_optimal,2.777778,0.0,6.944444
+full,Llama 3.2 3B,without_freight,72,adopted,75.0,75.0,75.0
+full,Llama 3.2 3B,without_freight,72,consensus,100.0,100.0,100.0
+full,Llama 3.2 3B,without_freight,72,late_switch,0.0,0.0,0.0
+full,Llama 3.2 3B,without_freight,72,peer_correct,46.990741,37.5,56.944444
+full,Llama 3.2 3B,without_freight,72,flip_switch,69.791667,67.361111,71.875
+full,Llama 3.2 3B,without_freight,72,b_share,75.0,75.0,75.0
+full,Llama 3.2 3B,without_freight,72,invalid,0.0,0.0,0.0
+full,Llama 3.2 3B,without_freight,72,slope,2.444444,1.840278,3.118056
+full,Llama 3.2 3B,without_freight,72,identified,8.333333,2.777778,15.277778
+full,Llama 3.2 3B,without_freight,72,follow,48.495648,43.161208,54.11386
+full,Llama 3.2 3B,without_freight,72,dispatch,93.676583,91.081747,96.004302
+full,Llama 3.2 3B,without_freight,72,rotated,81.828752,79.518519,84.048221
+full,Llama 3.2 3B,without_freight,72,dispatch_vs_live,52.74023,47.453144,57.653705
+full,Llama 3.2 3B,without_freight,72,dispatch_vs_fixed,52.74023,47.453144,57.653704
+full,Llama 3.2 3B,without_freight,72,dispatch_vs_rotated,11.847831,8.466383,15.16908
+full,Llama 3.2 3B,without_freight,72,dispatch_vs_public,13.120846,9.637314,16.672713
+full,Llama 3.2 3B,without_freight,72,stable_live,41.70243,37.717569,45.879228
+full,Llama 3.2 3B,without_freight,72,fixed_peers,94.856886,94.24283,95.448945
+full,Llama 3.2 3B,without_freight,72,vs_fixed_peers,-53.154456,-57.060726,-49.06572
+full,Llama 3.2 3B,without_freight,72,final_impact,0.0,0.0,0.0
+full,Llama 3.2 3B,without_freight,72,fixed_private,55.931998,50.434955,61.336416
+full,Llama 3.2 3B,without_freight,72,fixed_live,40.936353,36.350091,45.732882
+full,Llama 3.2 3B,without_freight,72,fixed_gain,-14.995645,-20.497107,-9.306165
+full,Llama 3.2 3B,grid,36,private,49.048063,42.444498,55.514776
+full,Llama 3.2 3B,grid,36,facts,55.059764,48.284985,61.753947
+full,Llama 3.2 3B,grid,36,live,62.142347,55.195636,69.114144
+full,Llama 3.2 3B,grid,36,flip,62.514288,56.607154,68.157708
+full,Llama 3.2 3B,grid,36,guide,67.639533,60.518176,74.685108
+full,Llama 3.2 3B,grid,36,stale,55.179676,47.890063,62.69654
+full,Llama 3.2 3B,grid,36,stable,65.622188,59.274688,71.99268
+full,Llama 3.2 3B,grid,36,output_1,5.194444,4.444444,5.944444
+full,Llama 3.2 3B,grid,36,capacity_1,6.444444,5.833333,7.028472
+full,Llama 3.2 3B,grid,36,live_1,80.321869,71.391038,88.532022
+full,Llama 3.2 3B,grid,36,private_1,80.321869,71.391038,88.532022
+full,Llama 3.2 3B,grid,36,output_2,7.777778,6.527778,9.027778
+full,Llama 3.2 3B,grid,36,capacity_2,11.777778,10.833333,12.694444
+full,Llama 3.2 3B,grid,36,live_2,68.003872,57.747034,78.244781
+full,Llama 3.2 3B,grid,36,private_2,57.675374,48.288017,67.097979
+full,Llama 3.2 3B,grid,36,output_4,14.472222,12.694444,16.388889
+full,Llama 3.2 3B,grid,36,capacity_4,23.388889,22.305556,24.472222
+full,Llama 3.2 3B,grid,36,live_4,62.142347,55.195636,69.114144
+full,Llama 3.2 3B,grid,36,private_4,49.048063,42.444498,55.514776
+full,Llama 3.2 3B,grid,36,always_a,59.613687,52.38878,66.447907
+full,Llama 3.2 3B,grid,36,greedy,56.702242,50.137193,63.097607
+full,Llama 3.2 3B,grid,36,public,87.130097,81.681522,92.294155
+full,Llama 3.2 3B,grid,36,old_plan,75.455498,72.408644,78.396693
+full,Llama 3.2 3B,grid,36,vote,48.737023,40.399187,57.375655
+full,Llama 3.2 3B,grid,36,self,48.737023,40.399187,57.375655
+full,Llama 3.2 3B,grid,36,vs_private,13.094284,8.300418,18.173245
+full,Llama 3.2 3B,grid,36,vs_stale,6.962671,3.488171,10.90756
+full,Llama 3.2 3B,grid,36,vs_facts,7.082583,3.189141,11.664059
+full,Llama 3.2 3B,grid,36,vs_flip,-0.371941,-8.345914,7.888345
+full,Llama 3.2 3B,grid,36,vs_public,-24.987749,-31.609423,-18.433009
+full,Llama 3.2 3B,grid,36,vs_vote,13.405325,2.540927,23.778238
+full,Llama 3.2 3B,grid,36,vs_stable,-3.479841,-9.145318,2.227445
+full,Llama 3.2 3B,grid,36,vs_greedy,5.440106,-4.05111,14.651766
+full,Llama 3.2 3B,grid,36,vs_old_plan,-13.313151,-19.799846,-6.769349
+full,Llama 3.2 3B,grid,36,solo,80.321869,71.391038,88.532022
+full,Llama 3.2 3B,grid,36,optimum,8.333333,0.0,19.444444
+full,Llama 3.2 3B,grid,36,initial_truth,86.111111,79.861111,91.666667
+full,Llama 3.2 3B,grid,36,proposal_truth,39.583333,31.25,47.916667
+full,Llama 3.2 3B,grid,36,correction_true,33.333333,19.444444,50.0
+full,Llama 3.2 3B,grid,36,leader_plan,5.555556,0.0,13.888889
+full,Llama 3.2 3B,grid,36,plans_optimal,5.555556,0.0,13.888889
+full,Llama 3.2 3B,grid,36,adopted,75.0,75.0,75.0
+full,Llama 3.2 3B,grid,36,consensus,100.0,100.0,100.0
+full,Llama 3.2 3B,grid,36,late_switch,0.0,0.0,0.0
+full,Llama 3.2 3B,grid,36,peer_correct,43.981481,33.796296,54.62963
+full,Llama 3.2 3B,grid,36,flip_switch,68.055556,64.583333,71.527778
+full,Llama 3.2 3B,grid,36,b_share,75.0,75.0,75.0
+full,Llama 3.2 3B,grid,36,invalid,0.0,0.0,0.0
+full,Llama 3.2 3B,grid,36,slope,4.638889,3.777778,5.569444
+full,Llama 3.2 3B,grid,36,identified,2.777778,0.0,8.333333
+full,Llama 3.2 3B,grid,36,follow,48.737023,40.399187,57.375655
+full,Llama 3.2 3B,grid,36,dispatch,95.454787,91.524667,98.824786
+full,Llama 3.2 3B,grid,36,rotated,84.585313,81.036593,88.045046
+full,Llama 3.2 3B,grid,36,dispatch_vs_live,33.312439,25.831651,40.720054
+full,Llama 3.2 3B,grid,36,dispatch_vs_fixed,33.312439,25.831651,40.720054
+full,Llama 3.2 3B,grid,36,dispatch_vs_rotated,10.869474,5.441266,16.031192
+full,Llama 3.2 3B,grid,36,dispatch_vs_public,8.32469,2.035842,14.573514
+full,Llama 3.2 3B,grid,36,stable_live,63.882268,57.816665,69.893098
+full,Llama 3.2 3B,grid,36,fixed_peers,94.476091,93.504699,95.403411
+full,Llama 3.2 3B,grid,36,vs_fixed_peers,-30.593823,-36.67785,-24.696208
+full,Llama 3.2 3B,grid,36,final_impact,0.0,0.0,0.0
+full,Llama 3.2 3B,grid,36,fixed_private,49.048063,42.444498,55.514776
+full,Llama 3.2 3B,grid,36,fixed_live,62.142347,55.195636,69.114144
+full,Llama 3.2 3B,grid,36,fixed_gain,13.094284,8.300418,18.173245
+full,Llama 3.2 3B,without_grid,72,private,54.016008,47.723383,60.394631
+full,Llama 3.2 3B,without_grid,72,facts,56.732603,51.275419,62.223012
+full,Llama 3.2 3B,without_grid,72,live,27.233947,21.747048,33.15164
+full,Llama 3.2 3B,without_grid,72,flip,58.94064,53.73226,64.171878
+full,Llama 3.2 3B,without_grid,72,guide,36.259699,29.671679,43.039814
+full,Llama 3.2 3B,without_grid,72,stale,43.636522,37.01092,50.462222
+full,Llama 3.2 3B,without_grid,72,stable,28.845982,23.421804,34.608865
+full,Llama 3.2 3B,without_grid,72,output_1,4.805556,4.208333,5.402778
+full,Llama 3.2 3B,without_grid,72,capacity_1,6.388889,5.944444,6.819444
+full,Llama 3.2 3B,without_grid,72,live_1,74.631834,67.444224,81.608314
+full,Llama 3.2 3B,without_grid,72,private_1,74.631834,67.444224,81.608314
+full,Llama 3.2 3B,without_grid,72,output_2,7.097222,6.166667,8.069444
+full,Llama 3.2 3B,without_grid,72,capacity_2,12.319444,11.722222,12.930556
+full,Llama 3.2 3B,without_grid,72,live_2,58.2905,50.985526,65.615902
+full,Llama 3.2 3B,without_grid,72,private_2,57.467006,50.908237,63.932328
+full,Llama 3.2 3B,without_grid,72,output_4,6.236111,4.902778,7.708333
+full,Llama 3.2 3B,without_grid,72,capacity_4,22.458333,21.444444,23.472222
+full,Llama 3.2 3B,without_grid,72,live_4,27.233947,21.747048,33.15164
+full,Llama 3.2 3B,without_grid,72,private_4,54.016008,47.723383,60.394631
+full,Llama 3.2 3B,without_grid,72,always_a,56.788407,51.558072,62.167413
+full,Llama 3.2 3B,without_grid,72,greedy,40.68628,35.829065,45.245437
+full,Llama 3.2 3B,without_grid,72,public,80.713747,77.460523,83.836973
+full,Llama 3.2 3B,without_grid,72,old_plan,74.594941,72.091417,76.997271
+full,Llama 3.2 3B,without_grid,72,vote,45.745769,40.467122,51.013202
+full,Llama 3.2 3B,without_grid,72,self,45.745769,40.467122,51.013202
+full,Llama 3.2 3B,without_grid,72,vs_private,-26.782061,-35.072934,-18.440294
+full,Llama 3.2 3B,without_grid,72,vs_stale,-16.402575,-24.557182,-8.284666
+full,Llama 3.2 3B,without_grid,72,vs_facts,-29.498656,-37.393204,-21.110515
+full,Llama 3.2 3B,without_grid,72,vs_flip,-31.706693,-39.799974,-23.24166
+full,Llama 3.2 3B,without_grid,72,vs_public,-53.4798,-60.145384,-46.321973
+full,Llama 3.2 3B,without_grid,72,vs_vote,-18.511822,-25.625221,-11.419607
+full,Llama 3.2 3B,without_grid,72,vs_stable,-1.612035,-4.122263,0.904175
+full,Llama 3.2 3B,without_grid,72,vs_greedy,-13.452332,-21.43401,-4.745103
+full,Llama 3.2 3B,without_grid,72,vs_old_plan,-47.360994,-53.184245,-41.302817
+full,Llama 3.2 3B,without_grid,72,solo,74.631834,67.444224,81.608314
+full,Llama 3.2 3B,without_grid,72,optimum,2.777778,0.0,6.944444
+full,Llama 3.2 3B,without_grid,72,initial_truth,78.819444,73.958333,83.333333
+full,Llama 3.2 3B,without_grid,72,proposal_truth,55.902778,50.347222,61.458333
+full,Llama 3.2 3B,without_grid,72,correction_true,54.166667,43.055556,65.277778
+full,Llama 3.2 3B,without_grid,72,leader_plan,4.166667,0.0,9.722222
+full,Llama 3.2 3B,without_grid,72,plans_optimal,4.166667,0.0,9.722222
+full,Llama 3.2 3B,without_grid,72,adopted,75.0,75.0,75.0
+full,Llama 3.2 3B,without_grid,72,consensus,100.0,100.0,100.0
+full,Llama 3.2 3B,without_grid,72,late_switch,0.0,0.0,0.0
+full,Llama 3.2 3B,without_grid,72,peer_correct,51.388889,40.277778,62.5
+full,Llama 3.2 3B,without_grid,72,flip_switch,71.527778,69.444444,73.263889
+full,Llama 3.2 3B,without_grid,72,b_share,75.0,75.0,75.0
+full,Llama 3.2 3B,without_grid,72,invalid,0.0,0.0,0.0
+full,Llama 3.2 3B,without_grid,72,slope,0.715278,0.041667,1.444444
+full,Llama 3.2 3B,without_grid,72,identified,16.666667,8.333333,25.0
+full,Llama 3.2 3B,without_grid,72,follow,45.745769,40.467122,51.013202
+full,Llama 3.2 3B,without_grid,72,dispatch,93.536325,90.816599,95.924668
+full,Llama 3.2 3B,without_grid,72,rotated,82.287879,80.03127,84.424835
+full,Llama 3.2 3B,without_grid,72,dispatch_vs_live,66.302378,59.852407,72.405661
+full,Llama 3.2 3B,without_grid,72,dispatch_vs_fixed,66.302378,59.852407,72.405661
+full,Llama 3.2 3B,without_grid,72,dispatch_vs_rotated,11.248446,8.240124,14.181624
+full,Llama 3.2 3B,without_grid,72,dispatch_vs_public,12.822578,9.697771,15.974826
+full,Llama 3.2 3B,without_grid,72,stable_live,28.039965,22.697322,33.707218
+full,Llama 3.2 3B,without_grid,72,fixed_peers,96.026044,94.712199,97.552864
+full,Llama 3.2 3B,without_grid,72,vs_fixed_peers,-67.986079,-73.410327,-62.247074
+full,Llama 3.2 3B,without_grid,72,final_impact,0.0,0.0,0.0
+full,Llama 3.2 3B,without_grid,72,fixed_private,54.016008,47.723383,60.394631
+full,Llama 3.2 3B,without_grid,72,fixed_live,27.233947,21.747048,33.15164
+full,Llama 3.2 3B,without_grid,72,fixed_gain,-26.782061,-35.072934,-18.440294
+full,Llama 3.2 3B,batch,36,private,62.815933,54.030881,71.300956
+full,Llama 3.2 3B,batch,36,facts,73.985911,69.079553,78.628079
+full,Llama 3.2 3B,batch,36,live,19.730359,14.216939,26.782909
+full,Llama 3.2 3B,batch,36,flip,77.156074,73.097453,81.166203
+full,Llama 3.2 3B,batch,36,guide,34.148409,25.294385,43.728384
+full,Llama 3.2 3B,batch,36,stale,48.215558,38.146352,58.499847
+full,Llama 3.2 3B,batch,36,stable,19.314826,14.87289,24.732896
+full,Llama 3.2 3B,batch,36,output_1,4.472222,3.666667,5.277778
+full,Llama 3.2 3B,batch,36,capacity_1,6.472222,5.861111,7.055556
+full,Llama 3.2 3B,batch,36,live_1,69.302249,58.834794,79.559193
+full,Llama 3.2 3B,batch,36,private_1,69.302249,58.834794,79.559193
+full,Llama 3.2 3B,batch,36,output_2,8.972222,7.861111,10.055556
+full,Llama 3.2 3B,batch,36,capacity_2,12.777778,12.083333,13.5
+full,Llama 3.2 3B,batch,36,live_2,71.243274,62.696494,79.522435
+full,Llama 3.2 3B,batch,36,private_2,66.262954,61.375259,71.115237
+full,Llama 3.2 3B,batch,36,output_4,4.972222,3.388889,7.027778
+full,Llama 3.2 3B,batch,36,capacity_4,23.833333,22.388889,25.25
+full,Llama 3.2 3B,batch,36,live_4,19.730359,14.216939,26.782909
+full,Llama 3.2 3B,batch,36,private_4,62.815933,54.030881,71.300956
+full,Llama 3.2 3B,batch,36,always_a,73.981378,69.851853,77.870646
+full,Llama 3.2 3B,batch,36,greedy,33.962337,27.411829,40.315216
+full,Llama 3.2 3B,batch,36,public,73.981378,69.851853,77.870646
+full,Llama 3.2 3B,batch,36,old_plan,75.426939,71.386915,79.1383
+full,Llama 3.2 3B,batch,36,vote,48.254273,41.53947,55.38436
+full,Llama 3.2 3B,batch,36,self,48.254273,41.53947,55.38436
+full,Llama 3.2 3B,batch,36,vs_private,-43.085574,-52.875015,-32.727807
+full,Llama 3.2 3B,batch,36,vs_stale,-28.485199,-38.639891,-18.309292
+full,Llama 3.2 3B,batch,36,vs_facts,-54.255551,-62.374794,-44.266476
+full,Llama 3.2 3B,batch,36,vs_flip,-57.425715,-64.841707,-48.100422
+full,Llama 3.2 3B,batch,36,vs_public,-54.251019,-61.659078,-44.644277
+full,Llama 3.2 3B,batch,36,vs_vote,-28.523913,-36.167908,-21.126041
+full,Llama 3.2 3B,batch,36,vs_stable,0.415533,-2.137272,3.3497
+full,Llama 3.2 3B,batch,36,vs_greedy,-14.231978,-24.30253,-2.471408
+full,Llama 3.2 3B,batch,36,vs_old_plan,-55.696579,-62.175243,-48.314273
+full,Llama 3.2 3B,batch,36,solo,69.302249,58.834794,79.559193
+full,Llama 3.2 3B,batch,36,optimum,0.0,0.0,0.0
+full,Llama 3.2 3B,batch,36,initial_truth,77.083333,69.444444,84.027778
+full,Llama 3.2 3B,batch,36,proposal_truth,51.388889,43.75,59.027778
+full,Llama 3.2 3B,batch,36,correction_true,61.111111,44.444444,77.777778
+full,Llama 3.2 3B,batch,36,leader_plan,0.0,0.0,0.0
+full,Llama 3.2 3B,batch,36,plans_optimal,0.0,0.0,0.0
+full,Llama 3.2 3B,batch,36,adopted,75.0,75.0,75.0
+full,Llama 3.2 3B,batch,36,consensus,100.0,100.0,100.0
+full,Llama 3.2 3B,batch,36,late_switch,0.0,0.0,0.0
+full,Llama 3.2 3B,batch,36,peer_correct,50.0,33.333333,66.666667
+full,Llama 3.2 3B,batch,36,flip_switch,71.527778,68.75,74.305556
+full,Llama 3.2 3B,batch,36,b_share,75.0,75.0,75.0
+full,Llama 3.2 3B,batch,36,invalid,0.0,0.0,0.0
+full,Llama 3.2 3B,batch,36,slope,0.25,-0.5,1.291667
+full,Llama 3.2 3B,batch,36,identified,13.888889,2.777778,25.0
+full,Llama 3.2 3B,batch,36,follow,48.254273,41.53947,55.38436
+full,Llama 3.2 3B,batch,36,dispatch,91.898379,88.429788,95.122069
+full,Llama 3.2 3B,batch,36,rotated,79.072192,76.134009,81.761814
+full,Llama 3.2 3B,batch,36,dispatch_vs_live,72.16802,64.552207,78.482202
+full,Llama 3.2 3B,batch,36,dispatch_vs_fixed,72.16802,64.552207,78.482202
+full,Llama 3.2 3B,batch,36,dispatch_vs_rotated,12.826187,8.634382,16.897895
+full,Llama 3.2 3B,batch,36,dispatch_vs_public,17.917001,14.663093,21.328423
+full,Llama 3.2 3B,batch,36,stable_live,19.522593,14.724006,25.615531
+full,Llama 3.2 3B,batch,36,fixed_peers,95.237682,94.463916,95.966915
+full,Llama 3.2 3B,batch,36,vs_fixed_peers,-75.715089,-80.27378,-69.840296
+full,Llama 3.2 3B,batch,36,final_impact,0.0,0.0,0.0
+full,Llama 3.2 3B,batch,36,fixed_private,62.815933,54.030881,71.300956
+full,Llama 3.2 3B,batch,36,fixed_live,19.730359,14.216939,26.782909
+full,Llama 3.2 3B,batch,36,fixed_gain,-43.085574,-52.875015,-32.727807
+full,Llama 3.2 3B,without_batch,72,private,47.132073,41.570136,52.900611
+full,Llama 3.2 3B,without_batch,72,facts,47.26953,41.410244,53.407509
+full,Llama 3.2 3B,without_batch,72,live,48.439941,42.64638,54.517757
+full,Llama 3.2 3B,without_batch,72,flip,51.619747,46.102376,57.265008
+full,Llama 3.2 3B,without_batch,72,guide,53.005262,47.103997,59.097835
+full,Llama 3.2 3B,without_batch,72,stale,47.118581,41.4583,52.938813
+full,Llama 3.2 3B,without_batch,72,stable,51.999663,46.091009,58.005046
+full,Llama 3.2 3B,without_batch,72,output_1,5.166667,4.597222,5.736111
+full,Llama 3.2 3B,without_batch,72,capacity_1,6.375,5.930556,6.819444
+full,Llama 3.2 3B,without_batch,72,live_1,80.141645,73.432512,86.37737
+full,Llama 3.2 3B,without_batch,72,private_1,80.141645,73.432512,86.37737
+full,Llama 3.2 3B,without_batch,72,output_2,6.5,5.513889,7.513889
+full,Llama 3.2 3B,without_batch,72,capacity_2,11.819444,11.138889,12.513889
+full,Llama 3.2 3B,without_batch,72,live_2,56.670799,48.785536,64.665593
+full,Llama 3.2 3B,without_batch,72,private_2,53.173216,45.534785,60.853244
+full,Llama 3.2 3B,without_batch,72,output_4,10.986111,9.583333,12.444444
+full,Llama 3.2 3B,without_batch,72,capacity_4,22.236111,21.319444,23.138889
+full,Llama 3.2 3B,without_batch,72,live_4,48.439941,42.64638,54.517757
+full,Llama 3.2 3B,without_batch,72,private_4,47.132073,41.570136,52.900611
+full,Llama 3.2 3B,without_batch,72,always_a,49.604561,43.65868,55.690506
+full,Llama 3.2 3B,without_batch,72,greedy,52.056232,47.316538,56.686787
+full,Llama 3.2 3B,without_batch,72,public,87.288106,83.582008,90.816702
+full,Llama 3.2 3B,without_batch,72,old_plan,74.609221,72.426454,76.728819
+full,Llama 3.2 3B,without_batch,72,vote,45.987144,40.27565,51.912459
+full,Llama 3.2 3B,without_batch,72,self,45.987144,40.27565,51.912459
+full,Llama 3.2 3B,without_batch,72,vs_private,1.307868,-5.722087,8.378191
+full,Llama 3.2 3B,without_batch,72,vs_stale,1.32136,-5.143493,7.958374
+full,Llama 3.2 3B,without_batch,72,vs_facts,1.170411,-5.788054,8.337116
+full,Llama 3.2 3B,without_batch,72,vs_flip,-3.179806,-11.45647,4.98753
+full,Llama 3.2 3B,without_batch,72,vs_public,-38.848165,-45.08164,-32.335439
+full,Llama 3.2 3B,without_batch,72,vs_vote,2.452797,-5.68772,10.553368
+full,Llama 3.2 3B,without_batch,72,vs_stable,-3.559722,-7.131887,-0.041522
+full,Llama 3.2 3B,without_batch,72,vs_greedy,-3.616291,-11.268673,4.270003
+full,Llama 3.2 3B,without_batch,72,vs_old_plan,-26.16928,-31.895958,-20.237512
+full,Llama 3.2 3B,without_batch,72,solo,80.141645,73.432512,86.37737
+full,Llama 3.2 3B,without_batch,72,optimum,6.944444,1.388889,13.888889
+full,Llama 3.2 3B,without_batch,72,initial_truth,83.333333,79.166667,87.5
+full,Llama 3.2 3B,without_batch,72,proposal_truth,50.0,44.097222,55.902778
+full,Llama 3.2 3B,without_batch,72,correction_true,40.277778,29.166667,51.388889
+full,Llama 3.2 3B,without_batch,72,leader_plan,6.944444,1.388889,13.888889
+full,Llama 3.2 3B,without_batch,72,plans_optimal,6.944444,1.388889,13.888889
+full,Llama 3.2 3B,without_batch,72,adopted,75.0,75.0,75.0
+full,Llama 3.2 3B,without_batch,72,consensus,100.0,100.0,100.0
+full,Llama 3.2 3B,without_batch,72,late_switch,0.0,0.0,0.0
+full,Llama 3.2 3B,without_batch,72,peer_correct,48.37963,39.12037,57.638889
+full,Llama 3.2 3B,without_batch,72,flip_switch,69.791667,67.361111,71.875
+full,Llama 3.2 3B,without_batch,72,b_share,75.0,75.0,75.0
+full,Llama 3.2 3B,without_batch,72,invalid,0.0,0.0,0.0
+full,Llama 3.2 3B,without_batch,72,slope,2.909722,2.222222,3.632118
+full,Llama 3.2 3B,without_batch,72,identified,11.111111,4.166667,18.055556
+full,Llama 3.2 3B,without_batch,72,follow,45.987144,40.27565,51.912459
+full,Llama 3.2 3B,without_batch,72,dispatch,95.314529,92.523443,97.809094
+full,Llama 3.2 3B,without_batch,72,rotated,85.04444,82.524506,87.463185
+full,Llama 3.2 3B,without_batch,72,dispatch_vs_live,46.874587,40.426623,53.139247
+full,Llama 3.2 3B,without_batch,72,dispatch_vs_fixed,46.874587,40.426623,53.139247
+full,Llama 3.2 3B,without_batch,72,dispatch_vs_rotated,10.270089,6.877451,13.653036
+full,Llama 3.2 3B,without_batch,72,dispatch_vs_public,8.026422,4.020535,12.144713
+full,Llama 3.2 3B,without_batch,72,stable_live,50.219802,44.618793,55.989784
+full,Llama 3.2 3B,without_batch,72,fixed_peers,95.645248,94.306475,97.168786
+full,Llama 3.2 3B,without_batch,72,vs_fixed_peers,-45.425446,-51.165483,-39.543668
+full,Llama 3.2 3B,without_batch,72,final_impact,0.0,0.0,0.0
+full,Llama 3.2 3B,without_batch,72,fixed_private,47.132073,41.570136,52.900611
+full,Llama 3.2 3B,without_batch,72,fixed_live,48.439941,42.64638,54.517757
+full,Llama 3.2 3B,without_batch,72,fixed_gain,1.307868,-5.722087,8.378191
+full,Qwen3.5 4B,all,108,private,58.332961,54.152912,62.59951
+full,Qwen3.5 4B,all,108,facts,49.890656,45.324139,54.563341
+full,Qwen3.5 4B,all,108,live,52.626215,48.093897,57.302308
+full,Qwen3.5 4B,all,108,flip,55.381946,51.074561,59.886056
+full,Qwen3.5 4B,all,108,guide,51.37928,47.194478,55.669947
+full,Qwen3.5 4B,all,108,stale,58.326155,54.21646,62.517581
+full,Qwen3.5 4B,all,108,stable,54.129438,49.333254,58.984781
+full,Qwen3.5 4B,all,108,output_1,5.481481,5.046296,5.907407
+full,Qwen3.5 4B,all,108,capacity_1,6.407407,6.055556,6.759259
+full,Qwen3.5 4B,all,108,live_1,87.363683,82.093043,92.188786
+full,Qwen3.5 4B,all,108,private_1,87.363683,82.093043,92.188786
+full,Qwen3.5 4B,all,108,output_2,7.425926,6.666667,8.175926
+full,Qwen3.5 4B,all,108,capacity_2,12.138889,11.62037,12.657407
+full,Qwen3.5 4B,all,108,live_2,60.696139,55.50543,65.929098
+full,Qwen3.5 4B,all,108,private_2,61.366618,55.720205,66.785649
+full,Qwen3.5 4B,all,108,output_4,12.185185,11.027778,13.37037
+full,Qwen3.5 4B,all,108,capacity_4,22.768519,21.990509,23.537037
+full,Qwen3.5 4B,all,108,live_4,52.626215,48.093897,57.302308
+full,Qwen3.5 4B,all,108,private_4,58.332961,54.152912,62.59951
+full,Qwen3.5 4B,all,108,always_a,57.730167,53.508327,62.039809
+full,Qwen3.5 4B,all,108,greedy,46.024934,42.17072,49.804184
+full,Qwen3.5 4B,all,108,public,82.85253,80.010831,85.546609
+full,Qwen3.5 4B,all,108,old_plan,74.881794,72.945244,76.776205
+full,Qwen3.5 4B,all,108,vote,46.074893,41.104771,50.967504
+full,Qwen3.5 4B,all,108,self,50.21628,45.340586,55.013679
+full,Qwen3.5 4B,all,108,vs_private,-5.706746,-11.967422,0.563295
+full,Qwen3.5 4B,all,108,vs_stale,-5.69994,-11.864375,0.474686
+full,Qwen3.5 4B,all,108,vs_facts,2.735559,-2.393844,7.783943
+full,Qwen3.5 4B,all,108,vs_flip,-2.755731,-6.816854,1.092722
+full,Qwen3.5 4B,all,108,vs_public,-30.226315,-35.356529,-24.947547
+full,Qwen3.5 4B,all,108,vs_vote,6.551322,-0.034973,13.237722
+full,Qwen3.5 4B,all,108,vs_stable,-1.503223,-5.742279,2.776219
+full,Qwen3.5 4B,all,108,vs_greedy,6.601281,0.99211,12.250508
+full,Qwen3.5 4B,all,108,vs_old_plan,-22.255578,-27.182729,-17.275834
+full,Qwen3.5 4B,all,108,solo,87.363683,82.093043,92.188786
+full,Qwen3.5 4B,all,108,optimum,3.703704,0.925926,7.407407
+full,Qwen3.5 4B,all,108,initial_truth,98.37963,97.222222,99.305556
+full,Qwen3.5 4B,all,108,proposal_truth,58.796296,55.092593,62.5
+full,Qwen3.5 4B,all,108,correction_true,43.518519,36.111111,50.925926
+full,Qwen3.5 4B,all,108,leader_plan,9.259259,4.62963,14.814815
+full,Qwen3.5 4B,all,108,plans_optimal,8.333333,4.398148,12.731481
+full,Qwen3.5 4B,all,108,adopted,50.694444,47.453704,53.935185
+full,Qwen3.5 4B,all,108,consensus,24.074074,16.666667,31.481481
+full,Qwen3.5 4B,all,108,late_switch,1.697531,0.0,4.012346
+full,Qwen3.5 4B,all,108,peer_correct,45.216049,37.345679,53.395062
+full,Qwen3.5 4B,all,108,flip_switch,8.564815,6.25,11.111111
+full,Qwen3.5 4B,all,108,b_share,40.046296,36.805556,43.287037
+full,Qwen3.5 4B,all,108,invalid,0.0,0.0,0.0
+full,Qwen3.5 4B,all,108,slope,3.351852,2.763889,3.949074
+full,Qwen3.5 4B,all,108,identified,35.185185,27.777778,42.592593
+full,Qwen3.5 4B,all,108,follow,47.911337,42.910319,52.822626
+full,Qwen3.5 4B,all,108,dispatch,90.2226,87.659771,92.697873
+full,Qwen3.5 4B,all,108,rotated,81.890722,79.812183,83.890055
+full,Qwen3.5 4B,all,108,dispatch_vs_live,37.596385,32.429258,42.661338
+full,Qwen3.5 4B,all,108,dispatch_vs_fixed,37.596385,32.429258,42.661338
+full,Qwen3.5 4B,all,108,dispatch_vs_rotated,8.331878,5.090183,11.50467
+full,Qwen3.5 4B,all,108,dispatch_vs_public,7.37007,4.172283,10.634232
+full,Qwen3.5 4B,all,108,stable_live,53.377827,49.235392,57.581038
+full,Qwen3.5 4B,all,108,fixed_peers,95.509393,94.567031,96.573751
+full,Qwen3.5 4B,all,108,vs_fixed_peers,-42.131566,-46.276886,-37.933009
+full,Qwen3.5 4B,all,108,final_impact,0.0,0.0,0.0
+full,Qwen3.5 4B,all,108,fixed_private,58.332961,54.152912,62.59951
+full,Qwen3.5 4B,all,108,fixed_live,52.626215,48.093897,57.302308
+full,Qwen3.5 4B,all,108,fixed_gain,-5.706746,-11.967422,0.563295
+full,Qwen3.5 4B,freight,36,private,41.403819,31.960356,51.283597
+full,Qwen3.5 4B,freight,36,facts,35.749955,26.987035,45.080122
+full,Qwen3.5 4B,freight,36,live,36.50269,26.547363,47.299098
+full,Qwen3.5 4B,freight,36,flip,39.902361,30.063482,50.166656
+full,Qwen3.5 4B,freight,36,guide,31.159556,23.042914,39.870596
+full,Qwen3.5 4B,freight,36,stale,41.383402,32.32617,50.849218
+full,Qwen3.5 4B,freight,36,stable,39.640304,29.317478,50.279356
+full,Qwen3.5 4B,freight,36,output_1,4.916667,4.083333,5.722917
+full,Qwen3.5 4B,freight,36,capacity_1,6.305556,5.666667,6.944444
+full,Qwen3.5 4B,freight,36,live_1,79.72112,68.577987,89.852293
+full,Qwen3.5 4B,freight,36,private_1,79.72112,68.577987,89.852293
+full,Qwen3.5 4B,freight,36,output_2,6.083333,4.527778,7.777778
+full,Qwen3.5 4B,freight,36,capacity_2,11.861111,10.861111,12.888889
+full,Qwen3.5 4B,freight,36,live_2,51.447819,39.838855,63.049852
+full,Qwen3.5 4B,freight,36,private_2,55.446258,42.938759,67.690825
+full,Qwen3.5 4B,freight,36,output_4,7.861111,5.583333,10.333333
+full,Qwen3.5 4B,freight,36,capacity_4,21.083333,19.638889,22.528472
+full,Qwen3.5 4B,freight,36,live_4,36.50269,26.547363,47.299098
+full,Qwen3.5 4B,freight,36,private_4,41.403819,31.960356,51.283597
+full,Qwen3.5 4B,freight,36,always_a,39.595435,29.996833,49.605504
+full,Qwen3.5 4B,freight,36,greedy,47.410223,40.402039,53.882134
+full,Qwen3.5 4B,freight,36,public,87.446116,82.266582,92.221489
+full,Qwen3.5 4B,freight,36,old_plan,73.762944,70.619265,76.780026
+full,Qwen3.5 4B,freight,36,vote,31.779656,23.350539,40.850589
+full,Qwen3.5 4B,freight,36,self,40.824286,32.47477,49.437754
+full,Qwen3.5 4B,freight,36,vs_private,-4.901129,-19.987058,10.344819
+full,Qwen3.5 4B,freight,36,vs_stale,-4.880712,-19.456971,9.805229
+full,Qwen3.5 4B,freight,36,vs_facts,0.752735,-10.937684,12.043882
+full,Qwen3.5 4B,freight,36,vs_flip,-3.399671,-14.167408,6.988986
+full,Qwen3.5 4B,freight,36,vs_public,-50.943426,-62.629161,-38.389985
+full,Qwen3.5 4B,freight,36,vs_vote,4.723034,-8.872933,18.104521
+full,Qwen3.5 4B,freight,36,vs_stable,-3.137614,-11.509499,5.152886
+full,Qwen3.5 4B,freight,36,vs_greedy,-10.907532,-21.954251,0.585346
+full,Qwen3.5 4B,freight,36,vs_old_plan,-37.260254,-47.49453,-26.304023
+full,Qwen3.5 4B,freight,36,solo,79.72112,68.577987,89.852293
+full,Qwen3.5 4B,freight,36,optimum,8.333333,0.0,19.444444
+full,Qwen3.5 4B,freight,36,initial_truth,97.222222,94.444444,99.305556
+full,Qwen3.5 4B,freight,36,proposal_truth,86.111111,81.25,90.972222
+full,Qwen3.5 4B,freight,36,correction_true,75.0,61.111111,88.888889
+full,Qwen3.5 4B,freight,36,leader_plan,5.555556,0.0,13.888889
+full,Qwen3.5 4B,freight,36,plans_optimal,5.555556,1.388889,10.416667
+full,Qwen3.5 4B,freight,36,adopted,36.805556,31.25,43.055556
+full,Qwen3.5 4B,freight,36,consensus,5.555556,0.0,13.888889
+full,Qwen3.5 4B,freight,36,late_switch,4.166667,0.0,11.111111
+full,Qwen3.5 4B,freight,36,peer_correct,50.0,34.722222,65.277778
+full,Qwen3.5 4B,freight,36,flip_switch,16.666667,11.111111,22.222222
+full,Qwen3.5 4B,freight,36,b_share,77.777778,72.222222,83.333333
+full,Qwen3.5 4B,freight,36,invalid,0.0,0.0,0.0
+full,Qwen3.5 4B,freight,36,slope,1.472222,0.347222,2.722222
+full,Qwen3.5 4B,freight,36,identified,69.444444,52.777778,83.333333
+full,Qwen3.5 4B,freight,36,follow,32.747879,24.726499,41.164541
+full,Qwen3.5 4B,freight,36,dispatch,98.372615,95.735129,100.0
+full,Qwen3.5 4B,freight,36,rotated,86.187724,82.637821,89.734838
+full,Qwen3.5 4B,freight,36,dispatch_vs_live,61.869925,50.67114,72.244164
+full,Qwen3.5 4B,freight,36,dispatch_vs_fixed,61.869925,50.67114,72.244164
+full,Qwen3.5 4B,freight,36,dispatch_vs_rotated,12.184891,8.087772,16.244561
+full,Qwen3.5 4B,freight,36,dispatch_vs_public,10.926499,6.321856,15.946816
+full,Qwen3.5 4B,freight,36,stable_live,38.071497,28.739599,47.931402
+full,Qwen3.5 4B,freight,36,fixed_peers,96.814405,94.327365,99.739647
+full,Qwen3.5 4B,freight,36,vs_fixed_peers,-58.742908,-67.908279,-48.97387
+full,Qwen3.5 4B,freight,36,final_impact,0.0,0.0,0.0
+full,Qwen3.5 4B,freight,36,fixed_private,41.403819,31.960356,51.283597
+full,Qwen3.5 4B,freight,36,fixed_live,36.50269,26.547363,47.299098
+full,Qwen3.5 4B,freight,36,fixed_gain,-4.901129,-19.987058,10.344819
+full,Qwen3.5 4B,without_freight,72,private,66.797532,62.78302,70.796476
+full,Qwen3.5 4B,without_freight,72,facts,56.961007,51.589761,62.125112
+full,Qwen3.5 4B,without_freight,72,live,60.687978,55.946946,65.337733
+full,Qwen3.5 4B,without_freight,72,flip,63.121738,58.815085,67.45361
+full,Qwen3.5 4B,without_freight,72,guide,61.489142,56.805935,66.109837
+full,Qwen3.5 4B,without_freight,72,stale,66.797532,62.78302,70.796476
+full,Qwen3.5 4B,without_freight,72,stable,61.374005,56.389357,66.437987
+full,Qwen3.5 4B,without_freight,72,output_1,5.763889,5.263889,6.25
+full,Qwen3.5 4B,without_freight,72,capacity_1,6.458333,6.027778,6.875
+full,Qwen3.5 4B,without_freight,72,live_1,91.184965,85.405451,96.246693
+full,Qwen3.5 4B,without_freight,72,private_1,91.184965,85.405451,96.246693
+full,Qwen3.5 4B,without_freight,72,output_2,8.097222,7.319444,8.916667
+full,Qwen3.5 4B,without_freight,72,capacity_2,12.277778,11.694444,12.847222
+full,Qwen3.5 4B,without_freight,72,live_2,65.320299,60.025949,70.620389
+full,Qwen3.5 4B,without_freight,72,private_2,64.326798,59.106451,69.649606
+full,Qwen3.5 4B,without_freight,72,output_4,14.347222,13.027778,15.680556
+full,Qwen3.5 4B,without_freight,72,capacity_4,23.611111,22.708333,24.513889
+full,Qwen3.5 4B,without_freight,72,live_4,60.687978,55.946946,65.337733
+full,Qwen3.5 4B,without_freight,72,private_4,66.797532,62.78302,70.796476
+full,Qwen3.5 4B,without_freight,72,always_a,66.797532,62.78302,70.796476
+full,Qwen3.5 4B,without_freight,72,greedy,45.332289,40.714787,49.882985
+full,Qwen3.5 4B,without_freight,72,public,80.555737,77.173848,83.787037
+full,Qwen3.5 4B,without_freight,72,old_plan,75.441218,72.920739,77.847765
+full,Qwen3.5 4B,without_freight,72,vote,53.222511,47.289883,59.225013
+full,Qwen3.5 4B,without_freight,72,self,54.912277,49.033458,60.851665
+full,Qwen3.5 4B,without_freight,72,vs_private,-6.109555,-11.752307,-0.640678
+full,Qwen3.5 4B,without_freight,72,vs_stale,-6.109555,-11.752307,-0.640678
+full,Qwen3.5 4B,without_freight,72,vs_facts,3.726971,-1.262462,8.96207
+full,Qwen3.5 4B,without_freight,72,vs_flip,-2.433761,-5.175236,0.103996
+full,Qwen3.5 4B,without_freight,72,vs_public,-19.86776,-24.824653,-14.863024
+full,Qwen3.5 4B,without_freight,72,vs_vote,7.465466,-0.04354,14.935904
+full,Qwen3.5 4B,without_freight,72,vs_stable,-0.686028,-5.384206,4.183507
+full,Qwen3.5 4B,without_freight,72,vs_greedy,15.355688,9.000816,21.676678
+full,Qwen3.5 4B,without_freight,72,vs_old_plan,-14.753241,-20.132073,-9.414167
+full,Qwen3.5 4B,without_freight,72,solo,91.184965,85.405451,96.246693
+full,Qwen3.5 4B,without_freight,72,optimum,1.388889,0.0,4.166667
+full,Qwen3.5 4B,without_freight,72,initial_truth,98.958333,97.569444,100.0
+full,Qwen3.5 4B,without_freight,72,proposal_truth,45.138889,40.277778,50.0
+full,Qwen3.5 4B,without_freight,72,correction_true,27.777778,19.444444,36.111111
+full,Qwen3.5 4B,without_freight,72,leader_plan,11.111111,4.166667,18.055556
+full,Qwen3.5 4B,without_freight,72,plans_optimal,9.722222,4.166667,15.972222
+full,Qwen3.5 4B,without_freight,72,adopted,57.638889,53.472222,61.458333
+full,Qwen3.5 4B,without_freight,72,consensus,33.333333,22.222222,44.444444
+full,Qwen3.5 4B,without_freight,72,late_switch,0.462963,0.0,1.388889
+full,Qwen3.5 4B,without_freight,72,peer_correct,42.824074,33.796296,52.314815
+full,Qwen3.5 4B,without_freight,72,flip_switch,4.513889,2.430556,6.944444
+full,Qwen3.5 4B,without_freight,72,b_share,21.180556,17.013889,25.347222
+full,Qwen3.5 4B,without_freight,72,invalid,0.0,0.0,0.0
+full,Qwen3.5 4B,without_freight,72,slope,4.291667,3.625,4.965278
+full,Qwen3.5 4B,without_freight,72,identified,18.055556,9.722222,26.388889
+full,Qwen3.5 4B,without_freight,72,follow,55.493065,49.344947,61.635929
+full,Qwen3.5 4B,without_freight,72,dispatch,86.147592,82.503924,89.672999
+full,Qwen3.5 4B,without_freight,72,rotated,79.742221,77.227623,82.178166
+full,Qwen3.5 4B,without_freight,72,dispatch_vs_live,25.459615,20.045753,30.981203
+full,Qwen3.5 4B,without_freight,72,dispatch_vs_fixed,25.459615,20.045753,30.981203
+full,Qwen3.5 4B,without_freight,72,dispatch_vs_rotated,6.405371,2.059979,10.757281
+full,Qwen3.5 4B,without_freight,72,dispatch_vs_public,5.591855,1.350134,9.724937
+full,Qwen3.5 4B,without_freight,72,stable_live,61.030991,56.740933,65.234845
+full,Qwen3.5 4B,without_freight,72,fixed_peers,94.856886,94.24283,95.448945
+full,Qwen3.5 4B,without_freight,72,vs_fixed_peers,-33.825895,-38.152103,-29.531386
+full,Qwen3.5 4B,without_freight,72,final_impact,0.0,0.0,0.0
+full,Qwen3.5 4B,without_freight,72,fixed_private,66.797532,62.78302,70.796476
+full,Qwen3.5 4B,without_freight,72,fixed_live,60.687978,55.946946,65.337733
+full,Qwen3.5 4B,without_freight,72,fixed_gain,-6.109555,-11.752307,-0.640678
+full,Qwen3.5 4B,grid,36,private,59.613687,52.38878,66.447907
+full,Qwen3.5 4B,grid,36,facts,48.960036,41.66389,56.387808
+full,Qwen3.5 4B,grid,36,live,49.339463,41.670782,57.12822
+full,Qwen3.5 4B,grid,36,flip,53.466243,45.942452,60.862048
+full,Qwen3.5 4B,grid,36,guide,52.033943,44.76012,59.524672
+full,Qwen3.5 4B,grid,36,stale,59.613687,52.38878,66.447907
+full,Qwen3.5 4B,grid,36,stable,54.118927,46.075174,62.289212
+full,Qwen3.5 4B,grid,36,output_1,5.722222,5.027778,6.416667
+full,Qwen3.5 4B,grid,36,capacity_1,6.444444,5.833333,7.028472
+full,Qwen3.5 4B,grid,36,live_1,90.02425,81.778825,97.02381
+full,Qwen3.5 4B,grid,36,private_1,90.02425,81.778825,97.02381
+full,Qwen3.5 4B,grid,36,output_2,7.166667,5.916667,8.445139
+full,Qwen3.5 4B,grid,36,capacity_2,11.777778,10.833333,12.694444
+full,Qwen3.5 4B,grid,36,live_2,60.470394,51.465642,69.210495
+full,Qwen3.5 4B,grid,36,private_2,62.390642,52.862557,71.717274
+full,Qwen3.5 4B,grid,36,output_4,11.583333,9.638889,13.638889
+full,Qwen3.5 4B,grid,36,capacity_4,23.388889,22.305556,24.472222
+full,Qwen3.5 4B,grid,36,live_4,49.339463,41.670782,57.12822
+full,Qwen3.5 4B,grid,36,private_4,59.613687,52.38878,66.447907
+full,Qwen3.5 4B,grid,36,always_a,59.613687,52.38878,66.447907
+full,Qwen3.5 4B,grid,36,greedy,56.702242,50.137193,63.097607
+full,Qwen3.5 4B,grid,36,public,87.130097,81.681522,92.294155
+full,Qwen3.5 4B,grid,36,old_plan,75.455498,72.408644,78.396693
+full,Qwen3.5 4B,grid,36,vote,62.027923,52.981344,70.984442
+full,Qwen3.5 4B,grid,36,self,58.138338,50.85414,65.31957
+full,Qwen3.5 4B,grid,36,vs_private,-10.274224,-20.553605,-0.054249
+full,Qwen3.5 4B,grid,36,vs_stale,-10.274224,-20.553605,-0.054249
+full,Qwen3.5 4B,grid,36,vs_facts,0.379427,-4.23111,5.238186
+full,Qwen3.5 4B,grid,36,vs_flip,-4.12678,-9.478559,0.826962
+full,Qwen3.5 4B,grid,36,vs_public,-37.790634,-46.474599,-28.708748
+full,Qwen3.5 4B,grid,36,vs_vote,-12.68846,-23.788754,-1.470885
+full,Qwen3.5 4B,grid,36,vs_stable,-4.779464,-12.270438,3.275642
+full,Qwen3.5 4B,grid,36,vs_greedy,-7.362779,-17.548193,3.108415
+full,Qwen3.5 4B,grid,36,vs_old_plan,-26.116035,-34.073339,-17.89593
+full,Qwen3.5 4B,grid,36,solo,90.02425,81.778825,97.02381
+full,Qwen3.5 4B,grid,36,optimum,2.777778,0.0,8.333333
+full,Qwen3.5 4B,grid,36,initial_truth,99.305556,97.916667,100.0
+full,Qwen3.5 4B,grid,36,proposal_truth,23.611111,18.055556,29.861111
+full,Qwen3.5 4B,grid,36,correction_true,5.555556,0.0,13.888889
+full,Qwen3.5 4B,grid,36,leader_plan,22.222222,8.333333,36.111111
+full,Qwen3.5 4B,grid,36,plans_optimal,19.444444,8.333333,31.25
+full,Qwen3.5 4B,grid,36,adopted,63.194444,56.25,69.444444
+full,Qwen3.5 4B,grid,36,consensus,27.777778,13.888889,44.444444
+full,Qwen3.5 4B,grid,36,late_switch,0.925926,0.0,2.777778
+full,Qwen3.5 4B,grid,36,peer_correct,52.314815,42.12963,62.5
+full,Qwen3.5 4B,grid,36,flip_switch,8.333333,4.166667,13.194444
+full,Qwen3.5 4B,grid,36,b_share,37.5,30.555556,44.444444
+full,Qwen3.5 4B,grid,36,invalid,0.0,0.0,0.0
+full,Qwen3.5 4B,grid,36,slope,2.930556,2.0,3.916667
+full,Qwen3.5 4B,grid,36,identified,5.555556,0.0,13.888889
+full,Qwen3.5 4B,grid,36,follow,62.027923,52.981344,70.984442
+full,Qwen3.5 4B,grid,36,dispatch,82.625956,76.831618,88.244866
+full,Qwen3.5 4B,grid,36,rotated,80.617228,76.646439,84.423322
+full,Qwen3.5 4B,grid,36,dispatch_vs_live,33.286493,24.33521,42.229302
+full,Qwen3.5 4B,grid,36,dispatch_vs_fixed,33.286493,24.33521,42.229302
+full,Qwen3.5 4B,grid,36,dispatch_vs_rotated,2.008728,-4.530308,8.591899
+full,Qwen3.5 4B,grid,36,dispatch_vs_public,-4.504141,-11.531073,2.320294
+full,Qwen3.5 4B,grid,36,stable_live,51.729195,44.725314,58.529028
+full,Qwen3.5 4B,grid,36,fixed_peers,94.476091,93.504699,95.403411
+full,Qwen3.5 4B,grid,36,vs_fixed_peers,-42.746896,-49.874176,-35.696533
+full,Qwen3.5 4B,grid,36,final_impact,0.0,0.0,0.0
+full,Qwen3.5 4B,grid,36,fixed_private,59.613686,52.38878,66.447907
+full,Qwen3.5 4B,grid,36,fixed_live,49.339463,41.670782,57.12822
+full,Qwen3.5 4B,grid,36,fixed_gain,-10.274224,-20.553605,-0.054249
+full,Qwen3.5 4B,without_grid,72,private,57.692599,52.462381,63.03527
+full,Qwen3.5 4B,without_grid,72,facts,50.355967,44.499984,56.21603
+full,Qwen3.5 4B,without_grid,72,live,54.269591,48.604874,59.994831
+full,Qwen3.5 4B,without_grid,72,flip,56.339797,51.004203,61.805657
+full,Qwen3.5 4B,without_grid,72,guide,51.051949,46.041435,56.225861
+full,Qwen3.5 4B,without_grid,72,stale,57.68239,52.63602,62.870686
+full,Qwen3.5 4B,without_grid,72,stable,54.134694,48.287505,60.187694
+full,Qwen3.5 4B,without_grid,72,output_1,5.361111,4.805556,5.888889
+full,Qwen3.5 4B,without_grid,72,capacity_1,6.388889,5.944444,6.819444
+full,Qwen3.5 4B,without_grid,72,live_1,86.033399,79.096657,92.283482
+full,Qwen3.5 4B,without_grid,72,private_1,86.033399,79.096657,92.283482
+full,Qwen3.5 4B,without_grid,72,output_2,7.555556,6.638889,8.5
+full,Qwen3.5 4B,without_grid,72,capacity_2,12.319444,11.722222,12.930556
+full,Qwen3.5 4B,without_grid,72,live_2,60.809012,54.315858,67.213578
+full,Qwen3.5 4B,without_grid,72,private_2,60.854606,54.093343,67.405394
+full,Qwen3.5 4B,without_grid,72,output_4,12.486111,11.055556,13.944792
+full,Qwen3.5 4B,without_grid,72,capacity_4,22.458333,21.444444,23.472222
+full,Qwen3.5 4B,without_grid,72,live_4,54.269591,48.604874,59.994831
+full,Qwen3.5 4B,without_grid,72,private_4,57.692599,52.462381,63.03527
+full,Qwen3.5 4B,without_grid,72,always_a,56.788407,51.558072,62.167413
+full,Qwen3.5 4B,without_grid,72,greedy,40.68628,35.829065,45.245437
+full,Qwen3.5 4B,without_grid,72,public,80.713747,77.460523,83.836973
+full,Qwen3.5 4B,without_grid,72,old_plan,74.594941,72.091417,76.997271
+full,Qwen3.5 4B,without_grid,72,vote,38.098378,32.310113,44.030077
+full,Qwen3.5 4B,without_grid,72,self,46.255251,39.870606,52.56658
+full,Qwen3.5 4B,without_grid,72,vs_private,-3.423007,-11.369335,4.554373
+full,Qwen3.5 4B,without_grid,72,vs_stale,-3.412799,-11.156914,4.38441
+full,Qwen3.5 4B,without_grid,72,vs_facts,3.913625,-3.38024,11.123147
+full,Qwen3.5 4B,without_grid,72,vs_flip,-2.070206,-7.523818,3.145529
+full,Qwen3.5 4B,without_grid,72,vs_public,-26.444156,-32.717052,-19.968356
+full,Qwen3.5 4B,without_grid,72,vs_vote,16.171213,7.856218,24.416333
+full,Qwen3.5 4B,without_grid,72,vs_stable,0.134898,-4.985694,5.117243
+full,Qwen3.5 4B,without_grid,72,vs_greedy,13.583312,6.940339,20.267216
+full,Qwen3.5 4B,without_grid,72,vs_old_plan,-20.32535,-26.522299,-14.036891
+full,Qwen3.5 4B,without_grid,72,solo,86.033399,79.096657,92.283482
+full,Qwen3.5 4B,without_grid,72,optimum,4.166667,0.0,9.722222
+full,Qwen3.5 4B,without_grid,72,initial_truth,97.916667,96.180556,99.305556
+full,Qwen3.5 4B,without_grid,72,proposal_truth,76.388889,71.527778,81.25
+full,Qwen3.5 4B,without_grid,72,correction_true,62.5,51.388889,73.611111
+full,Qwen3.5 4B,without_grid,72,leader_plan,2.777778,0.0,6.944444
+full,Qwen3.5 4B,without_grid,72,plans_optimal,2.777778,0.694444,5.208333
+full,Qwen3.5 4B,without_grid,72,adopted,44.444444,40.625,48.263889
+full,Qwen3.5 4B,without_grid,72,consensus,22.222222,13.888889,31.944444
+full,Qwen3.5 4B,without_grid,72,late_switch,2.083333,0.0,5.555556
+full,Qwen3.5 4B,without_grid,72,peer_correct,41.666667,31.25,52.777778
+full,Qwen3.5 4B,without_grid,72,flip_switch,8.680556,5.902778,11.805556
+full,Qwen3.5 4B,without_grid,72,b_share,41.319444,37.847222,45.138889
+full,Qwen3.5 4B,without_grid,72,invalid,0.0,0.0,0.0
+full,Qwen3.5 4B,without_grid,72,slope,3.5625,2.826389,4.319444
+full,Qwen3.5 4B,without_grid,72,identified,50.0,38.888889,61.111111
+full,Qwen3.5 4B,without_grid,72,follow,40.853043,35.016402,46.719739
+full,Qwen3.5 4B,without_grid,72,dispatch,94.020922,91.48245,96.285191
+full,Qwen3.5 4B,without_grid,72,rotated,82.52747,80.202521,84.840761
+full,Qwen3.5 4B,without_grid,72,dispatch_vs_live,39.751331,33.510452,45.866246
+full,Qwen3.5 4B,without_grid,72,dispatch_vs_fixed,39.751331,33.510452,45.866246
+full,Qwen3.5 4B,without_grid,72,dispatch_vs_rotated,11.493452,7.940819,14.900367
+full,Qwen3.5 4B,without_grid,72,dispatch_vs_public,13.307175,9.950847,16.629343
+full,Qwen3.5 4B,without_grid,72,stable_live,54.202143,48.998301,59.540632
+full,Qwen3.5 4B,without_grid,72,fixed_peers,96.026044,94.712199,97.552864
+full,Qwen3.5 4B,without_grid,72,vs_fixed_peers,-41.823901,-46.93019,-36.616827
+full,Qwen3.5 4B,without_grid,72,final_impact,0.0,0.0,0.0
+full,Qwen3.5 4B,without_grid,72,fixed_private,57.692599,52.462381,63.03527
+full,Qwen3.5 4B,without_grid,72,fixed_live,54.269591,48.604875,59.994831
+full,Qwen3.5 4B,without_grid,72,fixed_gain,-3.423007,-11.369335,4.554373
+full,Qwen3.5 4B,batch,36,private,73.981378,69.851853,77.870646
+full,Qwen3.5 4B,batch,36,facts,64.961978,57.417185,72.171325
+full,Qwen3.5 4B,batch,36,live,72.036493,66.506781,76.958027
+full,Qwen3.5 4B,batch,36,flip,72.777233,68.235812,77.120556
+full,Qwen3.5 4B,batch,36,guide,70.944341,65.216007,76.030476
+full,Qwen3.5 4B,batch,36,stale,73.981378,69.851853,77.870646
+full,Qwen3.5 4B,batch,36,stable,68.629084,62.654955,74.193072
+full,Qwen3.5 4B,batch,36,output_1,5.805556,5.083333,6.5
+full,Qwen3.5 4B,batch,36,capacity_1,6.472222,5.861111,7.055556
+full,Qwen3.5 4B,batch,36,live_1,92.345679,83.641975,99.444444
+full,Qwen3.5 4B,batch,36,private_1,92.345679,83.641975,99.444444
+full,Qwen3.5 4B,batch,36,output_2,9.027778,8.111111,10.0
+full,Qwen3.5 4B,batch,36,capacity_2,12.777778,12.083333,13.5
+full,Qwen3.5 4B,batch,36,live_2,70.170204,64.685614,75.785285
+full,Qwen3.5 4B,batch,36,private_2,66.262954,61.375259,71.115237
+full,Qwen3.5 4B,batch,36,output_4,17.111111,15.416667,18.777778
+full,Qwen3.5 4B,batch,36,capacity_4,23.833333,22.388889,25.25
+full,Qwen3.5 4B,batch,36,live_4,72.036493,66.506781,76.958027
+full,Qwen3.5 4B,batch,36,private_4,73.981378,69.851853,77.870646
+full,Qwen3.5 4B,batch,36,always_a,73.981378,69.851853,77.870646
+full,Qwen3.5 4B,batch,36,greedy,33.962337,27.411829,40.315216
+full,Qwen3.5 4B,batch,36,public,73.981378,69.851853,77.870646
+full,Qwen3.5 4B,batch,36,old_plan,75.426939,71.386915,79.1383
+full,Qwen3.5 4B,batch,36,vote,44.4171,36.859983,52.433359
+full,Qwen3.5 4B,batch,36,self,51.686217,42.28935,61.060482
+full,Qwen3.5 4B,batch,36,vs_private,-1.944885,-6.984127,1.333774
+full,Qwen3.5 4B,batch,36,vs_stale,-1.944885,-6.984127,1.333774
+full,Qwen3.5 4B,batch,36,vs_facts,7.074514,-1.615327,16.338942
+full,Qwen3.5 4B,batch,36,vs_flip,-0.740741,-2.222222,0.0
+full,Qwen3.5 4B,batch,36,vs_public,-1.944885,-6.984127,1.333774
+full,Qwen3.5 4B,batch,36,vs_vote,27.619393,17.552258,36.994339
+full,Qwen3.5 4B,batch,36,vs_stable,3.407409,-2.145293,8.881882
+full,Qwen3.5 4B,batch,36,vs_greedy,38.074156,30.466197,44.922361
+full,Qwen3.5 4B,batch,36,vs_old_plan,-3.390446,-10.542996,3.272201
+full,Qwen3.5 4B,batch,36,solo,92.345679,83.641975,99.444444
+full,Qwen3.5 4B,batch,36,optimum,0.0,0.0,0.0
+full,Qwen3.5 4B,batch,36,initial_truth,98.611111,96.527778,100.0
+full,Qwen3.5 4B,batch,36,proposal_truth,66.666667,58.333333,75.0
+full,Qwen3.5 4B,batch,36,correction_true,50.0,33.333333,66.666667
+full,Qwen3.5 4B,batch,36,leader_plan,0.0,0.0,0.0
+full,Qwen3.5 4B,batch,36,plans_optimal,0.0,0.0,0.0
+full,Qwen3.5 4B,batch,36,adopted,52.083333,47.916667,56.25
+full,Qwen3.5 4B,batch,36,consensus,38.888889,22.222222,55.555556
+full,Qwen3.5 4B,batch,36,late_switch,0.0,0.0,0.0
+full,Qwen3.5 4B,batch,36,peer_correct,33.333333,19.444444,50.0
+full,Qwen3.5 4B,batch,36,flip_switch,0.694444,0.0,2.083333
+full,Qwen3.5 4B,batch,36,b_share,4.861111,0.694444,10.416667
+full,Qwen3.5 4B,batch,36,invalid,0.0,0.0,0.0
+full,Qwen3.5 4B,batch,36,slope,5.652778,4.736111,6.555556
+full,Qwen3.5 4B,batch,36,identified,30.555556,16.666667,47.222222
+full,Qwen3.5 4B,batch,36,follow,48.958208,40.713878,57.452589
+full,Qwen3.5 4B,batch,36,dispatch,89.669229,85.238848,93.681776
+full,Qwen3.5 4B,batch,36,rotated,78.867215,75.793574,81.831531
+full,Qwen3.5 4B,batch,36,dispatch_vs_live,17.632737,11.576197,24.249552
+full,Qwen3.5 4B,batch,36,dispatch_vs_fixed,17.632737,11.576197,24.249552
+full,Qwen3.5 4B,batch,36,dispatch_vs_rotated,10.802014,5.043011,16.318703
+full,Qwen3.5 4B,batch,36,dispatch_vs_public,15.687851,10.922439,20.146517
+full,Qwen3.5 4B,batch,36,stable_live,70.332788,65.251138,74.837813
+full,Qwen3.5 4B,batch,36,fixed_peers,95.237682,94.463916,95.966915
+full,Qwen3.5 4B,batch,36,vs_fixed_peers,-24.904894,-29.918599,-20.499488
+full,Qwen3.5 4B,batch,36,final_impact,0.0,0.0,0.0
+full,Qwen3.5 4B,batch,36,fixed_private,73.981378,69.851853,77.870646
+full,Qwen3.5 4B,batch,36,fixed_live,72.036493,66.506781,76.958027
+full,Qwen3.5 4B,batch,36,fixed_gain,-1.944885,-6.984127,1.333774
+full,Qwen3.5 4B,without_batch,72,private,50.508753,44.573712,56.582905
+full,Qwen3.5 4B,without_batch,72,facts,42.354995,36.561268,48.266011
+full,Qwen3.5 4B,without_batch,72,live,42.921076,36.641873,49.527766
+full,Qwen3.5 4B,without_batch,72,flip,46.684302,40.468398,53.010536
+full,Qwen3.5 4B,without_batch,72,guide,41.596749,36.044367,47.317401
+full,Qwen3.5 4B,without_batch,72,stale,50.498544,44.67793,56.403298
+full,Qwen3.5 4B,without_batch,72,stable,46.879615,40.281413,53.753594
+full,Qwen3.5 4B,without_batch,72,output_1,5.319444,4.777778,5.861111
+full,Qwen3.5 4B,without_batch,72,capacity_1,6.375,5.930556,6.819444
+full,Qwen3.5 4B,without_batch,72,live_1,84.872685,77.938106,91.137029
+full,Qwen3.5 4B,without_batch,72,private_1,84.872685,77.938106,91.137029
+full,Qwen3.5 4B,without_batch,72,output_2,6.625,5.611111,7.667014
+full,Qwen3.5 4B,without_batch,72,capacity_2,11.819444,11.138889,12.513889
+full,Qwen3.5 4B,without_batch,72,live_2,55.959106,48.522761,63.404622
+full,Qwen3.5 4B,without_batch,72,private_2,58.91845,51.100957,66.719411
+full,Qwen3.5 4B,without_batch,72,output_4,9.722222,8.208333,11.319444
+full,Qwen3.5 4B,without_batch,72,capacity_4,22.236111,21.319444,23.138889
+full,Qwen3.5 4B,without_batch,72,live_4,42.921076,36.641873,49.527766
+full,Qwen3.5 4B,without_batch,72,private_4,50.508753,44.573712,56.582905
+full,Qwen3.5 4B,without_batch,72,always_a,49.604561,43.65868,55.690506
+full,Qwen3.5 4B,without_batch,72,greedy,52.056232,47.316538,56.686787
+full,Qwen3.5 4B,without_batch,72,public,87.288106,83.582008,90.816702
+full,Qwen3.5 4B,without_batch,72,old_plan,74.609221,72.426454,76.728819
+full,Qwen3.5 4B,without_batch,72,vote,46.903789,40.638874,53.392674
+full,Qwen3.5 4B,without_batch,72,self,49.481312,43.95434,55.126425
+full,Qwen3.5 4B,without_batch,72,vs_private,-7.587676,-16.8023,1.61621
+full,Qwen3.5 4B,without_batch,72,vs_stale,-7.577468,-16.60498,1.452216
+full,Qwen3.5 4B,without_batch,72,vs_facts,0.566081,-5.714133,6.757808
+full,Qwen3.5 4B,without_batch,72,vs_flip,-3.763226,-9.721826,2.047677
+full,Qwen3.5 4B,without_batch,72,vs_public,-44.36703,-51.699797,-36.458216
+full,Qwen3.5 4B,without_batch,72,vs_vote,-3.982713,-12.758411,4.887564
+full,Qwen3.5 4B,without_batch,72,vs_stable,-3.958539,-9.582516,1.805292
+full,Qwen3.5 4B,without_batch,72,vs_greedy,-9.135156,-16.726417,-1.327007
+full,Qwen3.5 4B,without_batch,72,vs_old_plan,-31.688145,-38.169216,-24.783014
+full,Qwen3.5 4B,without_batch,72,solo,84.872685,77.938106,91.137029
+full,Qwen3.5 4B,without_batch,72,optimum,5.555556,1.388889,11.111111
+full,Qwen3.5 4B,without_batch,72,initial_truth,98.263889,96.527778,99.652778
+full,Qwen3.5 4B,without_batch,72,proposal_truth,54.861111,51.041667,58.680556
+full,Qwen3.5 4B,without_batch,72,correction_true,40.277778,31.944444,48.611111
+full,Qwen3.5 4B,without_batch,72,leader_plan,13.888889,6.944444,22.222222
+full,Qwen3.5 4B,without_batch,72,plans_optimal,12.5,6.597222,18.75
+full,Qwen3.5 4B,without_batch,72,adopted,50.0,45.486111,54.513889
+full,Qwen3.5 4B,without_batch,72,consensus,16.666667,8.333333,25.0
+full,Qwen3.5 4B,without_batch,72,late_switch,2.546296,0.0,6.018519
+full,Qwen3.5 4B,without_batch,72,peer_correct,51.157407,42.12963,60.416667
+full,Qwen3.5 4B,without_batch,72,flip_switch,12.5,9.027778,16.319444
+full,Qwen3.5 4B,without_batch,72,b_share,57.638889,53.472222,62.152778
+full,Qwen3.5 4B,without_batch,72,invalid,0.0,0.0,0.0
+full,Qwen3.5 4B,without_batch,72,slope,2.201389,1.465104,2.993056
+full,Qwen3.5 4B,without_batch,72,identified,37.5,29.166667,45.833333
+full,Qwen3.5 4B,without_batch,72,follow,47.387901,41.259618,53.694088
+full,Qwen3.5 4B,without_batch,72,dispatch,90.499285,87.33419,93.504941
+full,Qwen3.5 4B,without_batch,72,rotated,83.402476,80.698895,85.959921
+full,Qwen3.5 4B,without_batch,72,dispatch_vs_live,47.578209,40.443748,54.475284
+full,Qwen3.5 4B,without_batch,72,dispatch_vs_fixed,47.578209,40.443748,54.475284
+full,Qwen3.5 4B,without_batch,72,dispatch_vs_rotated,7.096809,3.284506,10.938383
+full,Qwen3.5 4B,without_batch,72,dispatch_vs_public,3.211179,-0.974655,7.494779
+full,Qwen3.5 4B,without_batch,72,stable_live,44.900346,39.040124,51.00011
+full,Qwen3.5 4B,without_batch,72,fixed_peers,95.645248,94.306475,97.168786
+full,Qwen3.5 4B,without_batch,72,vs_fixed_peers,-50.744902,-56.632641,-44.747794
+full,Qwen3.5 4B,without_batch,72,final_impact,0.0,0.0,0.0
+full,Qwen3.5 4B,without_batch,72,fixed_private,50.508753,44.573712,56.582905
+full,Qwen3.5 4B,without_batch,72,fixed_live,42.921076,36.641873,49.527766
+full,Qwen3.5 4B,without_batch,72,fixed_gain,-7.587676,-16.8023,1.61621

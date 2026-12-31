@@ -1,0 +1,19 @@
+panel,stage,model,calls,reconnects,timeouts,accepted,invalid,over,input_tokens,output_tokens,reasoning,p50_ms,p95_ms,usd,basis
+pilot,report,GPT-6.3 Astra,72,6,0,72,0,0,484350,1368,0,4992.74,39689.05,3.850723,list equivalent
+pilot,plan,GPT-6.3 Astra,252,22,0,252,0,0,1734967,9996,3768,6391.73,27483.56,13.871973,list equivalent
+pilot,act,GPT-6.3 Astra,630,115,0,630,0,0,4323991,15731,5833,5917.62,38884.62,30.939875,list equivalent
+pilot,report,Claude Fable 5.2,72,0,0,72,0,0,93936,5184,0,2558.52,4691.06,1.034982,list equivalent
+pilot,plan,Claude Fable 5.2,252,0,0,210,0,42,393418,53990,29629,3877.69,7809.95,5.808401,list equivalent
+pilot,act,Claude Fable 5.2,630,0,0,472,0,158,940193,128550,95397,3590.84,7571.41,13.905110,list equivalent
+pilot,report,Llama 3.2 3B,72,0,0,72,0,0,7344,1029,0,762.36,1142.1,0.000000,local API
+pilot,plan,Llama 3.2 3B,252,0,0,252,0,0,55113,6405,0,1527.09,2071.87,0.000000,local API
+pilot,act,Llama 3.2 3B,630,0,0,630,0,0,175889,5683,0,699.68,1250.16,0.000000,local API
+pilot,report,Qwen3.5 4B,72,0,0,72,0,0,6834,1296,0,1937.53,2758.7,0.000000,local API
+pilot,plan,Qwen3.5 4B,252,0,0,252,0,0,53331,6996,0,2225.54,4094.56,0.000000,local API
+pilot,act,Qwen3.5 4B,630,0,0,630,0,0,171996,6828,0,1382.86,2209.76,0.000000,local API
+full,report,Llama 3.2 3B,432,0,0,432,0,0,44064,6207,0,755.36,1157.41,0.000000,local API
+full,plan,Llama 3.2 3B,1512,0,0,1512,0,0,330702,38368,0,1221.86,2023.25,0.000000,local API
+full,act,Llama 3.2 3B,3780,0,0,3780,0,0,1055208,34093,0,621.2,1010.84,0.000000,local API
+full,report,Qwen3.5 4B,432,0,0,432,0,0,40981,7771,0,1790.6,2682.04,0.000000,local API
+full,plan,Qwen3.5 4B,1512,0,0,1512,0,0,319914,42010,0,2431.57,4061.12,0.000000,local API
+full,act,Qwen3.5 4B,3780,0,0,3780,0,0,1031838,41033,0,1427.56,2109.12,0.000000,local API

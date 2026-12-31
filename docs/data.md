@@ -1,5 +1,12 @@
 # Audit the data
 
+## Mosaic Exchange
+
+The [case index](../results/exchange/cases.md) links all 108 broadcasts, corrections, decisions and payoffs.
+See the [field guide](exchange.md#read-the-diagnostics) and [replay commands](exchange.md#rebuild-the-release-offline).
+The [results](../results/exchange/report.md) separate the 18-case pilot from the full local screen.
+For the current graphics and draft captions, use the [gallery](../results/figures/README.md).
+
 ## Controlled comparison
 
 The [16-seed comparison](../results/controlled/report.md) uses the [common answer contract](controlled.md) for all five models.

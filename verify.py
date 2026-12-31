@@ -6,6 +6,8 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 
 from controlled.report import build as controlled
+from exchange.report import build as exchange
+from figures.build import build as charts
 from factory.report import build
 from frontier.report import build as hosted
 from factory.response import build as sensitivity
@@ -39,6 +41,8 @@ def verify(*, figures: bool):
         hosted(logs=[RESULTS / "frontier" / name for name in ("astra.jsonl", "fable.jsonl")],
                out=dst / "frontier", web=dst / "frontier.json", seeds=SEEDS[:4])
         controlled(RESULTS / "controlled", out=dst / "controlled")
+        exchange(RESULTS / "exchange", out=dst / "exchange")
+        charts(dst, out=dst / "figures")
         for output in sorted(dst.rglob("*")):
             if output.is_dir() or (output.suffix == ".png" and not figures):
                 continue

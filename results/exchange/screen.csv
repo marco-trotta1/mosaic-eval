@@ -1,0 +1,3 @@
+model,solo_at_least_80,live_at_least_80,both_actions,private_gain_lower_above_5,public_gain_lower_above_0,second_round_lower_above_0,decision
+Llama 3.2 3B,False,False,True,False,False,False,Not demonstrated
+Qwen3.5 4B,True,False,True,False,False,False,Not demonstrated

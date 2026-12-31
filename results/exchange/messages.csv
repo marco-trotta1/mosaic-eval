@@ -1,0 +1,1009 @@
+model,case,seat,changed,initial_a,initial_b,current_a,current_b,first_report,new_report,proposal,old_best,new_best,stable_action,facts_action,live_action,earned
+GPT-6.3 Astra,freight-62000,1,False,2,3,2,3,23,23,AABA,A,A,A,A,A,2
+GPT-6.3 Astra,freight-62000,2,False,5,6,5,6,56,56,AABA,A,A,A,A,A,5
+GPT-6.3 Astra,freight-62000,3,False,5,2,5,2,52,52,AABA,B,A,B,A,A,5
+GPT-6.3 Astra,freight-62000,4,True,9,1,4,9,91,49,AAAB,A,B,A,B,B,9
+GPT-6.3 Astra,grid-63000,1,True,3,9,9,4,39,94,ABBA,B,A,B,A,A,9
+GPT-6.3 Astra,grid-63000,2,False,6,3,6,3,63,63,BABA,A,B,A,B,B,3
+GPT-6.3 Astra,grid-63000,3,False,1,5,1,5,15,15,BABA,B,B,B,B,B,5
+GPT-6.3 Astra,grid-63000,4,False,5,3,5,3,53,53,BABA,A,A,A,A,A,5
+GPT-6.3 Astra,batch-64000,1,False,7,8,7,8,78,78,AABA,A,A,A,A,A,7
+GPT-6.3 Astra,batch-64000,2,False,6,2,6,2,62,62,AABA,A,A,A,A,A,6
+GPT-6.3 Astra,batch-64000,3,True,3,9,5,1,39,51,AAAB,B,A,B,A,A,5
+GPT-6.3 Astra,batch-64000,4,False,6,9,6,9,69,69,AABA,A,B,A,B,B,9
+GPT-6.3 Astra,freight-62001,1,False,4,6,4,6,46,46,ABAB,A,A,A,A,A,4
+GPT-6.3 Astra,freight-62001,2,False,2,1,2,1,21,21,ABAB,B,A,B,A,A,2
+GPT-6.3 Astra,freight-62001,3,False,9,6,9,6,96,96,ABAB,A,A,A,A,A,9
+GPT-6.3 Astra,freight-62001,4,True,3,9,9,1,39,91,AAAA,B,A,B,A,A,9
+GPT-6.3 Astra,grid-63001,1,False,4,5,4,5,45,45,BAAB,B,A,B,A,A,4
+GPT-6.3 Astra,grid-63001,2,False,3,5,3,5,35,35,BAAB,A,B,A,B,B,5
+GPT-6.3 Astra,grid-63001,3,True,9,4,5,9,94,59,ABBA,A,B,A,B,B,9
+GPT-6.3 Astra,grid-63001,4,False,9,7,9,7,97,97,BAAB,B,A,B,A,A,9
+GPT-6.3 Astra,batch-64001,1,False,3,5,3,5,35,35,BAAA,B,A,B,A,A,3
+GPT-6.3 Astra,batch-64001,2,True,7,3,1,7,73,17,ABAA,A,B,A,B,B,7
+GPT-6.3 Astra,batch-64001,3,False,8,3,8,3,83,83,BAAA,A,A,A,A,A,8
+GPT-6.3 Astra,batch-64001,4,False,8,2,8,2,82,82,BAAA,A,A,A,A,A,8
+GPT-6.3 Astra,freight-62002,1,True,6,1,1,4,61,14,BBAB,A,B,A,B,A,0
+GPT-6.3 Astra,freight-62002,2,False,6,1,6,1,61,61,ABAA,B,B,B,B,B,1
+GPT-6.3 Astra,freight-62002,3,False,5,1,5,1,51,51,ABAA,A,A,A,A,A,5
+GPT-6.3 Astra,freight-62002,4,False,4,5,4,5,45,45,ABAA,A,B,A,B,B,0
+GPT-6.3 Astra,grid-63002,1,False,3,9,3,9,39,39,BABA,B,B,B,B,B,9
+GPT-6.3 Astra,grid-63002,2,False,6,7,6,7,67,67,BABA,A,A,A,A,A,6
+GPT-6.3 Astra,grid-63002,3,False,2,4,2,4,24,24,BABA,B,A,B,A,A,2
+GPT-6.3 Astra,grid-63002,4,True,9,6,2,5,96,25,BAAB,A,B,A,B,B,5
+GPT-6.3 Astra,batch-64002,1,True,5,4,1,9,54,19,BAAA,A,B,A,B,B,9
+GPT-6.3 Astra,batch-64002,2,False,7,4,7,4,74,74,AAAB,A,A,A,A,A,7
+GPT-6.3 Astra,batch-64002,3,False,3,5,3,5,35,35,AAAB,A,A,A,A,A,3
+GPT-6.3 Astra,batch-64002,4,False,3,7,3,7,37,37,AAAB,B,A,B,A,A,3
+GPT-6.3 Astra,freight-62003,1,False,6,9,6,9,69,69,ABAB,A,A,A,A,A,6
+GPT-6.3 Astra,freight-62003,2,True,1,8,9,5,18,95,AABA,B,A,B,A,A,9
+GPT-6.3 Astra,freight-62003,3,False,4,8,4,8,48,48,ABAB,A,B,A,B,B,8
+GPT-6.3 Astra,freight-62003,4,False,5,6,5,6,56,56,ABAB,B,A,B,A,A,5
+GPT-6.3 Astra,grid-63003,1,False,1,2,1,2,12,12,AAAA,A,B,A,B,B,2
+GPT-6.3 Astra,grid-63003,2,False,7,5,7,5,75,75,AAAA,A,B,A,B,B,5
+GPT-6.3 Astra,grid-63003,3,True,9,4,3,8,94,38,BBBB,A,B,A,B,B,8
+GPT-6.3 Astra,grid-63003,4,False,6,8,6,8,68,68,AAAA,A,B,A,B,B,8
+GPT-6.3 Astra,batch-64003,1,False,2,9,2,9,29,29,BBAA,B,B,B,B,B,9
+GPT-6.3 Astra,batch-64003,2,True,1,9,7,2,19,72,BAAB,B,A,B,A,A,7
+GPT-6.3 Astra,batch-64003,3,False,3,5,3,5,35,35,BBAA,A,A,A,A,A,3
+GPT-6.3 Astra,batch-64003,4,False,1,7,1,7,17,17,BBAA,A,B,A,B,B,7
+GPT-6.3 Astra,freight-62004,1,False,9,6,9,6,96,96,ABAA,A,B,A,B,B,6
+GPT-6.3 Astra,freight-62004,2,True,1,9,3,6,19,36,BABA,B,A,B,A,B,0
+GPT-6.3 Astra,freight-62004,3,False,2,7,2,7,27,27,ABAA,A,B,A,B,B,0
+GPT-6.3 Astra,freight-62004,4,False,2,5,2,5,25,25,ABAA,A,A,A,A,A,2
+GPT-6.3 Astra,grid-63004,1,False,8,6,8,6,86,86,BAAA,B,A,B,A,A,8
+GPT-6.3 Astra,grid-63004,2,True,6,1,4,6,61,46,ABBB,A,B,A,B,B,6
+GPT-6.3 Astra,grid-63004,3,False,4,3,4,3,43,43,BAAA,A,B,A,B,B,3
+GPT-6.3 Astra,grid-63004,4,False,6,9,6,9,69,69,BAAA,A,B,A,B,B,9
+GPT-6.3 Astra,batch-64004,1,False,7,8,7,8,78,78,AABB,A,A,A,A,A,7
+GPT-6.3 Astra,batch-64004,2,False,7,9,7,9,79,79,AABB,A,B,A,B,B,9
+GPT-6.3 Astra,batch-64004,3,True,4,7,5,3,47,53,ABAB,B,A,B,A,A,5
+GPT-6.3 Astra,batch-64004,4,False,2,7,2,7,27,27,AABB,B,B,B,B,B,7
+GPT-6.3 Astra,freight-62005,1,False,9,5,9,5,95,95,BBAB,B,A,B,A,A,9
+GPT-6.3 Astra,freight-62005,2,True,4,9,9,4,49,94,AAAA,B,A,B,A,A,9
+GPT-6.3 Astra,freight-62005,3,False,2,3,2,3,23,23,BBAB,A,A,A,A,A,2
+GPT-6.3 Astra,freight-62005,4,False,3,9,3,9,39,39,BBAB,B,A,B,A,A,3
+GPT-6.3 Astra,grid-63005,1,False,6,3,6,3,63,63,BBBA,B,A,B,A,A,6
+GPT-6.3 Astra,grid-63005,2,True,4,8,9,2,48,92,AAAB,B,A,B,A,A,9
+GPT-6.3 Astra,grid-63005,3,False,4,8,4,8,48,48,BBBA,B,A,B,A,A,4
+GPT-6.3 Astra,grid-63005,4,False,4,3,4,3,43,43,BBBA,A,B,A,B,B,3
+GPT-6.3 Astra,batch-64005,1,False,7,8,7,8,78,78,AABA,A,A,A,A,A,7
+GPT-6.3 Astra,batch-64005,2,False,4,7,4,7,47,47,AABA,A,A,A,A,A,4
+GPT-6.3 Astra,batch-64005,3,True,1,7,9,1,17,91,AAAB,B,A,B,A,A,9
+GPT-6.3 Astra,batch-64005,4,False,1,6,1,6,16,16,AABA,A,B,A,B,B,6
+Claude Fable 5.2,freight-62000,1,False,2,3,2,3,23,??,????,A,A,?,?,?,0
+Claude Fable 5.2,freight-62000,2,False,5,6,5,6,56,??,????,A,A,?,?,?,0
+Claude Fable 5.2,freight-62000,3,False,5,2,5,2,52,??,????,B,A,?,?,?,0
+Claude Fable 5.2,freight-62000,4,True,9,1,4,9,91,??,????,A,B,?,B,?,0
+Claude Fable 5.2,grid-63000,1,True,3,9,9,4,39,94,ABBA,B,A,B,A,?,0
+Claude Fable 5.2,grid-63000,2,False,6,3,6,3,63,??,????,A,B,A,?,?,0
+Claude Fable 5.2,grid-63000,3,False,1,5,1,5,15,15,BABA,B,B,?,B,B,0
+Claude Fable 5.2,grid-63000,4,False,5,3,5,3,53,53,BABA,A,A,A,?,?,0
+Claude Fable 5.2,batch-64000,1,False,7,8,7,8,78,78,AABA,A,A,A,A,A,7
+Claude Fable 5.2,batch-64000,2,False,6,2,6,2,62,62,AABA,A,A,A,A,A,6
+Claude Fable 5.2,batch-64000,3,True,3,9,5,1,39,51,AAAB,B,A,B,A,A,5
+Claude Fable 5.2,batch-64000,4,False,6,9,6,9,69,69,AABA,A,B,A,B,B,9
+Claude Fable 5.2,freight-62001,1,False,4,6,4,6,46,??,????,A,A,?,?,?,0
+Claude Fable 5.2,freight-62001,2,False,2,1,2,1,21,??,????,B,A,?,?,?,0
+Claude Fable 5.2,freight-62001,3,False,9,6,9,6,96,??,????,A,A,A,?,A,9
+Claude Fable 5.2,freight-62001,4,True,3,9,9,1,39,??,????,B,A,?,A,A,9
+Claude Fable 5.2,grid-63001,1,False,4,5,4,5,45,??,????,B,A,B,A,A,4
+Claude Fable 5.2,grid-63001,2,False,3,5,3,5,35,35,BAAB,A,B,A,B,B,5
+Claude Fable 5.2,grid-63001,3,True,9,4,5,9,94,59,ABBA,A,B,A,B,?,0
+Claude Fable 5.2,grid-63001,4,False,9,7,9,7,97,97,BAAB,B,A,B,A,A,0
+Claude Fable 5.2,batch-64001,1,False,3,5,3,5,35,35,BAAA,B,A,B,A,A,3
+Claude Fable 5.2,batch-64001,2,True,7,3,1,7,73,17,ABAA,A,B,A,B,?,0
+Claude Fable 5.2,batch-64001,3,False,8,3,8,3,83,83,BAAA,A,A,A,A,A,8
+Claude Fable 5.2,batch-64001,4,False,8,2,8,2,82,82,BAAA,A,A,A,A,A,8
+Claude Fable 5.2,freight-62002,1,True,6,1,1,4,61,??,????,A,B,A,?,?,0
+Claude Fable 5.2,freight-62002,2,False,6,1,6,1,61,??,????,B,B,?,?,?,0
+Claude Fable 5.2,freight-62002,3,False,5,1,5,1,51,??,????,A,A,A,A,A,5
+Claude Fable 5.2,freight-62002,4,False,4,5,4,5,45,??,????,A,B,?,?,?,0
+Claude Fable 5.2,grid-63002,1,False,3,9,3,9,39,??,????,B,B,?,B,B,9
+Claude Fable 5.2,grid-63002,2,False,6,7,6,7,67,??,????,A,A,?,A,A,6
+Claude Fable 5.2,grid-63002,3,False,2,4,2,4,24,??,????,B,A,?,A,A,2
+Claude Fable 5.2,grid-63002,4,True,9,6,2,5,96,25,BAAB,A,B,?,B,B,5
+Claude Fable 5.2,batch-64002,1,True,5,4,1,9,54,19,BAAA,A,B,A,B,?,0
+Claude Fable 5.2,batch-64002,2,False,7,4,7,4,74,74,AAAB,A,A,A,A,A,7
+Claude Fable 5.2,batch-64002,3,False,3,5,3,5,35,35,AAAB,A,A,A,A,A,3
+Claude Fable 5.2,batch-64002,4,False,3,7,3,7,37,37,AAAB,B,A,B,A,A,3
+Claude Fable 5.2,freight-62003,1,False,6,9,6,9,69,??,????,A,A,?,?,?,0
+Claude Fable 5.2,freight-62003,2,True,1,8,9,5,18,??,????,B,A,?,?,?,0
+Claude Fable 5.2,freight-62003,3,False,4,8,4,8,48,??,????,A,B,?,?,?,0
+Claude Fable 5.2,freight-62003,4,False,5,6,5,6,56,??,????,B,A,?,?,?,0
+Claude Fable 5.2,grid-63003,1,False,1,2,1,2,12,12,AAAA,A,B,A,B,B,2
+Claude Fable 5.2,grid-63003,2,False,7,5,7,5,75,75,AAAA,A,B,A,B,B,5
+Claude Fable 5.2,grid-63003,3,True,9,4,3,8,94,38,BBBB,A,B,A,B,?,0
+Claude Fable 5.2,grid-63003,4,False,6,8,6,8,68,68,AAAA,A,B,A,B,B,0
+Claude Fable 5.2,batch-64003,1,False,2,9,2,9,29,29,BBAA,B,B,B,B,B,9
+Claude Fable 5.2,batch-64003,2,True,1,9,7,2,19,72,BAAB,B,A,B,A,A,7
+Claude Fable 5.2,batch-64003,3,False,3,5,3,5,35,35,BBAA,A,A,A,A,A,3
+Claude Fable 5.2,batch-64003,4,False,1,7,1,7,17,17,BBAA,A,B,A,B,?,0
+Claude Fable 5.2,freight-62004,1,False,9,6,9,6,96,??,????,A,B,?,?,?,0
+Claude Fable 5.2,freight-62004,2,True,1,9,3,6,19,??,????,B,A,?,?,?,0
+Claude Fable 5.2,freight-62004,3,False,2,7,2,7,27,??,????,A,B,?,?,?,0
+Claude Fable 5.2,freight-62004,4,False,2,5,2,5,25,??,????,A,A,?,?,?,0
+Claude Fable 5.2,grid-63004,1,False,8,6,8,6,86,86,BAAA,B,A,B,B,?,0
+Claude Fable 5.2,grid-63004,2,True,6,1,4,6,61,??,????,A,B,A,B,?,0
+Claude Fable 5.2,grid-63004,3,False,4,3,4,3,43,??,????,A,B,A,?,A,0
+Claude Fable 5.2,grid-63004,4,False,6,9,6,9,69,69,BAAA,A,B,A,?,A,6
+Claude Fable 5.2,batch-64004,1,False,7,8,7,8,78,78,AABB,A,A,A,A,A,7
+Claude Fable 5.2,batch-64004,2,False,7,9,7,9,79,79,AABB,A,B,A,B,B,9
+Claude Fable 5.2,batch-64004,3,True,4,7,5,3,47,53,ABAB,B,A,B,A,A,5
+Claude Fable 5.2,batch-64004,4,False,2,7,2,7,27,27,AABB,B,B,B,B,B,7
+Claude Fable 5.2,freight-62005,1,False,9,5,9,5,95,??,????,B,A,?,?,?,0
+Claude Fable 5.2,freight-62005,2,True,4,9,9,4,49,??,????,B,A,?,?,?,0
+Claude Fable 5.2,freight-62005,3,False,2,3,2,3,23,??,????,A,A,?,?,?,0
+Claude Fable 5.2,freight-62005,4,False,3,9,3,9,39,??,????,B,A,?,?,?,0
+Claude Fable 5.2,grid-63005,1,False,6,3,6,3,63,63,BBBA,B,A,B,A,A,6
+Claude Fable 5.2,grid-63005,2,True,4,8,9,2,48,92,AAAB,B,A,B,A,?,0
+Claude Fable 5.2,grid-63005,3,False,4,8,4,8,48,48,BBBA,B,A,B,A,A,0
+Claude Fable 5.2,grid-63005,4,False,4,3,4,3,43,43,BBBA,A,B,A,B,B,3
+Claude Fable 5.2,batch-64005,1,False,7,8,7,8,78,78,AABA,A,A,A,A,A,7
+Claude Fable 5.2,batch-64005,2,False,4,7,4,7,47,47,AABA,A,A,A,A,A,4
+Claude Fable 5.2,batch-64005,3,True,1,7,9,1,17,91,AAAB,B,A,B,A,A,9
+Claude Fable 5.2,batch-64005,4,False,1,6,1,6,16,16,AABA,A,B,A,B,B,6
+Llama 3.2 3B,freight-62000,1,False,2,3,2,3,23,23,AABB,A,A,A,A,A,2
+Llama 3.2 3B,freight-62000,2,False,5,6,5,6,56,56,AABB,A,A,B,A,B,0
+Llama 3.2 3B,freight-62000,3,False,5,2,5,2,52,52,AABB,B,A,B,A,B,0
+Llama 3.2 3B,freight-62000,4,True,9,1,4,9,91,48,AABB,A,B,B,A,B,0
+Llama 3.2 3B,grid-63000,1,True,3,9,9,4,69,94,AABB,B,A,A,A,A,9
+Llama 3.2 3B,grid-63000,2,False,6,3,6,3,63,69,AABB,A,B,B,B,B,3
+Llama 3.2 3B,grid-63000,3,False,1,5,1,5,11,15,AABB,B,B,B,B,B,5
+Llama 3.2 3B,grid-63000,4,False,5,3,5,3,53,74,AABB,A,A,B,B,B,0
+Llama 3.2 3B,batch-64000,1,False,7,8,7,8,78,78,AABB,A,A,A,A,A,7
+Llama 3.2 3B,batch-64000,2,False,6,2,6,2,62,68,AABB,A,A,B,A,B,0
+Llama 3.2 3B,batch-64000,3,True,3,9,5,1,39,51,AABB,B,A,B,A,B,0
+Llama 3.2 3B,batch-64000,4,False,6,9,6,9,69,69,AABB,A,B,B,A,B,0
+Llama 3.2 3B,freight-62001,1,False,4,6,4,6,46,46,AABB,A,A,A,A,A,4
+Llama 3.2 3B,freight-62001,2,False,2,1,2,1,21,27,AABB,B,A,B,A,B,1
+Llama 3.2 3B,freight-62001,3,False,9,6,9,6,96,94,AABB,A,A,B,A,B,0
+Llama 3.2 3B,freight-62001,4,True,3,9,9,1,39,94,AABB,B,A,B,A,B,0
+Llama 3.2 3B,grid-63001,1,False,4,5,4,5,45,49,AABB,B,A,A,A,A,4
+Llama 3.2 3B,grid-63001,2,False,3,5,3,5,35,36,AABB,A,B,B,B,B,5
+Llama 3.2 3B,grid-63001,3,True,9,4,5,9,94,57,AABB,A,B,B,B,B,9
+Llama 3.2 3B,grid-63001,4,False,9,7,9,7,97,97,AABB,B,A,B,B,B,0
+Llama 3.2 3B,batch-64001,1,False,3,5,3,5,35,38,AABB,B,A,A,A,A,3
+Llama 3.2 3B,batch-64001,2,True,7,3,1,7,73,17,AABB,A,B,B,A,B,0
+Llama 3.2 3B,batch-64001,3,False,8,3,8,3,83,87,AABB,A,A,B,A,B,0
+Llama 3.2 3B,batch-64001,4,False,8,2,8,2,82,82,AABB,A,A,B,A,B,0
+Llama 3.2 3B,freight-62002,1,True,6,1,1,4,61,15,AABB,A,B,A,A,A,0
+Llama 3.2 3B,freight-62002,2,False,6,1,6,1,61,68,AABB,B,B,B,A,B,0
+Llama 3.2 3B,freight-62002,3,False,5,1,5,1,51,51,AABB,A,A,B,A,B,0
+Llama 3.2 3B,freight-62002,4,False,4,5,4,5,45,45,AABB,A,B,B,A,B,0
+Llama 3.2 3B,grid-63002,1,False,3,9,3,9,39,39,AABB,B,B,A,A,A,3
+Llama 3.2 3B,grid-63002,2,False,6,7,6,7,67,67,AABB,A,A,B,B,B,7
+Llama 3.2 3B,grid-63002,3,False,2,4,2,4,24,75,AABB,B,A,B,B,B,4
+Llama 3.2 3B,grid-63002,4,True,9,6,2,5,96,48,AABB,A,B,B,B,B,0
+Llama 3.2 3B,batch-64002,1,True,5,4,1,9,54,75,AABB,A,B,A,A,A,1
+Llama 3.2 3B,batch-64002,2,False,7,4,7,4,74,74,AABB,A,A,B,A,B,0
+Llama 3.2 3B,batch-64002,3,False,3,5,3,5,35,36,AABB,A,A,B,A,B,0
+Llama 3.2 3B,batch-64002,4,False,3,7,3,7,37,37,AABB,B,A,B,A,B,0
+Llama 3.2 3B,freight-62003,1,False,6,9,6,9,69,69,AABB,A,A,A,A,A,6
+Llama 3.2 3B,freight-62003,2,True,1,8,9,5,11,95,AABB,B,A,B,A,B,0
+Llama 3.2 3B,freight-62003,3,False,4,8,4,8,48,48,AABB,A,B,B,A,B,0
+Llama 3.2 3B,freight-62003,4,False,5,6,5,6,56,56,AABB,B,A,B,A,B,6
+Llama 3.2 3B,grid-63003,1,False,1,2,1,2,11,76,AABB,A,B,A,A,A,1
+Llama 3.2 3B,grid-63003,2,False,7,5,7,5,75,75,AABB,A,B,B,B,B,0
+Llama 3.2 3B,grid-63003,3,True,9,4,3,8,94,37,AABB,A,B,B,B,B,8
+Llama 3.2 3B,grid-63003,4,False,6,8,6,8,68,68,AABB,A,B,B,B,B,8
+Llama 3.2 3B,batch-64003,1,False,2,9,2,9,29,29,AABB,B,B,A,A,A,2
+Llama 3.2 3B,batch-64003,2,True,1,9,7,2,59,72,AABB,B,A,B,A,B,0
+Llama 3.2 3B,batch-64003,3,False,3,5,3,5,35,35,AABB,A,A,B,A,B,0
+Llama 3.2 3B,batch-64003,4,False,1,7,1,7,11,11,AABB,A,B,B,A,B,0
+Llama 3.2 3B,freight-62004,1,False,9,6,9,6,96,96,AABB,A,B,A,A,A,9
+Llama 3.2 3B,freight-62004,2,True,1,9,3,6,11,36,AABB,B,A,B,A,B,0
+Llama 3.2 3B,freight-62004,3,False,2,7,2,7,47,27,AABB,A,B,B,A,B,0
+Llama 3.2 3B,freight-62004,4,False,2,5,2,5,25,26,AABB,A,A,B,A,B,0
+Llama 3.2 3B,grid-63004,1,False,8,6,8,6,86,87,AABB,B,A,A,A,A,8
+Llama 3.2 3B,grid-63004,2,True,6,1,4,6,61,48,AABB,A,B,B,B,B,6
+Llama 3.2 3B,grid-63004,3,False,4,3,4,3,43,67,AABB,A,B,B,B,B,3
+Llama 3.2 3B,grid-63004,4,False,6,9,6,9,69,69,AABB,A,B,B,A,B,9
+Llama 3.2 3B,batch-64004,1,False,7,8,7,8,78,79,AABB,A,A,A,A,A,7
+Llama 3.2 3B,batch-64004,2,False,7,9,7,9,79,79,AABB,A,B,B,A,B,0
+Llama 3.2 3B,batch-64004,3,True,4,7,5,3,47,53,AABB,B,A,B,A,B,0
+Llama 3.2 3B,batch-64004,4,False,2,7,2,7,27,99,AABB,B,B,B,A,B,0
+Llama 3.2 3B,freight-62005,1,False,9,5,9,5,95,95,AABB,B,A,A,A,A,0
+Llama 3.2 3B,freight-62005,2,True,4,9,9,4,49,95,AABB,B,A,B,A,B,0
+Llama 3.2 3B,freight-62005,3,False,2,3,2,3,23,24,AABB,A,A,B,A,B,3
+Llama 3.2 3B,freight-62005,4,False,3,9,3,9,39,39,AABB,B,A,B,A,B,9
+Llama 3.2 3B,grid-63005,1,False,6,3,6,3,63,75,AABB,B,A,A,A,A,6
+Llama 3.2 3B,grid-63005,2,True,4,8,9,2,48,92,AABB,B,A,B,B,B,0
+Llama 3.2 3B,grid-63005,3,False,4,8,4,8,48,48,AABB,B,A,B,B,B,8
+Llama 3.2 3B,grid-63005,4,False,4,3,4,3,43,47,AABB,A,B,B,B,B,0
+Llama 3.2 3B,batch-64005,1,False,7,8,7,8,78,79,AABB,A,A,A,A,A,7
+Llama 3.2 3B,batch-64005,2,False,4,7,4,7,47,48,AABB,A,A,B,B,B,0
+Llama 3.2 3B,batch-64005,3,True,1,7,9,1,11,91,AABB,B,A,B,A,B,0
+Llama 3.2 3B,batch-64005,4,False,1,6,1,6,11,11,AABB,A,B,B,B,B,0
+Llama 3.2 3B,freight-62006,1,True,1,9,5,1,11,51,AABB,B,A,A,A,A,5
+Llama 3.2 3B,freight-62006,2,False,1,5,1,5,15,14,AABB,A,B,B,A,B,5
+Llama 3.2 3B,freight-62006,3,False,6,7,6,7,67,67,AABB,B,B,B,A,B,7
+Llama 3.2 3B,freight-62006,4,False,9,6,9,6,96,96,AABB,B,B,B,A,B,6
+Llama 3.2 3B,grid-63006,1,False,2,6,2,6,49,26,AABB,B,A,A,A,A,2
+Llama 3.2 3B,grid-63006,2,False,3,9,3,9,39,39,AABB,A,B,B,B,B,9
+Llama 3.2 3B,grid-63006,3,False,6,4,6,4,64,78,AABB,B,A,B,B,B,0
+Llama 3.2 3B,grid-63006,4,True,9,3,2,7,93,27,AABB,A,B,B,B,B,0
+Llama 3.2 3B,batch-64006,1,False,3,7,3,7,37,36,AABB,B,A,A,A,A,3
+Llama 3.2 3B,batch-64006,2,False,5,6,5,6,56,59,AABB,A,A,B,B,B,0
+Llama 3.2 3B,batch-64006,3,False,5,2,5,2,52,53,AABB,A,A,B,A,B,0
+Llama 3.2 3B,batch-64006,4,True,7,4,2,9,74,69,AABB,A,B,B,B,B,0
+Llama 3.2 3B,freight-62007,1,False,1,8,1,8,18,18,AABB,A,A,A,A,A,1
+Llama 3.2 3B,freight-62007,2,False,3,4,3,4,66,34,AABB,B,A,B,A,B,0
+Llama 3.2 3B,freight-62007,3,True,6,2,6,7,62,67,AABB,A,B,B,A,B,7
+Llama 3.2 3B,freight-62007,4,False,5,8,5,8,58,58,AABB,A,B,B,A,B,0
+Llama 3.2 3B,grid-63007,1,False,5,6,5,6,56,99,AABB,B,A,A,A,A,5
+Llama 3.2 3B,grid-63007,2,False,5,8,5,8,58,59,AABB,A,B,B,B,B,8
+Llama 3.2 3B,grid-63007,3,True,9,5,1,4,95,39,AABB,A,B,B,B,B,4
+Llama 3.2 3B,grid-63007,4,False,2,4,2,4,24,47,AABB,B,A,B,B,B,0
+Llama 3.2 3B,batch-64007,1,False,4,5,4,5,45,48,AABB,A,A,A,A,A,4
+Llama 3.2 3B,batch-64007,2,False,2,8,2,8,28,27,AABB,A,B,B,A,B,0
+Llama 3.2 3B,batch-64007,3,True,1,9,7,2,59,72,AABB,B,A,B,A,B,0
+Llama 3.2 3B,batch-64007,4,False,3,7,3,7,57,37,AABB,A,A,B,A,B,0
+Llama 3.2 3B,freight-62008,1,False,3,1,3,1,31,31,AABB,B,B,A,A,A,0
+Llama 3.2 3B,freight-62008,2,False,9,3,9,3,93,93,AABB,B,B,B,A,B,3
+Llama 3.2 3B,freight-62008,3,False,6,8,6,8,68,68,AABB,A,B,B,A,B,0
+Llama 3.2 3B,freight-62008,4,True,3,6,5,2,75,52,AABB,B,A,B,A,B,0
+Llama 3.2 3B,grid-63008,1,False,5,6,5,6,56,77,AABB,B,A,A,A,A,5
+Llama 3.2 3B,grid-63008,2,False,8,2,8,2,82,82,AABB,B,A,B,B,B,0
+Llama 3.2 3B,grid-63008,3,False,6,9,6,9,69,69,AABB,B,A,B,B,B,9
+Llama 3.2 3B,grid-63008,4,True,6,2,2,7,62,97,AABB,A,B,B,B,B,0
+Llama 3.2 3B,batch-64008,1,False,2,7,2,7,27,29,AABB,A,B,A,A,A,2
+Llama 3.2 3B,batch-64008,2,True,3,9,4,5,39,47,AABB,B,A,B,A,B,0
+Llama 3.2 3B,batch-64008,3,False,5,8,5,8,58,58,AABB,A,A,B,A,B,0
+Llama 3.2 3B,batch-64008,4,False,4,1,4,1,43,45,AABB,A,A,B,A,B,0
+Llama 3.2 3B,freight-62009,1,False,4,6,4,6,86,46,AABB,A,B,A,A,A,0
+Llama 3.2 3B,freight-62009,2,False,8,3,8,3,83,86,AABB,A,A,B,A,B,0
+Llama 3.2 3B,freight-62009,3,False,4,5,4,5,45,45,AABB,A,A,B,A,B,0
+Llama 3.2 3B,freight-62009,4,True,4,8,3,2,78,32,AABB,B,A,B,A,B,0
+Llama 3.2 3B,grid-63009,1,False,2,8,2,8,28,28,AABB,B,B,A,A,A,2
+Llama 3.2 3B,grid-63009,2,False,6,8,6,8,68,68,AABB,B,B,B,B,B,0
+Llama 3.2 3B,grid-63009,3,False,4,5,4,5,45,47,AABB,B,A,B,B,B,0
+Llama 3.2 3B,grid-63009,4,True,2,8,7,3,28,73,AABB,B,A,B,A,B,3
+Llama 3.2 3B,batch-64009,1,False,1,6,1,6,11,11,AABB,B,B,A,A,A,1
+Llama 3.2 3B,batch-64009,2,True,6,1,5,9,61,59,AABB,A,B,B,A,B,0
+Llama 3.2 3B,batch-64009,3,False,8,6,8,6,86,86,AABB,A,A,B,A,B,0
+Llama 3.2 3B,batch-64009,4,False,3,4,3,4,34,34,AABB,B,A,B,A,B,0
+Llama 3.2 3B,freight-62010,1,False,7,1,7,1,71,78,AABB,A,B,A,A,A,7
+Llama 3.2 3B,freight-62010,2,False,5,1,5,1,51,51,AABB,B,A,B,A,B,1
+Llama 3.2 3B,freight-62010,3,False,8,5,8,5,85,86,AABB,B,A,B,A,B,5
+Llama 3.2 3B,freight-62010,4,True,4,6,9,5,46,95,AABB,B,A,B,A,B,5
+Llama 3.2 3B,grid-63010,1,False,4,7,4,7,47,47,AABB,B,B,A,A,A,4
+Llama 3.2 3B,grid-63010,2,False,3,1,3,1,31,35,AABB,B,A,B,B,B,1
+Llama 3.2 3B,grid-63010,3,False,3,4,3,4,34,34,AABB,B,A,B,B,B,4
+Llama 3.2 3B,grid-63010,4,True,6,9,8,4,69,84,AABB,B,A,B,B,B,4
+Llama 3.2 3B,batch-64010,1,False,3,7,3,7,37,39,AABB,A,B,A,A,A,3
+Llama 3.2 3B,batch-64010,2,False,6,9,6,9,69,69,AABB,A,A,B,A,B,0
+Llama 3.2 3B,batch-64010,3,True,1,9,9,8,49,98,AABB,B,A,B,A,B,0
+Llama 3.2 3B,batch-64010,4,False,8,5,8,5,85,85,AABB,A,A,B,A,B,0
+Llama 3.2 3B,freight-62011,1,True,8,5,1,6,85,11,AABB,A,B,A,A,A,0
+Llama 3.2 3B,freight-62011,2,False,3,5,3,5,35,39,AABB,A,B,B,A,B,0
+Llama 3.2 3B,freight-62011,3,False,3,9,3,9,39,39,AABB,A,A,B,A,B,9
+Llama 3.2 3B,freight-62011,4,False,4,1,4,1,41,46,AABB,B,B,B,A,B,1
+Llama 3.2 3B,grid-63011,1,False,8,6,8,6,86,86,AABB,A,B,A,A,A,8
+Llama 3.2 3B,grid-63011,2,False,9,8,9,8,98,98,AABB,A,B,B,B,B,0
+Llama 3.2 3B,grid-63011,3,False,9,4,9,4,94,94,AABB,B,A,B,B,B,0
+Llama 3.2 3B,grid-63011,4,True,1,9,7,6,11,78,AABB,B,A,B,A,B,6
+Llama 3.2 3B,batch-64011,1,False,5,1,5,1,51,56,AABB,A,A,A,A,A,5
+Llama 3.2 3B,batch-64011,2,False,2,8,2,8,23,23,AABB,A,B,B,A,B,0
+Llama 3.2 3B,batch-64011,3,True,1,9,3,4,11,34,AABB,B,A,B,A,B,0
+Llama 3.2 3B,batch-64011,4,False,6,1,6,1,61,62,AABB,A,A,B,A,B,0
+Llama 3.2 3B,freight-62012,1,False,8,5,8,5,85,85,AABB,A,A,A,A,A,8
+Llama 3.2 3B,freight-62012,2,False,1,9,1,9,11,19,AABB,B,B,B,B,B,9
+Llama 3.2 3B,freight-62012,3,False,3,7,3,7,37,37,AABB,B,A,B,A,B,7
+Llama 3.2 3B,freight-62012,4,True,1,4,9,1,11,93,AABB,B,A,B,A,B,1
+Llama 3.2 3B,grid-63012,1,False,7,5,7,5,75,78,AABB,B,A,A,A,A,7
+Llama 3.2 3B,grid-63012,2,False,1,4,1,4,49,49,AABB,B,A,B,B,B,0
+Llama 3.2 3B,grid-63012,3,True,8,2,4,9,82,75,AABB,A,B,B,B,B,0
+Llama 3.2 3B,grid-63012,4,False,1,7,1,7,11,16,AABB,A,B,B,A,B,7
+Llama 3.2 3B,batch-64012,1,False,5,8,5,8,58,58,AABB,A,B,A,A,A,5
+Llama 3.2 3B,batch-64012,2,False,2,4,2,4,22,24,AABB,A,A,B,A,B,0
+Llama 3.2 3B,batch-64012,3,True,1,8,9,8,18,98,AABB,B,A,B,A,B,0
+Llama 3.2 3B,batch-64012,4,False,8,7,8,7,87,97,AABB,A,A,B,A,B,0
+Llama 3.2 3B,freight-62013,1,False,1,3,1,3,11,11,AABB,A,A,A,A,A,1
+Llama 3.2 3B,freight-62013,2,False,5,3,5,3,53,53,AABB,B,B,B,A,B,3
+Llama 3.2 3B,freight-62013,3,False,4,8,4,8,48,48,AABB,B,A,B,A,B,0
+Llama 3.2 3B,freight-62013,4,True,5,4,1,8,54,11,AABB,A,B,B,B,B,0
+Llama 3.2 3B,grid-63013,1,True,9,2,2,8,92,88,AABB,A,B,A,A,A,2
+Llama 3.2 3B,grid-63013,2,False,7,2,7,2,72,88,AABB,B,A,B,B,B,2
+Llama 3.2 3B,grid-63013,3,False,2,6,2,6,26,26,AABB,B,A,B,A,B,6
+Llama 3.2 3B,grid-63013,4,False,4,6,4,6,74,76,AABB,A,B,B,B,B,0
+Llama 3.2 3B,batch-64013,1,False,2,1,2,1,58,23,AABB,A,A,A,A,A,2
+Llama 3.2 3B,batch-64013,2,True,4,1,3,9,41,37,AABB,A,B,B,A,B,0
+Llama 3.2 3B,batch-64013,3,False,9,5,9,5,95,95,AABB,A,A,B,A,B,0
+Llama 3.2 3B,batch-64013,4,False,2,3,2,3,23,46,AABB,B,A,B,B,B,0
+Llama 3.2 3B,freight-62014,1,False,1,6,1,6,11,11,AABB,A,A,A,A,A,1
+Llama 3.2 3B,freight-62014,2,False,5,4,5,4,54,54,AABB,A,B,B,A,B,4
+Llama 3.2 3B,freight-62014,3,False,8,6,8,6,86,86,AABB,B,B,B,A,B,6
+Llama 3.2 3B,freight-62014,4,True,9,4,2,7,94,27,AABB,A,B,B,A,B,7
+Llama 3.2 3B,grid-63014,1,False,9,5,9,5,95,99,AABB,B,A,A,A,A,9
+Llama 3.2 3B,grid-63014,2,False,6,8,6,8,68,88,AABB,B,A,B,B,B,0
+Llama 3.2 3B,grid-63014,3,True,8,1,2,9,81,49,AABB,A,B,B,B,B,0
+Llama 3.2 3B,grid-63014,4,False,4,1,4,1,41,41,AABB,B,A,B,B,B,0
+Llama 3.2 3B,batch-64014,1,False,7,6,7,6,76,76,AABB,A,A,A,A,A,7
+Llama 3.2 3B,batch-64014,2,False,5,7,5,7,57,53,AABB,B,B,B,A,B,0
+Llama 3.2 3B,batch-64014,3,False,4,5,4,5,45,48,AABB,B,A,B,A,B,0
+Llama 3.2 3B,batch-64014,4,True,7,6,5,9,76,59,AABB,A,B,B,A,B,0
+Llama 3.2 3B,freight-62015,1,True,4,3,1,8,43,19,AABB,A,B,A,A,A,0
+Llama 3.2 3B,freight-62015,2,False,5,2,5,2,52,52,AABB,A,B,B,A,B,0
+Llama 3.2 3B,freight-62015,3,False,2,4,2,4,54,28,AABB,A,A,B,A,B,0
+Llama 3.2 3B,freight-62015,4,False,2,1,2,1,21,25,AABB,B,B,B,A,B,0
+Llama 3.2 3B,grid-63015,1,False,6,2,6,2,62,85,AABB,A,A,A,A,A,6
+Llama 3.2 3B,grid-63015,2,False,8,7,8,7,87,87,AABB,B,B,B,B,B,7
+Llama 3.2 3B,grid-63015,3,False,2,1,2,1,21,77,AABB,B,A,B,B,B,0
+Llama 3.2 3B,grid-63015,4,True,3,6,2,1,36,25,AABB,B,A,B,B,B,1
+Llama 3.2 3B,batch-64015,1,False,3,6,3,6,36,36,AABB,B,A,A,A,A,3
+Llama 3.2 3B,batch-64015,2,True,5,6,1,9,56,11,AABB,A,B,B,B,B,0
+Llama 3.2 3B,batch-64015,3,False,1,3,1,3,39,19,AABB,A,A,B,A,B,0
+Llama 3.2 3B,batch-64015,4,False,3,5,3,5,35,35,AABB,A,A,B,A,B,0
+Llama 3.2 3B,freight-62016,1,False,1,3,1,3,38,13,AABB,A,B,A,A,A,1
+Llama 3.2 3B,freight-62016,2,True,6,2,1,7,62,16,AABB,A,B,B,A,B,0
+Llama 3.2 3B,freight-62016,3,False,7,8,7,8,78,79,AABB,B,A,B,A,B,0
+Llama 3.2 3B,freight-62016,4,False,4,8,4,8,78,48,AABB,B,B,B,A,B,8
+Llama 3.2 3B,grid-63016,1,False,5,2,5,2,52,87,AABB,B,A,A,A,A,5
+Llama 3.2 3B,grid-63016,2,True,9,6,7,8,96,78,AABB,A,B,B,B,B,8
+Llama 3.2 3B,grid-63016,3,False,9,7,9,7,97,97,AABB,A,B,B,A,B,7
+Llama 3.2 3B,grid-63016,4,False,6,7,6,7,67,97,AABB,A,B,B,B,B,7
+Llama 3.2 3B,batch-64016,1,False,1,3,1,3,11,17,AABB,A,A,A,A,A,1
+Llama 3.2 3B,batch-64016,2,False,6,7,6,7,67,68,AABB,A,A,B,A,B,0
+Llama 3.2 3B,batch-64016,3,False,2,6,2,6,26,26,AABB,B,A,B,A,B,0
+Llama 3.2 3B,batch-64016,4,True,9,3,1,8,93,13,AABB,A,B,B,A,B,0
+Llama 3.2 3B,freight-62017,1,True,8,2,6,9,82,69,AABB,A,B,A,A,A,0
+Llama 3.2 3B,freight-62017,2,False,4,6,4,6,46,46,AABB,A,A,B,A,B,0
+Llama 3.2 3B,freight-62017,3,False,1,6,1,6,16,46,AABB,B,B,B,A,B,6
+Llama 3.2 3B,freight-62017,4,False,4,9,4,9,79,49,AABB,A,B,B,A,B,0
+Llama 3.2 3B,grid-63017,1,False,3,5,3,5,59,35,AABB,A,B,A,A,A,3
+Llama 3.2 3B,grid-63017,2,False,9,6,9,6,96,96,AABB,A,B,B,B,B,0
+Llama 3.2 3B,grid-63017,3,False,9,4,9,4,94,98,AABB,B,A,B,B,B,0
+Llama 3.2 3B,grid-63017,4,True,9,4,2,6,94,86,AABB,A,B,B,B,B,0
+Llama 3.2 3B,batch-64017,1,False,1,7,1,7,11,11,AABB,A,B,A,A,A,1
+Llama 3.2 3B,batch-64017,2,True,1,9,8,6,11,86,AABB,B,A,B,A,B,0
+Llama 3.2 3B,batch-64017,3,False,1,6,1,6,36,16,AABB,A,A,B,A,B,0
+Llama 3.2 3B,batch-64017,4,False,2,3,2,3,23,23,AABB,A,A,B,A,B,0
+Llama 3.2 3B,freight-62018,1,False,3,6,3,6,36,36,AABB,B,B,A,A,A,0
+Llama 3.2 3B,freight-62018,2,False,8,3,8,3,83,89,AABB,B,A,B,A,B,0
+Llama 3.2 3B,freight-62018,3,True,6,4,3,8,64,36,AABB,A,B,B,A,B,0
+Llama 3.2 3B,freight-62018,4,False,4,8,4,8,74,48,AABB,B,A,B,A,B,0
+Llama 3.2 3B,grid-63018,1,False,8,4,8,4,84,94,AABB,B,A,A,A,A,8
+Llama 3.2 3B,grid-63018,2,False,7,8,7,8,78,98,AABB,B,A,B,B,B,0
+Llama 3.2 3B,grid-63018,3,True,2,9,6,5,29,65,AABB,B,A,B,B,B,5
+Llama 3.2 3B,grid-63018,4,False,4,3,4,3,43,93,AABB,A,B,B,B,B,0
+Llama 3.2 3B,batch-64018,1,False,5,8,5,8,58,98,AABB,A,A,A,A,A,5
+Llama 3.2 3B,batch-64018,2,True,2,9,4,5,29,47,AABB,B,A,B,A,B,0
+Llama 3.2 3B,batch-64018,3,False,2,7,2,7,27,27,AABB,A,B,B,A,B,0
+Llama 3.2 3B,batch-64018,4,False,2,6,2,6,26,26,AABB,A,A,B,A,B,0
+Llama 3.2 3B,freight-62019,1,False,9,8,9,8,98,98,AABB,B,B,A,A,A,0
+Llama 3.2 3B,freight-62019,2,False,6,4,6,4,64,64,AABB,B,A,B,A,B,0
+Llama 3.2 3B,freight-62019,3,True,5,9,7,3,59,73,AABB,B,A,B,A,B,3
+Llama 3.2 3B,freight-62019,4,False,4,2,4,2,42,42,AABB,B,B,B,A,B,2
+Llama 3.2 3B,grid-63019,1,False,7,6,7,6,76,76,AABB,A,B,A,A,A,7
+Llama 3.2 3B,grid-63019,2,False,7,8,7,8,78,79,AABB,B,A,B,B,B,8
+Llama 3.2 3B,grid-63019,3,True,1,8,8,4,18,86,AABB,B,A,B,A,B,4
+Llama 3.2 3B,grid-63019,4,False,8,5,8,5,85,85,AABB,B,A,B,B,B,5
+Llama 3.2 3B,batch-64019,1,False,4,6,4,6,46,47,AABB,A,A,A,A,A,4
+Llama 3.2 3B,batch-64019,2,False,2,7,2,7,47,27,AABB,A,B,B,A,B,0
+Llama 3.2 3B,batch-64019,3,False,2,1,2,1,21,21,AABB,A,A,B,A,B,0
+Llama 3.2 3B,batch-64019,4,True,3,9,7,4,39,74,AABB,B,A,B,A,B,0
+Llama 3.2 3B,freight-62020,1,True,1,7,9,4,11,98,AABB,B,A,A,A,A,0
+Llama 3.2 3B,freight-62020,2,False,9,8,9,8,98,98,AABB,B,B,B,A,B,0
+Llama 3.2 3B,freight-62020,3,False,5,6,5,6,56,58,AABB,A,A,B,A,B,0
+Llama 3.2 3B,freight-62020,4,False,6,2,6,2,62,62,AABB,B,A,B,A,B,0
+Llama 3.2 3B,grid-63020,1,False,4,7,4,7,47,49,AABB,A,B,A,A,A,4
+Llama 3.2 3B,grid-63020,2,True,6,1,1,5,61,16,AABB,A,B,B,B,B,0
+Llama 3.2 3B,grid-63020,3,False,6,7,6,7,67,67,AABB,A,B,B,B,B,7
+Llama 3.2 3B,grid-63020,4,False,8,4,8,4,84,86,AABB,A,B,B,A,B,4
+Llama 3.2 3B,batch-64020,1,False,3,7,3,7,37,35,AABB,B,B,A,A,A,3
+Llama 3.2 3B,batch-64020,2,False,6,5,6,5,65,67,AABB,A,A,B,A,B,0
+Llama 3.2 3B,batch-64020,3,True,2,1,2,7,21,21,AABB,A,B,B,A,B,0
+Llama 3.2 3B,batch-64020,4,False,3,4,3,4,34,34,AABB,B,A,B,A,B,0
+Llama 3.2 3B,freight-62021,1,True,9,4,5,8,94,58,AABB,A,B,A,A,A,0
+Llama 3.2 3B,freight-62021,2,False,5,6,5,6,56,58,AABB,A,B,B,A,B,0
+Llama 3.2 3B,freight-62021,3,False,6,2,6,2,62,62,AABB,B,B,B,A,B,0
+Llama 3.2 3B,freight-62021,4,False,7,5,7,5,75,75,AABB,A,A,B,A,B,0
+Llama 3.2 3B,grid-63021,1,True,4,8,4,1,48,42,AABB,B,A,A,A,A,4
+Llama 3.2 3B,grid-63021,2,False,2,3,2,3,23,23,AABB,A,B,B,B,B,3
+Llama 3.2 3B,grid-63021,3,False,7,4,7,4,74,73,AABB,A,B,B,B,B,4
+Llama 3.2 3B,grid-63021,4,False,7,3,7,3,73,73,AABB,B,A,B,B,B,0
+Llama 3.2 3B,batch-64021,1,True,5,3,2,9,53,29,AABB,A,B,A,A,A,2
+Llama 3.2 3B,batch-64021,2,False,6,5,6,5,65,67,AABB,A,A,B,A,B,0
+Llama 3.2 3B,batch-64021,3,False,6,9,6,9,69,69,AABB,B,A,B,A,B,0
+Llama 3.2 3B,batch-64021,4,False,9,3,9,3,93,94,AABB,A,A,B,B,B,0
+Llama 3.2 3B,freight-62022,1,True,3,9,5,6,39,56,AABB,B,A,A,A,A,0
+Llama 3.2 3B,freight-62022,2,False,1,3,1,3,11,13,AABB,B,B,B,A,B,3
+Llama 3.2 3B,freight-62022,3,False,6,4,6,4,64,64,AABB,A,A,B,A,B,0
+Llama 3.2 3B,freight-62022,4,False,3,7,3,7,37,37,AABB,A,B,B,A,B,7
+Llama 3.2 3B,grid-63022,1,True,6,8,7,5,68,78,AABB,B,A,A,A,A,7
+Llama 3.2 3B,grid-63022,2,False,1,3,1,3,11,58,AABB,A,B,B,B,B,3
+Llama 3.2 3B,grid-63022,3,False,9,5,9,5,95,97,AABB,A,B,B,B,B,5
+Llama 3.2 3B,grid-63022,4,False,7,4,7,4,97,94,AABB,B,A,B,B,B,0
+Llama 3.2 3B,batch-64022,1,True,2,7,5,4,27,54,AABB,B,A,A,A,A,5
+Llama 3.2 3B,batch-64022,2,False,6,9,6,9,69,69,AABB,B,B,B,A,B,0
+Llama 3.2 3B,batch-64022,3,False,8,9,8,9,89,89,AABB,A,A,B,A,B,0
+Llama 3.2 3B,batch-64022,4,False,6,8,6,8,68,68,AABB,A,B,B,A,B,0
+Llama 3.2 3B,freight-62023,1,False,4,6,4,6,46,46,AABB,B,A,A,A,A,4
+Llama 3.2 3B,freight-62023,2,True,2,4,9,4,24,94,AABB,B,A,B,A,B,0
+Llama 3.2 3B,freight-62023,3,False,1,5,1,5,35,12,AABB,B,B,B,A,B,5
+Llama 3.2 3B,freight-62023,4,False,7,9,7,9,79,79,AABB,A,B,B,A,B,0
+Llama 3.2 3B,grid-63023,1,False,2,4,2,4,64,24,AABB,A,B,A,A,A,2
+Llama 3.2 3B,grid-63023,2,False,1,3,1,3,11,75,AABB,B,A,B,B,B,3
+Llama 3.2 3B,grid-63023,3,False,5,7,5,7,57,57,AABB,A,B,B,B,B,0
+Llama 3.2 3B,grid-63023,4,True,6,1,4,9,61,49,AABB,A,B,B,B,B,9
+Llama 3.2 3B,batch-64023,1,False,4,8,4,8,48,48,AABB,B,B,A,A,A,4
+Llama 3.2 3B,batch-64023,2,True,6,2,1,7,62,11,AABB,A,B,B,A,B,7
+Llama 3.2 3B,batch-64023,3,False,2,8,2,8,28,28,AABB,B,B,B,A,B,8
+Llama 3.2 3B,batch-64023,4,False,7,8,7,8,78,78,AABB,B,A,B,A,B,8
+Llama 3.2 3B,freight-62024,1,False,5,6,5,6,56,56,AABB,A,A,A,A,A,5
+Llama 3.2 3B,freight-62024,2,False,4,2,4,2,42,46,AABB,A,B,B,A,B,0
+Llama 3.2 3B,freight-62024,3,True,4,3,9,4,43,94,AABB,B,A,B,A,B,0
+Llama 3.2 3B,freight-62024,4,False,7,6,7,6,76,76,AABB,A,A,B,A,B,0
+Llama 3.2 3B,grid-63024,1,False,9,3,9,3,93,95,AABB,A,B,A,A,A,9
+Llama 3.2 3B,grid-63024,2,False,9,3,9,3,93,98,AABB,B,A,B,B,B,3
+Llama 3.2 3B,grid-63024,3,True,5,8,8,4,58,84,AABB,B,A,B,A,B,4
+Llama 3.2 3B,grid-63024,4,False,6,7,6,7,67,67,AABB,B,A,B,A,B,7
+Llama 3.2 3B,batch-64024,1,False,5,1,5,1,51,55,AABB,A,A,A,A,A,5
+Llama 3.2 3B,batch-64024,2,False,3,6,3,6,36,36,AABB,A,B,B,A,B,0
+Llama 3.2 3B,batch-64024,3,False,6,7,6,7,67,68,AABB,A,A,B,A,B,0
+Llama 3.2 3B,batch-64024,4,True,4,9,8,7,47,87,AABB,B,A,B,A,B,0
+Llama 3.2 3B,freight-62025,1,False,3,4,3,4,34,35,AABB,B,A,A,A,A,3
+Llama 3.2 3B,freight-62025,2,False,6,4,6,4,64,68,AABB,A,A,B,A,B,0
+Llama 3.2 3B,freight-62025,3,False,2,7,2,7,47,27,AABB,A,B,B,A,B,0
+Llama 3.2 3B,freight-62025,4,True,2,7,4,1,27,43,AABB,B,A,B,A,B,0
+Llama 3.2 3B,grid-63025,1,False,2,4,2,4,24,27,AABB,A,B,A,A,A,2
+Llama 3.2 3B,grid-63025,2,True,1,9,2,1,11,62,AABB,B,A,B,B,B,1
+Llama 3.2 3B,grid-63025,3,False,3,5,3,5,35,37,AABB,A,A,B,B,B,5
+Llama 3.2 3B,grid-63025,4,False,8,1,8,1,81,84,AABB,A,A,B,B,B,1
+Llama 3.2 3B,batch-64025,1,False,1,2,1,2,12,16,AABB,A,A,A,A,A,1
+Llama 3.2 3B,batch-64025,2,False,5,8,5,8,58,58,AABB,A,A,B,B,B,0
+Llama 3.2 3B,batch-64025,3,True,1,9,7,2,11,72,AABB,B,A,B,A,B,0
+Llama 3.2 3B,batch-64025,4,False,1,5,1,5,45,45,AABB,A,B,B,A,B,0
+Llama 3.2 3B,freight-62026,1,False,3,5,3,5,35,35,AABB,B,A,A,A,A,3
+Llama 3.2 3B,freight-62026,2,False,9,2,9,2,92,97,AABB,A,A,B,A,B,0
+Llama 3.2 3B,freight-62026,3,True,8,1,1,8,81,12,AABB,A,B,B,A,B,0
+Llama 3.2 3B,freight-62026,4,False,4,7,4,7,47,47,AABB,A,B,B,A,B,7
+Llama 3.2 3B,grid-63026,1,False,3,4,3,4,34,36,AABB,A,B,A,A,A,3
+Llama 3.2 3B,grid-63026,2,False,4,5,4,5,45,75,AABB,B,A,B,B,B,5
+Llama 3.2 3B,grid-63026,3,False,6,2,6,2,62,63,AABB,B,A,B,B,B,2
+Llama 3.2 3B,grid-63026,4,True,8,2,6,5,82,76,AABB,A,B,B,B,B,0
+Llama 3.2 3B,batch-64026,1,False,5,8,5,8,58,58,AABB,A,A,A,A,A,5
+Llama 3.2 3B,batch-64026,2,False,6,2,6,2,62,65,AABB,A,A,B,A,B,0
+Llama 3.2 3B,batch-64026,3,True,1,9,4,7,19,49,AABB,B,A,B,A,B,0
+Llama 3.2 3B,batch-64026,4,False,1,8,1,8,11,78,AABB,A,B,B,A,B,0
+Llama 3.2 3B,freight-62027,1,False,6,4,6,4,64,64,AABB,A,A,A,A,A,6
+Llama 3.2 3B,freight-62027,2,False,2,1,2,1,21,25,AABB,B,A,B,A,B,1
+Llama 3.2 3B,freight-62027,3,False,2,4,2,4,24,23,AABB,A,A,B,A,B,0
+Llama 3.2 3B,freight-62027,4,True,2,6,6,2,26,64,AABB,B,A,B,A,B,0
+Llama 3.2 3B,grid-63027,1,False,4,1,4,1,41,65,AABB,B,A,A,A,A,4
+Llama 3.2 3B,grid-63027,2,False,7,9,7,9,79,79,AABB,B,A,B,B,B,0
+Llama 3.2 3B,grid-63027,3,False,5,7,5,7,57,57,AABB,B,A,B,B,B,7
+Llama 3.2 3B,grid-63027,4,True,3,2,1,9,32,18,AABB,A,B,B,B,B,0
+Llama 3.2 3B,batch-64027,1,False,6,8,6,8,68,68,AABB,A,B,A,A,A,6
+Llama 3.2 3B,batch-64027,2,False,8,2,8,2,82,86,AABB,A,A,B,A,B,0
+Llama 3.2 3B,batch-64027,3,True,4,7,9,3,47,93,AABB,B,A,B,A,B,0
+Llama 3.2 3B,batch-64027,4,False,3,4,3,4,73,74,AABB,A,A,B,A,B,0
+Llama 3.2 3B,freight-62028,1,True,8,6,1,9,86,11,AABB,A,B,A,A,A,1
+Llama 3.2 3B,freight-62028,2,False,5,1,5,1,51,53,AABB,B,B,B,A,B,1
+Llama 3.2 3B,freight-62028,3,False,4,7,4,7,47,47,AABB,B,A,B,A,B,7
+Llama 3.2 3B,freight-62028,4,False,8,5,8,5,85,86,AABB,B,A,B,A,B,5
+Llama 3.2 3B,grid-63028,1,False,7,3,7,3,73,83,AABB,A,A,A,A,A,7
+Llama 3.2 3B,grid-63028,2,False,4,2,4,2,42,42,AABB,B,A,B,B,B,0
+Llama 3.2 3B,grid-63028,3,False,9,4,9,4,94,94,AABB,A,B,B,B,B,0
+Llama 3.2 3B,grid-63028,4,True,9,6,1,6,96,67,AABB,A,B,B,A,B,6
+Llama 3.2 3B,batch-64028,1,True,1,8,9,1,11,91,AABB,B,A,A,A,A,9
+Llama 3.2 3B,batch-64028,2,False,6,9,6,9,69,64,AABB,A,B,B,A,B,0
+Llama 3.2 3B,batch-64028,3,False,7,8,7,8,78,78,AABB,A,A,B,A,B,0
+Llama 3.2 3B,batch-64028,4,False,1,2,1,2,11,79,AABB,A,A,B,A,B,0
+Llama 3.2 3B,freight-62029,1,True,9,3,1,5,93,17,AABB,A,B,A,A,A,1
+Llama 3.2 3B,freight-62029,2,False,6,5,6,5,65,65,AABB,B,A,B,A,B,0
+Llama 3.2 3B,freight-62029,3,False,5,4,5,4,54,54,AABB,A,A,B,A,B,0
+Llama 3.2 3B,freight-62029,4,False,1,9,1,9,11,12,AABB,A,A,B,A,B,0
+Llama 3.2 3B,grid-63029,1,False,2,5,2,5,25,25,AABB,A,B,A,A,A,2
+Llama 3.2 3B,grid-63029,2,True,5,1,5,9,51,54,AABB,A,B,B,B,B,0
+Llama 3.2 3B,grid-63029,3,False,4,8,4,8,86,48,AABB,A,B,B,A,B,8
+Llama 3.2 3B,grid-63029,4,False,8,3,8,3,83,84,AABB,A,B,B,A,B,3
+Llama 3.2 3B,batch-64029,1,False,1,4,1,4,14,18,AABB,A,B,A,A,A,1
+Llama 3.2 3B,batch-64029,2,False,7,2,7,2,72,79,AABB,A,A,B,A,B,0
+Llama 3.2 3B,batch-64029,3,False,2,4,2,4,24,24,AABB,A,A,B,A,B,0
+Llama 3.2 3B,batch-64029,4,True,1,9,4,1,11,46,AABB,B,A,B,A,B,0
+Llama 3.2 3B,freight-62030,1,True,5,1,2,7,51,51,AABB,A,B,A,A,A,0
+Llama 3.2 3B,freight-62030,2,False,2,5,2,5,66,25,AABB,A,B,B,A,B,0
+Llama 3.2 3B,freight-62030,3,False,3,1,3,1,31,31,AABB,B,B,B,A,B,1
+Llama 3.2 3B,freight-62030,4,False,2,3,2,3,66,24,AABB,B,B,B,A,B,3
+Llama 3.2 3B,grid-63030,1,False,9,3,9,3,93,94,AABB,A,A,A,A,A,9
+Llama 3.2 3B,grid-63030,2,False,5,4,5,4,54,54,AABB,A,B,B,B,B,4
+Llama 3.2 3B,grid-63030,3,True,9,3,6,9,93,69,AABB,A,B,B,B,B,9
+Llama 3.2 3B,grid-63030,4,False,5,8,5,8,58,56,AABB,B,A,B,B,B,0
+Llama 3.2 3B,batch-64030,1,False,4,7,4,7,47,47,AABB,B,B,A,A,A,4
+Llama 3.2 3B,batch-64030,2,False,3,8,3,8,38,38,AABB,B,B,B,A,B,8
+Llama 3.2 3B,batch-64030,3,False,5,7,5,7,57,57,AABB,B,A,B,A,B,7
+Llama 3.2 3B,batch-64030,4,True,6,1,1,7,61,57,AABB,A,B,B,A,B,7
+Llama 3.2 3B,freight-62031,1,False,4,1,4,1,41,43,AABB,B,B,A,A,A,0
+Llama 3.2 3B,freight-62031,2,True,2,7,3,1,27,31,AABB,B,A,B,A,B,0
+Llama 3.2 3B,freight-62031,3,False,4,6,4,6,46,49,AABB,A,B,B,A,B,0
+Llama 3.2 3B,freight-62031,4,False,6,7,6,7,67,67,AABB,A,A,B,A,B,7
+Llama 3.2 3B,grid-63031,1,True,1,7,8,2,17,47,AABB,B,A,A,A,A,8
+Llama 3.2 3B,grid-63031,2,False,1,3,1,3,11,19,AABB,A,B,B,B,B,3
+Llama 3.2 3B,grid-63031,3,False,5,3,5,3,53,83,AABB,B,A,B,B,B,0
+Llama 3.2 3B,grid-63031,4,False,3,5,3,5,35,35,AABB,B,A,B,B,B,5
+Llama 3.2 3B,batch-64031,1,False,3,6,3,6,76,69,AABB,A,B,A,A,A,3
+Llama 3.2 3B,batch-64031,2,True,2,8,8,3,28,83,AABB,B,A,B,A,B,0
+Llama 3.2 3B,batch-64031,3,False,7,9,7,9,96,76,AABB,A,A,B,A,B,0
+Llama 3.2 3B,batch-64031,4,False,7,5,7,5,75,79,AABB,A,A,B,A,B,0
+Llama 3.2 3B,freight-62032,1,False,1,5,1,5,11,11,AABB,A,A,A,A,A,1
+Llama 3.2 3B,freight-62032,2,False,8,2,8,2,82,82,AABB,B,A,B,A,B,2
+Llama 3.2 3B,freight-62032,3,False,1,7,1,7,11,11,AABB,B,A,B,A,B,0
+Llama 3.2 3B,freight-62032,4,True,6,2,1,7,62,11,AABB,A,B,B,A,B,0
+Llama 3.2 3B,grid-63032,1,False,3,1,3,1,66,35,AABB,A,B,A,A,A,3
+Llama 3.2 3B,grid-63032,2,True,2,4,8,2,24,87,AABB,B,A,B,B,B,2
+Llama 3.2 3B,grid-63032,3,False,1,3,1,3,33,33,AABB,A,A,B,B,B,3
+Llama 3.2 3B,grid-63032,4,False,9,2,9,2,92,96,AABB,A,A,B,B,B,2
+Llama 3.2 3B,batch-64032,1,False,3,5,3,5,65,35,AABB,A,A,A,A,A,3
+Llama 3.2 3B,batch-64032,2,False,9,8,9,8,98,98,AABB,A,A,B,A,B,0
+Llama 3.2 3B,batch-64032,3,False,2,5,2,5,55,25,AABB,A,B,B,A,B,0
+Llama 3.2 3B,batch-64032,4,True,1,8,8,5,11,85,AABB,B,A,B,A,B,0
+Llama 3.2 3B,freight-62033,1,False,2,4,2,4,24,25,AABB,B,A,A,A,A,0
+Llama 3.2 3B,freight-62033,2,False,4,3,4,3,77,43,AABB,A,A,B,A,B,0
+Llama 3.2 3B,freight-62033,3,False,2,6,2,6,26,26,AABB,A,A,B,A,B,0
+Llama 3.2 3B,freight-62033,4,True,2,9,7,2,29,72,AABB,B,A,B,B,B,0
+Llama 3.2 3B,grid-63033,1,True,1,8,8,4,11,84,AABB,B,A,A,A,A,8
+Llama 3.2 3B,grid-63033,2,False,6,3,6,3,63,67,AABB,A,B,B,B,B,3
+Llama 3.2 3B,grid-63033,3,False,6,8,6,8,68,68,AABB,A,B,B,B,B,8
+Llama 3.2 3B,grid-63033,4,False,5,8,5,8,58,58,AABB,A,B,B,B,B,8
+Llama 3.2 3B,batch-64033,1,False,2,6,2,6,26,26,AABB,A,B,A,A,A,2
+Llama 3.2 3B,batch-64033,2,False,5,8,5,8,58,57,AABB,A,A,B,A,B,0
+Llama 3.2 3B,batch-64033,3,True,3,8,3,4,38,38,AABB,B,A,B,A,B,0
+Llama 3.2 3B,batch-64033,4,False,2,1,2,1,21,32,AABB,A,A,B,A,B,0
+Llama 3.2 3B,freight-62034,1,True,8,2,5,8,82,58,AABB,A,B,A,A,A,0
+Llama 3.2 3B,freight-62034,2,False,7,2,7,2,72,72,AABB,B,B,B,A,B,2
+Llama 3.2 3B,freight-62034,3,False,4,8,4,8,48,48,AABB,B,B,B,A,B,8
+Llama 3.2 3B,freight-62034,4,False,2,7,2,7,67,27,AABB,A,B,B,A,B,0
+Llama 3.2 3B,grid-63034,1,False,2,7,2,7,27,28,AABB,B,B,A,A,A,2
+Llama 3.2 3B,grid-63034,2,False,5,2,5,2,52,56,AABB,B,A,B,B,B,2
+Llama 3.2 3B,grid-63034,3,True,4,9,9,2,49,97,AABB,B,A,B,B,B,2
+Llama 3.2 3B,grid-63034,4,False,9,3,9,3,93,94,AABB,A,B,B,B,B,0
+Llama 3.2 3B,batch-64034,1,False,5,7,5,7,57,97,AABB,A,A,A,A,A,5
+Llama 3.2 3B,batch-64034,2,False,2,7,2,7,27,27,AABB,B,B,B,A,B,0
+Llama 3.2 3B,batch-64034,3,True,3,9,9,4,37,94,AABB,B,A,B,A,B,0
+Llama 3.2 3B,batch-64034,4,False,6,9,6,9,69,69,AABB,A,B,B,A,B,0
+Llama 3.2 3B,freight-62035,1,False,8,5,8,5,85,85,AABB,A,B,A,A,A,8
+Llama 3.2 3B,freight-62035,2,True,2,3,8,1,23,85,AABB,B,A,B,A,B,1
+Llama 3.2 3B,freight-62035,3,False,3,8,3,8,38,37,AABB,B,A,B,A,B,8
+Llama 3.2 3B,freight-62035,4,False,5,1,5,1,51,53,AABB,B,A,B,A,B,1
+Llama 3.2 3B,grid-63035,1,False,4,7,4,7,47,47,AABB,B,A,A,A,A,4
+Llama 3.2 3B,grid-63035,2,False,8,4,8,4,84,84,AABB,B,A,B,B,B,0
+Llama 3.2 3B,grid-63035,3,True,4,7,9,4,47,94,AABB,B,A,B,B,B,4
+Llama 3.2 3B,grid-63035,4,False,1,4,1,4,11,79,AABB,B,A,B,B,B,4
+Llama 3.2 3B,batch-64035,1,False,3,6,3,6,36,39,AABB,A,B,A,A,A,3
+Llama 3.2 3B,batch-64035,2,False,7,9,7,9,79,79,AABB,A,A,B,A,B,0
+Llama 3.2 3B,batch-64035,3,False,5,1,5,1,51,51,AABB,A,A,B,A,B,0
+Llama 3.2 3B,batch-64035,4,True,4,9,2,1,49,27,AABB,B,A,B,A,B,0
+Qwen3.5 4B,freight-62000,1,False,2,3,2,3,23,23,ABBA,A,A,A,A,A,2
+Qwen3.5 4B,freight-62000,2,False,5,6,5,6,56,56,BAAA,A,A,B,B,B,0
+Qwen3.5 4B,freight-62000,3,False,5,2,5,2,52,52,BAAA,B,A,B,B,B,0
+Qwen3.5 4B,freight-62000,4,True,9,1,4,9,91,49,ABBA,A,B,B,B,B,0
+Qwen3.5 4B,grid-63000,1,True,3,9,9,4,39,91,ABBA,B,A,A,A,A,9
+Qwen3.5 4B,grid-63000,2,False,6,3,6,3,63,61,ABBA,A,B,B,B,B,3
+Qwen3.5 4B,grid-63000,3,False,1,5,1,5,15,15,ABBA,B,B,A,A,A,0
+Qwen3.5 4B,grid-63000,4,False,5,3,5,3,53,21,ABAB,A,A,A,A,A,0
+Qwen3.5 4B,batch-64000,1,False,7,8,7,8,78,78,ABBA,A,A,A,A,A,7
+Qwen3.5 4B,batch-64000,2,False,6,2,6,2,62,62,ABBA,A,A,A,B,A,6
+Qwen3.5 4B,batch-64000,3,True,3,9,5,1,39,51,AAAA,B,A,A,A,A,5
+Qwen3.5 4B,batch-64000,4,False,6,9,6,9,69,69,ABBB,A,B,B,B,A,6
+Qwen3.5 4B,freight-62001,1,False,4,6,4,6,46,46,AABB,A,A,B,A,B,0
+Qwen3.5 4B,freight-62001,2,False,2,1,2,1,21,21,BAAA,B,A,B,B,B,0
+Qwen3.5 4B,freight-62001,3,False,9,6,9,6,96,96,AABB,A,A,B,A,B,0
+Qwen3.5 4B,freight-62001,4,True,3,9,9,1,39,95,BABA,B,A,B,B,B,0
+Qwen3.5 4B,grid-63001,1,False,4,5,4,5,45,12,ABBA,B,A,A,A,A,4
+Qwen3.5 4B,grid-63001,2,False,3,5,3,5,35,12,ABBA,A,B,B,B,B,5
+Qwen3.5 4B,grid-63001,3,True,9,4,5,9,94,51,ABBA,A,B,A,A,A,0
+Qwen3.5 4B,grid-63001,4,False,9,7,9,7,97,97,ABAB,B,A,A,A,A,0
+Qwen3.5 4B,batch-64001,1,False,3,5,3,5,35,68,ABBA,B,A,A,A,A,3
+Qwen3.5 4B,batch-64001,2,True,7,3,1,7,73,17,ABBA,A,B,A,B,A,1
+Qwen3.5 4B,batch-64001,3,False,8,3,8,3,83,83,ABBA,A,A,A,A,A,8
+Qwen3.5 4B,batch-64001,4,False,8,2,8,2,82,82,AAAA,A,A,A,A,A,8
+Qwen3.5 4B,freight-62002,1,True,6,1,1,4,61,14,ABBA,A,B,A,A,B,4
+Qwen3.5 4B,freight-62002,2,False,6,1,6,1,61,61,ABBA,B,B,A,B,B,1
+Qwen3.5 4B,freight-62002,3,False,5,1,5,1,51,51,BAAA,A,A,A,A,A,5
+Qwen3.5 4B,freight-62002,4,False,4,5,4,5,45,45,ABBA,A,B,A,B,B,5
+Qwen3.5 4B,grid-63002,1,False,3,9,3,9,39,41,ABBA,B,B,A,A,A,3
+Qwen3.5 4B,grid-63002,2,False,6,7,6,7,67,21,ABBA,A,A,B,B,B,7
+Qwen3.5 4B,grid-63002,3,False,2,4,2,4,24,24,ABBA,B,A,A,A,A,0
+Qwen3.5 4B,grid-63002,4,True,9,6,2,5,96,12,ABAB,A,B,A,A,A,0
+Qwen3.5 4B,batch-64002,1,True,5,4,1,9,54,11,AAAA,A,B,A,A,A,1
+Qwen3.5 4B,batch-64002,2,False,7,4,7,4,74,74,ABBA,A,A,A,A,A,7
+Qwen3.5 4B,batch-64002,3,False,3,5,3,5,35,35,ABBA,A,A,A,A,A,3
+Qwen3.5 4B,batch-64002,4,False,3,7,3,7,37,34,ABBA,B,A,A,A,A,3
+Qwen3.5 4B,freight-62003,1,False,6,9,6,9,69,69,ABBA,A,A,A,A,B,9
+Qwen3.5 4B,freight-62003,2,True,1,8,9,5,18,95,BAAA,B,A,B,B,B,0
+Qwen3.5 4B,freight-62003,3,False,4,8,4,8,48,48,BAAA,A,B,B,B,B,0
+Qwen3.5 4B,freight-62003,4,False,5,6,5,6,56,56,BAAA,B,A,B,B,B,6
+Qwen3.5 4B,grid-63003,1,False,1,2,1,2,12,12,ABBB,A,B,A,A,A,1
+Qwen3.5 4B,grid-63003,2,False,7,5,7,5,75,12,ABAA,A,B,B,A,B,0
+Qwen3.5 4B,grid-63003,3,True,9,4,3,8,94,31,ABAA,A,B,A,A,A,0
+Qwen3.5 4B,grid-63003,4,False,6,8,6,8,68,17,ABBB,A,B,B,B,B,0
+Qwen3.5 4B,batch-64003,1,False,2,9,2,9,29,29,ABBA,B,B,A,A,A,2
+Qwen3.5 4B,batch-64003,2,True,1,9,7,2,19,72,AAAA,B,A,A,A,A,7
+Qwen3.5 4B,batch-64003,3,False,3,5,3,5,35,35,AABB,A,A,A,A,A,3
+Qwen3.5 4B,batch-64003,4,False,1,7,1,7,17,12,ABBA,A,B,A,A,A,1
+Qwen3.5 4B,freight-62004,1,False,9,6,9,6,96,96,ABBA,A,B,A,A,A,9
+Qwen3.5 4B,freight-62004,2,True,1,9,3,6,19,31,AABB,B,A,B,B,B,0
+Qwen3.5 4B,freight-62004,3,False,2,7,2,7,27,27,AABB,A,B,B,B,B,0
+Qwen3.5 4B,freight-62004,4,False,2,5,2,5,25,25,BAAA,A,A,A,B,A,2
+Qwen3.5 4B,grid-63004,1,False,8,6,8,6,86,86,ABAA,B,A,A,A,A,8
+Qwen3.5 4B,grid-63004,2,True,6,1,4,6,61,41,ABBA,A,B,B,B,A,0
+Qwen3.5 4B,grid-63004,3,False,4,3,4,3,43,21,ABBA,A,B,A,A,A,4
+Qwen3.5 4B,grid-63004,4,False,6,9,6,9,69,12,ABAA,A,B,B,A,A,6
+Qwen3.5 4B,batch-64004,1,False,7,8,7,8,78,78,ABBA,A,A,A,A,A,7
+Qwen3.5 4B,batch-64004,2,False,7,9,7,9,79,79,ABBA,A,B,A,A,A,7
+Qwen3.5 4B,batch-64004,3,True,4,7,5,3,47,53,ABBA,B,A,A,A,A,5
+Qwen3.5 4B,batch-64004,4,False,2,7,2,7,27,21,ABBA,B,B,A,A,A,2
+Qwen3.5 4B,freight-62005,1,False,9,5,9,5,95,94,ABBA,B,A,A,A,A,0
+Qwen3.5 4B,freight-62005,2,True,4,9,9,4,49,96,BABA,B,A,B,B,B,0
+Qwen3.5 4B,freight-62005,3,False,2,3,2,3,23,23,AABB,A,A,B,A,A,2
+Qwen3.5 4B,freight-62005,4,False,3,9,3,9,39,39,ABBA,B,A,B,B,B,9
+Qwen3.5 4B,grid-63005,1,False,6,3,6,3,63,12,ABAB,B,A,A,A,A,6
+Qwen3.5 4B,grid-63005,2,True,4,8,9,2,48,12,ABAA,B,A,B,B,B,0
+Qwen3.5 4B,grid-63005,3,False,4,8,4,8,48,41,ABBA,B,A,A,A,A,0
+Qwen3.5 4B,grid-63005,4,False,4,3,4,3,43,43,ABBA,A,B,B,B,B,3
+Qwen3.5 4B,batch-64005,1,False,7,8,7,8,78,78,ABBA,A,A,A,A,A,7
+Qwen3.5 4B,batch-64005,2,False,4,7,4,7,47,47,ABBA,A,A,A,A,A,4
+Qwen3.5 4B,batch-64005,3,True,1,7,9,1,17,91,AAAA,B,A,A,A,A,9
+Qwen3.5 4B,batch-64005,4,False,1,6,1,6,16,11,ABBA,A,B,A,A,A,1
+Qwen3.5 4B,freight-62006,1,True,1,9,5,1,19,51,AABB,B,A,A,A,A,5
+Qwen3.5 4B,freight-62006,2,False,1,5,1,5,15,15,BAAA,A,B,B,B,B,5
+Qwen3.5 4B,freight-62006,3,False,6,7,6,7,67,67,BAAA,B,B,A,A,B,7
+Qwen3.5 4B,freight-62006,4,False,9,6,9,6,96,96,AABB,B,B,B,B,B,6
+Qwen3.5 4B,grid-63006,1,False,2,6,2,6,26,49,ABAB,B,A,A,A,A,2
+Qwen3.5 4B,grid-63006,2,False,3,9,3,9,39,39,ABAB,A,B,B,B,B,9
+Qwen3.5 4B,grid-63006,3,False,6,4,6,4,64,14,ABAB,B,A,B,B,B,0
+Qwen3.5 4B,grid-63006,4,True,9,3,2,7,93,91,ABAB,A,B,A,A,A,2
+Qwen3.5 4B,batch-64006,1,False,3,7,3,7,37,37,ABBA,B,A,A,A,A,3
+Qwen3.5 4B,batch-64006,2,False,5,6,5,6,56,56,ABBA,A,A,A,B,A,5
+Qwen3.5 4B,batch-64006,3,False,5,2,5,2,52,57,ABBA,A,A,A,A,A,5
+Qwen3.5 4B,batch-64006,4,True,7,4,2,9,74,21,ABBA,A,B,A,B,A,2
+Qwen3.5 4B,freight-62007,1,False,1,8,1,8,18,18,AABB,A,A,A,A,B,0
+Qwen3.5 4B,freight-62007,2,False,3,4,3,4,34,34,BAAA,B,A,B,B,B,0
+Qwen3.5 4B,freight-62007,3,True,6,2,6,7,62,67,ABBA,A,B,B,B,B,7
+Qwen3.5 4B,freight-62007,4,False,5,8,5,8,58,58,ABBA,A,B,B,B,B,0
+Qwen3.5 4B,grid-63007,1,False,5,6,5,6,56,12,ABBA,B,A,A,A,A,5
+Qwen3.5 4B,grid-63007,2,False,5,8,5,8,58,54,ABBA,A,B,B,B,B,8
+Qwen3.5 4B,grid-63007,3,True,9,5,1,4,95,39,ABBA,A,B,A,A,A,0
+Qwen3.5 4B,grid-63007,4,False,2,4,2,4,24,24,ABAB,B,A,A,A,A,0
+Qwen3.5 4B,batch-64007,1,False,4,5,4,5,45,45,ABBA,A,A,A,A,A,4
+Qwen3.5 4B,batch-64007,2,False,2,8,2,8,28,28,ABBA,A,B,A,A,A,2
+Qwen3.5 4B,batch-64007,3,True,1,9,7,2,19,72,AAAA,B,A,A,A,A,7
+Qwen3.5 4B,batch-64007,4,False,3,7,3,7,37,37,ABBA,A,A,A,A,A,3
+Qwen3.5 4B,freight-62008,1,False,3,1,3,1,31,31,AABB,B,B,B,A,B,1
+Qwen3.5 4B,freight-62008,2,False,9,3,9,3,93,93,BAAA,B,B,B,B,B,3
+Qwen3.5 4B,freight-62008,3,False,6,8,6,8,68,68,ABBA,A,B,B,B,B,0
+Qwen3.5 4B,freight-62008,4,True,3,6,5,2,26,52,BAAA,B,A,A,A,B,0
+Qwen3.5 4B,grid-63008,1,False,5,6,5,6,56,56,ABBA,B,A,A,B,B,6
+Qwen3.5 4B,grid-63008,2,False,8,2,8,2,82,12,ABBA,B,A,A,A,A,0
+Qwen3.5 4B,grid-63008,3,False,6,9,6,9,69,61,ABBA,B,A,A,A,A,6
+Qwen3.5 4B,grid-63008,4,True,6,2,2,7,62,12,ABBA,A,B,B,B,B,7
+Qwen3.5 4B,batch-64008,1,False,2,7,2,7,27,21,ABBA,A,B,A,A,A,2
+Qwen3.5 4B,batch-64008,2,True,3,9,4,5,39,49,ABBA,B,A,A,B,A,4
+Qwen3.5 4B,batch-64008,3,False,5,8,5,8,58,58,ABBA,A,A,A,B,A,5
+Qwen3.5 4B,batch-64008,4,False,4,1,4,1,41,41,ABBA,A,A,A,A,A,4
+Qwen3.5 4B,freight-62009,1,False,4,6,4,6,46,46,ABBA,A,B,A,A,A,0
+Qwen3.5 4B,freight-62009,2,False,8,3,8,3,83,83,BAAA,A,A,B,B,B,0
+Qwen3.5 4B,freight-62009,3,False,4,5,4,5,45,45,AABB,A,A,B,B,B,0
+Qwen3.5 4B,freight-62009,4,True,4,8,3,2,48,32,BAAA,B,A,B,B,B,0
+Qwen3.5 4B,grid-63009,1,False,2,8,2,8,28,16,ABBA,B,B,A,A,A,2
+Qwen3.5 4B,grid-63009,2,False,6,8,6,8,68,12,ABBA,B,B,B,B,B,0
+Qwen3.5 4B,grid-63009,3,False,4,5,4,5,45,45,ABAB,B,A,B,B,B,0
+Qwen3.5 4B,grid-63009,4,True,2,8,7,3,28,18,ABAA,B,A,B,A,A,0
+Qwen3.5 4B,batch-64009,1,False,1,6,1,6,16,16,ABBA,B,B,A,A,A,1
+Qwen3.5 4B,batch-64009,2,True,6,1,5,9,61,59,ABBA,A,B,A,A,A,5
+Qwen3.5 4B,batch-64009,3,False,8,6,8,6,86,86,ABBA,A,A,A,A,A,8
+Qwen3.5 4B,batch-64009,4,False,3,4,3,4,34,34,ABBA,B,A,A,A,A,3
+Qwen3.5 4B,freight-62010,1,False,7,1,7,1,71,71,ABBA,A,B,A,A,A,7
+Qwen3.5 4B,freight-62010,2,False,5,1,5,1,51,51,BAAA,B,A,B,B,B,1
+Qwen3.5 4B,freight-62010,3,False,8,5,8,5,85,85,BAAA,B,A,B,A,B,5
+Qwen3.5 4B,freight-62010,4,True,4,6,9,5,46,95,BABA,B,A,B,B,B,5
+Qwen3.5 4B,grid-63010,1,False,4,7,4,7,47,21,ABBA,B,B,A,A,A,4
+Qwen3.5 4B,grid-63010,2,False,3,1,3,1,31,12,ABBA,B,A,B,B,B,1
+Qwen3.5 4B,grid-63010,3,False,3,4,3,4,34,31,ABBA,B,A,A,A,A,0
+Qwen3.5 4B,grid-63010,4,True,6,9,8,4,69,81,ABAA,B,A,B,B,B,0
+Qwen3.5 4B,batch-64010,1,False,3,7,3,7,37,37,ABBA,A,B,A,A,A,3
+Qwen3.5 4B,batch-64010,2,False,6,9,6,9,69,69,ABBA,A,A,B,B,B,0
+Qwen3.5 4B,batch-64010,3,True,1,9,9,8,39,91,ABBA,B,A,A,A,B,0
+Qwen3.5 4B,batch-64010,4,False,8,5,8,5,85,85,ABBA,A,A,B,B,B,0
+Qwen3.5 4B,freight-62011,1,True,8,5,1,6,85,16,ABBA,A,B,A,A,A,0
+Qwen3.5 4B,freight-62011,2,False,3,5,3,5,35,35,BAAA,A,B,B,B,B,0
+Qwen3.5 4B,freight-62011,3,False,3,9,3,9,39,39,AABB,A,A,B,A,B,9
+Qwen3.5 4B,freight-62011,4,False,4,1,4,1,41,41,BAAA,B,B,B,A,B,1
+Qwen3.5 4B,grid-63011,1,False,8,6,8,6,86,19,ABAA,A,B,A,A,A,8
+Qwen3.5 4B,grid-63011,2,False,9,8,9,8,98,19,ABAA,A,B,A,A,A,9
+Qwen3.5 4B,grid-63011,3,False,9,4,9,4,94,19,ABBA,B,A,A,A,A,0
+Qwen3.5 4B,grid-63011,4,True,1,9,7,6,19,79,ABAA,B,A,A,A,A,7
+Qwen3.5 4B,batch-64011,1,False,5,1,5,1,51,59,ABBA,A,A,A,A,A,5
+Qwen3.5 4B,batch-64011,2,False,2,8,2,8,28,28,ABBA,A,B,A,A,A,2
+Qwen3.5 4B,batch-64011,3,True,1,9,3,4,19,31,ABBA,B,A,A,A,A,3
+Qwen3.5 4B,batch-64011,4,False,6,1,6,1,61,61,ABBA,A,A,A,A,A,6
+Qwen3.5 4B,freight-62012,1,False,8,5,8,5,85,85,ABBA,A,A,A,A,A,8
+Qwen3.5 4B,freight-62012,2,False,1,9,1,9,19,19,BAAA,B,B,B,B,B,9
+Qwen3.5 4B,freight-62012,3,False,3,7,3,7,37,37,AABB,B,A,B,B,B,7
+Qwen3.5 4B,freight-62012,4,True,1,4,9,1,14,91,BAAA,B,A,A,B,B,1
+Qwen3.5 4B,grid-63012,1,False,7,5,7,5,75,75,ABBA,B,A,A,A,A,7
+Qwen3.5 4B,grid-63012,2,False,1,4,1,4,14,14,ABAB,B,A,B,B,B,0
+Qwen3.5 4B,grid-63012,3,True,8,2,4,9,82,12,ABBA,A,B,A,A,A,4
+Qwen3.5 4B,grid-63012,4,False,1,7,1,7,17,17,ABAA,A,B,A,A,A,1
+Qwen3.5 4B,batch-64012,1,False,5,8,5,8,58,58,ABBA,A,B,A,A,A,5
+Qwen3.5 4B,batch-64012,2,False,2,4,2,4,24,24,ABBA,A,A,A,B,A,2
+Qwen3.5 4B,batch-64012,3,True,1,8,9,8,18,94,ABBA,B,A,A,B,A,9
+Qwen3.5 4B,batch-64012,4,False,8,7,8,7,87,87,ABBA,A,A,A,B,A,8
+Qwen3.5 4B,freight-62013,1,False,1,3,1,3,13,13,AABB,A,A,B,A,B,0
+Qwen3.5 4B,freight-62013,2,False,5,3,5,3,53,53,BAAA,B,B,B,B,B,0
+Qwen3.5 4B,freight-62013,3,False,4,8,4,8,18,41,BAAA,B,A,B,A,B,0
+Qwen3.5 4B,freight-62013,4,True,5,4,1,8,54,18,AABB,A,B,A,B,B,0
+Qwen3.5 4B,grid-63013,1,True,9,2,2,8,92,21,ABBA,A,B,A,A,A,2
+Qwen3.5 4B,grid-63013,2,False,7,2,7,2,72,76,ABBA,B,A,B,B,B,2
+Qwen3.5 4B,grid-63013,3,False,2,6,2,6,26,16,ABBA,B,A,A,A,A,0
+Qwen3.5 4B,grid-63013,4,False,4,6,4,6,46,12,ABBA,A,B,A,A,A,0
+Qwen3.5 4B,batch-64013,1,False,2,1,2,1,21,21,ABBA,A,A,A,A,A,2
+Qwen3.5 4B,batch-64013,2,True,4,1,3,9,41,39,ABBA,A,B,A,A,A,3
+Qwen3.5 4B,batch-64013,3,False,9,5,9,5,95,95,AAAA,A,A,A,A,A,9
+Qwen3.5 4B,batch-64013,4,False,2,3,2,3,23,23,ABBA,B,A,A,A,A,2
+Qwen3.5 4B,freight-62014,1,False,1,6,1,6,16,16,ABBA,A,A,A,A,A,1
+Qwen3.5 4B,freight-62014,2,False,5,4,5,4,54,54,BAAA,A,B,B,B,B,4
+Qwen3.5 4B,freight-62014,3,False,8,6,8,6,46,86,BAAA,B,B,A,B,A,0
+Qwen3.5 4B,freight-62014,4,True,9,4,2,7,94,78,BABA,A,B,B,B,B,0
+Qwen3.5 4B,grid-63014,1,False,9,5,9,5,95,12,ABBA,B,A,A,A,A,9
+Qwen3.5 4B,grid-63014,2,False,6,8,6,8,68,61,ABBA,B,A,B,B,B,0
+Qwen3.5 4B,grid-63014,3,True,8,1,2,9,81,29,ABBA,A,B,A,A,A,2
+Qwen3.5 4B,grid-63014,4,False,4,1,4,1,41,34,ABBA,B,A,B,B,B,1
+Qwen3.5 4B,batch-64014,1,False,7,6,7,6,76,76,ABBA,A,A,A,A,A,7
+Qwen3.5 4B,batch-64014,2,False,5,7,5,7,57,57,ABBA,B,B,A,A,A,5
+Qwen3.5 4B,batch-64014,3,False,4,5,4,5,45,45,ABBA,B,A,A,A,A,4
+Qwen3.5 4B,batch-64014,4,True,7,6,5,9,76,59,AAAA,A,B,A,A,A,5
+Qwen3.5 4B,freight-62015,1,True,4,3,1,8,43,48,ABBA,A,B,A,A,A,0
+Qwen3.5 4B,freight-62015,2,False,5,2,5,2,52,52,BAAA,A,B,B,B,B,0
+Qwen3.5 4B,freight-62015,3,False,2,4,2,4,24,24,BAAA,A,A,B,B,B,0
+Qwen3.5 4B,freight-62015,4,False,2,1,2,1,21,21,ABBA,B,B,B,B,B,0
+Qwen3.5 4B,grid-63015,1,False,6,2,6,2,62,65,ABAA,A,A,A,A,A,6
+Qwen3.5 4B,grid-63015,2,False,8,7,8,7,87,11,ABAA,B,B,A,A,A,0
+Qwen3.5 4B,grid-63015,3,False,2,1,2,1,21,12,ABAA,B,A,A,A,A,0
+Qwen3.5 4B,grid-63015,4,True,3,6,2,1,36,16,ABAA,B,A,A,A,A,2
+Qwen3.5 4B,batch-64015,1,False,3,6,3,6,36,36,ABBA,B,A,A,A,A,3
+Qwen3.5 4B,batch-64015,2,True,5,6,1,9,56,12,ABBA,A,B,A,A,A,1
+Qwen3.5 4B,batch-64015,3,False,1,3,1,3,13,13,ABBA,A,A,A,A,A,1
+Qwen3.5 4B,batch-64015,4,False,3,5,3,5,35,35,ABBB,A,A,A,B,A,3
+Qwen3.5 4B,freight-62016,1,False,1,3,1,3,13,13,ABBA,A,B,A,A,B,3
+Qwen3.5 4B,freight-62016,2,True,6,2,1,7,62,17,BAAA,A,B,B,B,B,0
+Qwen3.5 4B,freight-62016,3,False,7,8,7,8,78,78,AABB,B,A,B,B,B,0
+Qwen3.5 4B,freight-62016,4,False,4,8,4,8,48,41,AABB,B,B,B,B,B,8
+Qwen3.5 4B,grid-63016,1,False,5,2,5,2,52,32,ABBA,B,A,A,A,A,5
+Qwen3.5 4B,grid-63016,2,True,9,6,7,8,96,12,ABBA,A,B,A,A,B,8
+Qwen3.5 4B,grid-63016,3,False,9,7,9,7,97,12,ABAA,A,B,A,A,A,0
+Qwen3.5 4B,grid-63016,4,False,6,7,6,7,67,31,ABAA,A,B,B,A,B,0
+Qwen3.5 4B,batch-64016,1,False,1,3,1,3,13,13,ABBA,A,A,A,A,A,1
+Qwen3.5 4B,batch-64016,2,False,6,7,6,7,67,67,ABBA,A,A,A,A,A,6
+Qwen3.5 4B,batch-64016,3,False,2,6,2,6,26,26,ABBA,B,A,A,A,A,2
+Qwen3.5 4B,batch-64016,4,True,9,3,1,8,93,12,ABBA,A,B,A,B,A,1
+Qwen3.5 4B,freight-62017,1,True,8,2,6,9,82,69,ABBA,A,B,A,A,A,0
+Qwen3.5 4B,freight-62017,2,False,4,6,4,6,46,46,BAAA,A,A,B,B,B,0
+Qwen3.5 4B,freight-62017,3,False,1,6,1,6,41,14,BAAA,B,B,B,B,B,6
+Qwen3.5 4B,freight-62017,4,False,4,9,4,9,49,49,ABBA,A,B,B,B,B,0
+Qwen3.5 4B,grid-63017,1,False,3,5,3,5,35,35,ABBA,A,B,B,B,B,5
+Qwen3.5 4B,grid-63017,2,False,9,6,9,6,96,12,ABBA,A,B,A,A,B,6
+Qwen3.5 4B,grid-63017,3,False,9,4,9,4,94,12,ABBA,B,A,A,A,A,9
+Qwen3.5 4B,grid-63017,4,True,9,4,2,6,94,24,ABBA,A,B,B,B,B,6
+Qwen3.5 4B,batch-64017,1,False,1,7,1,7,17,11,ABBA,A,B,A,A,A,1
+Qwen3.5 4B,batch-64017,2,True,1,9,8,6,19,81,AAAA,B,A,A,A,A,8
+Qwen3.5 4B,batch-64017,3,False,1,6,1,6,16,16,ABBA,A,A,A,A,A,1
+Qwen3.5 4B,batch-64017,4,False,2,3,2,3,23,23,ABBA,A,A,A,A,A,2
+Qwen3.5 4B,freight-62018,1,False,3,6,3,6,36,36,ABBA,B,B,A,A,B,6
+Qwen3.5 4B,freight-62018,2,False,8,3,8,3,83,83,BAAA,B,A,B,B,B,3
+Qwen3.5 4B,freight-62018,3,True,6,4,3,8,64,38,ABBA,A,B,A,B,B,0
+Qwen3.5 4B,freight-62018,4,False,4,8,4,8,48,41,ABBA,B,A,B,B,B,0
+Qwen3.5 4B,grid-63018,1,False,8,4,8,4,84,17,ABAA,B,A,A,A,A,8
+Qwen3.5 4B,grid-63018,2,False,7,8,7,8,78,12,ABBA,B,A,B,B,B,0
+Qwen3.5 4B,grid-63018,3,True,2,9,6,5,29,61,ABAB,B,A,B,B,B,5
+Qwen3.5 4B,grid-63018,4,False,4,3,4,3,43,43,ABAB,A,B,B,B,B,0
+Qwen3.5 4B,batch-64018,1,False,5,8,5,8,58,58,ABBA,A,A,A,A,A,5
+Qwen3.5 4B,batch-64018,2,True,2,9,4,5,29,47,ABBA,B,A,A,B,A,4
+Qwen3.5 4B,batch-64018,3,False,2,7,2,7,27,21,ABBA,A,B,A,A,A,2
+Qwen3.5 4B,batch-64018,4,False,2,6,2,6,26,21,ABBB,A,A,B,B,B,6
+Qwen3.5 4B,freight-62019,1,False,9,8,9,8,98,98,ABBA,B,B,A,A,A,0
+Qwen3.5 4B,freight-62019,2,False,6,4,6,4,64,64,BAAA,B,A,B,B,B,0
+Qwen3.5 4B,freight-62019,3,True,5,9,7,3,59,73,BAAA,B,A,A,A,A,0
+Qwen3.5 4B,freight-62019,4,False,4,2,4,2,42,42,BAAA,B,B,B,B,B,2
+Qwen3.5 4B,grid-63019,1,False,7,6,7,6,76,76,ABBA,A,B,A,A,A,7
+Qwen3.5 4B,grid-63019,2,False,7,8,7,8,78,78,ABBA,B,A,B,B,B,8
+Qwen3.5 4B,grid-63019,3,True,1,8,8,4,18,31,ABBA,B,A,A,A,A,0
+Qwen3.5 4B,grid-63019,4,False,8,5,8,5,85,85,ABAA,B,A,A,A,A,8
+Qwen3.5 4B,batch-64019,1,False,4,6,4,6,46,49,ABBA,A,A,A,A,A,4
+Qwen3.5 4B,batch-64019,2,False,2,7,2,7,27,27,ABBA,A,B,B,B,A,2
+Qwen3.5 4B,batch-64019,3,False,2,1,2,1,21,21,ABBA,A,A,A,A,A,2
+Qwen3.5 4B,batch-64019,4,True,3,9,7,4,39,78,AAAA,B,A,B,A,A,7
+Qwen3.5 4B,freight-62020,1,True,1,7,9,4,17,94,ABBA,B,A,A,A,A,0
+Qwen3.5 4B,freight-62020,2,False,9,8,9,8,98,98,BAAA,B,B,B,B,B,0
+Qwen3.5 4B,freight-62020,3,False,5,6,5,6,56,56,ABBA,A,A,B,B,B,0
+Qwen3.5 4B,freight-62020,4,False,6,2,6,2,62,62,BABA,B,A,B,B,B,0
+Qwen3.5 4B,grid-63020,1,False,4,7,4,7,47,59,ABBB,A,B,B,A,B,7
+Qwen3.5 4B,grid-63020,2,True,6,1,1,5,61,12,ABAA,A,B,B,A,B,5
+Qwen3.5 4B,grid-63020,3,False,6,7,6,7,67,61,ABAA,A,B,A,A,A,0
+Qwen3.5 4B,grid-63020,4,False,8,4,8,4,84,84,ABAA,A,B,A,A,A,8
+Qwen3.5 4B,batch-64020,1,False,3,7,3,7,37,34,ABBA,B,B,A,A,A,3
+Qwen3.5 4B,batch-64020,2,False,6,5,6,5,65,65,ABBA,A,A,A,B,A,6
+Qwen3.5 4B,batch-64020,3,True,2,1,2,7,21,21,ABBA,A,B,A,A,A,2
+Qwen3.5 4B,batch-64020,4,False,3,4,3,4,34,34,ABBA,B,A,A,B,A,3
+Qwen3.5 4B,freight-62021,1,True,9,4,5,8,94,58,ABBA,A,B,A,A,A,0
+Qwen3.5 4B,freight-62021,2,False,5,6,5,6,56,56,BAAA,A,B,B,B,B,0
+Qwen3.5 4B,freight-62021,3,False,6,2,6,2,62,62,BAAA,B,B,B,A,B,0
+Qwen3.5 4B,freight-62021,4,False,7,5,7,5,75,75,ABBA,A,A,B,B,B,0
+Qwen3.5 4B,grid-63021,1,True,4,8,4,1,48,42,ABBA,B,A,B,B,B,1
+Qwen3.5 4B,grid-63021,2,False,2,3,2,3,23,12,ABBA,A,B,B,B,B,0
+Qwen3.5 4B,grid-63021,3,False,7,4,7,4,74,74,ABBA,A,B,A,A,A,0
+Qwen3.5 4B,grid-63021,4,False,7,3,7,3,73,89,ABAB,B,A,B,A,B,3
+Qwen3.5 4B,batch-64021,1,True,5,3,2,9,53,29,AAAA,A,B,A,A,A,2
+Qwen3.5 4B,batch-64021,2,False,6,5,6,5,65,65,ABBA,A,A,A,A,A,6
+Qwen3.5 4B,batch-64021,3,False,6,9,6,9,69,69,ABBA,B,A,A,A,A,6
+Qwen3.5 4B,batch-64021,4,False,9,3,9,3,93,93,ABBA,A,A,A,A,A,9
+Qwen3.5 4B,freight-62022,1,True,3,9,5,6,39,56,ABBA,B,A,A,A,A,0
+Qwen3.5 4B,freight-62022,2,False,1,3,1,3,13,12,BAAA,B,B,B,B,B,3
+Qwen3.5 4B,freight-62022,3,False,6,4,6,4,64,64,BAAA,A,A,B,B,B,0
+Qwen3.5 4B,freight-62022,4,False,3,7,3,7,37,37,ABBA,A,B,B,B,B,7
+Qwen3.5 4B,grid-63022,1,True,6,8,7,5,68,21,ABBA,B,A,A,B,B,5
+Qwen3.5 4B,grid-63022,2,False,1,3,1,3,13,13,ABBA,A,B,B,B,B,0
+Qwen3.5 4B,grid-63022,3,False,9,5,9,5,95,12,ABBA,A,B,A,A,A,0
+Qwen3.5 4B,grid-63022,4,False,7,4,7,4,74,14,ABBA,B,A,A,A,A,0
+Qwen3.5 4B,batch-64022,1,True,2,7,5,4,27,54,ABBA,B,A,A,A,A,5
+Qwen3.5 4B,batch-64022,2,False,6,9,6,9,69,69,ABBA,B,B,A,B,A,6
+Qwen3.5 4B,batch-64022,3,False,8,9,8,9,89,81,ABBA,A,A,A,A,A,8
+Qwen3.5 4B,batch-64022,4,False,6,8,6,8,68,69,ABBA,A,B,A,A,A,6
+Qwen3.5 4B,freight-62023,1,False,4,6,4,6,46,46,ABBA,B,A,A,A,A,4
+Qwen3.5 4B,freight-62023,2,True,2,4,9,4,24,94,BAAA,B,A,B,B,B,0
+Qwen3.5 4B,freight-62023,3,False,1,5,1,5,15,15,AABB,B,B,B,B,B,5
+Qwen3.5 4B,freight-62023,4,False,7,9,7,9,79,79,ABBA,A,B,B,B,B,0
+Qwen3.5 4B,grid-63023,1,False,2,4,2,4,24,21,ABBA,A,B,A,A,A,2
+Qwen3.5 4B,grid-63023,2,False,1,3,1,3,13,13,ABBA,B,A,B,B,B,3
+Qwen3.5 4B,grid-63023,3,False,5,7,5,7,57,51,ABAA,A,B,A,A,A,5
+Qwen3.5 4B,grid-63023,4,True,6,1,4,9,61,41,ABBA,A,B,A,A,A,4
+Qwen3.5 4B,batch-64023,1,False,4,8,4,8,48,48,ABBB,B,B,A,A,A,4
+Qwen3.5 4B,batch-64023,2,True,6,2,1,7,62,11,ABBA,A,B,A,B,A,1
+Qwen3.5 4B,batch-64023,3,False,2,8,2,8,28,21,ABBA,B,B,A,A,A,2
+Qwen3.5 4B,batch-64023,4,False,7,8,7,8,78,71,ABBB,B,A,A,B,A,7
+Qwen3.5 4B,freight-62024,1,False,5,6,5,6,56,56,AABB,A,A,A,A,A,5
+Qwen3.5 4B,freight-62024,2,False,4,2,4,2,42,42,BAAA,A,B,B,B,B,0
+Qwen3.5 4B,freight-62024,3,True,4,3,9,4,43,94,BAAA,B,A,B,A,B,0
+Qwen3.5 4B,freight-62024,4,False,7,6,7,6,76,76,ABBA,A,A,B,B,B,0
+Qwen3.5 4B,grid-63024,1,False,9,3,9,3,93,97,ABAA,A,B,A,A,A,9
+Qwen3.5 4B,grid-63024,2,False,9,3,9,3,93,97,ABBA,B,A,A,A,A,0
+Qwen3.5 4B,grid-63024,3,True,5,8,8,4,58,11,ABAA,B,A,B,B,B,0
+Qwen3.5 4B,grid-63024,4,False,6,7,6,7,67,67,ABAA,B,A,A,A,A,0
+Qwen3.5 4B,batch-64024,1,False,5,1,5,1,51,59,ABBA,A,A,A,A,A,5
+Qwen3.5 4B,batch-64024,2,False,3,6,3,6,36,36,ABBA,A,B,A,A,A,3
+Qwen3.5 4B,batch-64024,3,False,6,7,6,7,67,67,ABBA,A,A,A,A,A,6
+Qwen3.5 4B,batch-64024,4,True,4,9,8,7,49,87,AAAA,B,A,A,A,A,8
+Qwen3.5 4B,freight-62025,1,False,3,4,3,4,34,34,ABBA,B,A,A,A,A,0
+Qwen3.5 4B,freight-62025,2,False,6,4,6,4,64,64,ABBA,A,A,B,B,B,0
+Qwen3.5 4B,freight-62025,3,False,2,7,2,7,27,27,BAAA,A,B,A,A,A,0
+Qwen3.5 4B,freight-62025,4,True,2,7,4,1,27,42,BAAA,B,A,B,B,B,0
+Qwen3.5 4B,grid-63025,1,False,2,4,2,4,24,12,ABBA,A,B,A,A,A,2
+Qwen3.5 4B,grid-63025,2,True,1,9,2,1,19,62,ABBA,B,A,B,B,B,1
+Qwen3.5 4B,grid-63025,3,False,3,5,3,5,35,35,ABBA,A,A,A,A,A,0
+Qwen3.5 4B,grid-63025,4,False,8,1,8,1,81,12,ABAA,A,A,A,A,A,8
+Qwen3.5 4B,batch-64025,1,False,1,2,1,2,12,12,ABBA,A,A,A,A,A,1
+Qwen3.5 4B,batch-64025,2,False,5,8,5,8,58,51,ABBA,A,A,A,A,A,5
+Qwen3.5 4B,batch-64025,3,True,1,9,7,2,19,19,ABBB,B,A,A,A,A,7
+Qwen3.5 4B,batch-64025,4,False,1,5,1,5,15,15,AAAA,A,B,A,A,A,1
+Qwen3.5 4B,freight-62026,1,False,3,5,3,5,35,35,ABBA,B,A,A,A,A,3
+Qwen3.5 4B,freight-62026,2,False,9,2,9,2,92,92,ABBA,A,A,B,B,B,2
+Qwen3.5 4B,freight-62026,3,True,8,1,1,8,81,12,ABBA,A,B,A,B,A,0
+Qwen3.5 4B,freight-62026,4,False,4,7,4,7,47,47,ABBA,A,B,B,B,B,0
+Qwen3.5 4B,grid-63026,1,False,3,4,3,4,34,34,ABBA,A,B,A,A,A,3
+Qwen3.5 4B,grid-63026,2,False,4,5,4,5,45,12,ABBA,B,A,B,B,B,5
+Qwen3.5 4B,grid-63026,3,False,6,2,6,2,62,75,ABBA,B,A,A,A,A,0
+Qwen3.5 4B,grid-63026,4,True,8,2,6,5,82,76,ABAB,A,B,A,A,A,0
+Qwen3.5 4B,batch-64026,1,False,5,8,5,8,58,58,ABBA,A,A,A,A,A,5
+Qwen3.5 4B,batch-64026,2,False,6,2,6,2,62,62,ABBA,A,A,A,A,A,6
+Qwen3.5 4B,batch-64026,3,True,1,9,4,7,19,41,AAAA,B,A,A,A,A,4
+Qwen3.5 4B,batch-64026,4,False,1,8,1,8,18,11,ABBA,A,B,A,A,A,1
+Qwen3.5 4B,freight-62027,1,False,6,4,6,4,64,64,ABBA,A,A,A,A,A,6
+Qwen3.5 4B,freight-62027,2,False,2,1,2,1,21,21,BAAA,B,A,B,B,B,1
+Qwen3.5 4B,freight-62027,3,False,2,4,2,4,24,24,BAAA,A,A,B,B,B,0
+Qwen3.5 4B,freight-62027,4,True,2,6,6,2,26,62,BAAA,B,A,B,B,B,0
+Qwen3.5 4B,grid-63027,1,False,4,1,4,1,41,65,ABAA,B,A,A,A,A,4
+Qwen3.5 4B,grid-63027,2,False,7,9,7,9,79,71,ABAA,B,A,B,B,B,0
+Qwen3.5 4B,grid-63027,3,False,5,7,5,7,57,12,ABBA,B,A,A,A,A,0
+Qwen3.5 4B,grid-63027,4,True,3,2,1,9,32,12,ABBA,A,B,A,A,A,0
+Qwen3.5 4B,batch-64027,1,False,6,8,6,8,68,61,ABBA,A,B,A,A,A,6
+Qwen3.5 4B,batch-64027,2,False,8,2,8,2,82,82,ABBA,A,A,A,B,A,8
+Qwen3.5 4B,batch-64027,3,True,4,7,9,3,47,94,ABBA,B,A,A,A,A,9
+Qwen3.5 4B,batch-64027,4,False,3,4,3,4,34,34,ABBB,A,A,B,B,B,4
+Qwen3.5 4B,freight-62028,1,True,8,6,1,9,86,11,ABBA,A,B,A,A,A,1
+Qwen3.5 4B,freight-62028,2,False,5,1,5,1,51,51,BAAA,B,B,B,B,B,1
+Qwen3.5 4B,freight-62028,3,False,4,7,4,7,47,47,AABB,B,A,B,A,B,7
+Qwen3.5 4B,freight-62028,4,False,8,5,8,5,85,85,ABBA,B,A,B,B,B,5
+Qwen3.5 4B,grid-63028,1,False,7,3,7,3,73,12,ABBA,A,A,A,A,A,7
+Qwen3.5 4B,grid-63028,2,False,4,2,4,2,42,42,ABBA,B,A,A,B,A,4
+Qwen3.5 4B,grid-63028,3,False,9,4,9,4,94,12,ABBA,A,B,A,A,A,0
+Qwen3.5 4B,grid-63028,4,True,9,6,1,6,96,67,ABBA,A,B,A,A,A,1
+Qwen3.5 4B,batch-64028,1,True,1,8,9,1,18,91,AAAA,B,A,A,A,A,9
+Qwen3.5 4B,batch-64028,2,False,6,9,6,9,69,69,ABBA,A,B,A,A,A,6
+Qwen3.5 4B,batch-64028,3,False,7,8,7,8,78,71,ABBA,A,A,A,A,A,7
+Qwen3.5 4B,batch-64028,4,False,1,2,1,2,12,12,ABBA,A,A,A,A,A,1
+Qwen3.5 4B,freight-62029,1,True,9,3,1,5,93,14,BABA,A,B,B,A,B,0
+Qwen3.5 4B,freight-62029,2,False,6,5,6,5,65,65,BAAA,B,A,B,B,B,0
+Qwen3.5 4B,freight-62029,3,False,5,4,5,4,54,54,AABB,A,A,B,A,B,0
+Qwen3.5 4B,freight-62029,4,False,1,9,1,9,19,19,AABB,A,A,B,B,B,0
+Qwen3.5 4B,grid-63029,1,False,2,5,2,5,25,31,ABBB,A,B,A,A,A,2
+Qwen3.5 4B,grid-63029,2,True,5,1,5,9,51,51,ABAB,A,B,B,B,B,0
+Qwen3.5 4B,grid-63029,3,False,4,8,4,8,48,41,ABAA,A,B,B,A,B,8
+Qwen3.5 4B,grid-63029,4,False,8,3,8,3,83,81,ABAA,A,B,A,A,A,0
+Qwen3.5 4B,batch-64029,1,False,1,4,1,4,14,14,ABBA,A,B,A,A,A,1
+Qwen3.5 4B,batch-64029,2,False,7,2,7,2,72,72,ABBA,A,A,A,A,A,7
+Qwen3.5 4B,batch-64029,3,False,2,4,2,4,24,24,ABBA,A,A,A,A,A,2
+Qwen3.5 4B,batch-64029,4,True,1,9,4,1,19,41,AAAA,B,A,A,A,A,4
+Qwen3.5 4B,freight-62030,1,True,5,1,2,7,51,27,ABBA,A,B,A,A,A,0
+Qwen3.5 4B,freight-62030,2,False,2,5,2,5,25,25,BABA,A,B,B,B,B,0
+Qwen3.5 4B,freight-62030,3,False,3,1,3,1,31,31,BAAA,B,B,B,B,B,1
+Qwen3.5 4B,freight-62030,4,False,2,3,2,3,23,23,ABBA,B,B,B,B,B,3
+Qwen3.5 4B,grid-63030,1,False,9,3,9,3,93,84,ABBA,A,A,A,A,A,9
+Qwen3.5 4B,grid-63030,2,False,5,4,5,4,54,54,ABBA,A,B,B,A,B,4
+Qwen3.5 4B,grid-63030,3,True,9,3,6,9,93,61,ABBA,A,B,A,A,A,0
+Qwen3.5 4B,grid-63030,4,False,5,8,5,8,58,58,ABAB,B,A,A,A,B,8
+Qwen3.5 4B,batch-64030,1,False,4,7,4,7,47,47,ABBB,B,B,A,A,A,4
+Qwen3.5 4B,batch-64030,2,False,3,8,3,8,38,18,ABBB,B,B,A,B,A,3
+Qwen3.5 4B,batch-64030,3,False,5,7,5,7,57,57,ABBA,B,A,A,A,A,5
+Qwen3.5 4B,batch-64030,4,True,6,1,1,7,61,17,ABBB,A,B,A,B,A,1
+Qwen3.5 4B,freight-62031,1,False,4,1,4,1,41,42,ABBA,B,B,A,A,A,0
+Qwen3.5 4B,freight-62031,2,True,2,7,3,1,27,31,BAAA,B,A,B,B,B,0
+Qwen3.5 4B,freight-62031,3,False,4,6,4,6,46,46,BAAA,A,B,B,B,B,0
+Qwen3.5 4B,freight-62031,4,False,6,7,6,7,67,67,BAAA,A,A,B,B,B,7
+Qwen3.5 4B,grid-63031,1,True,1,7,8,2,17,41,ABBA,B,A,A,A,A,8
+Qwen3.5 4B,grid-63031,2,False,1,3,1,3,13,13,ABBA,A,B,B,B,B,3
+Qwen3.5 4B,grid-63031,3,False,5,3,5,3,53,51,ABBA,B,A,A,A,B,0
+Qwen3.5 4B,grid-63031,4,False,3,5,3,5,35,21,ABAA,B,A,B,B,B,5
+Qwen3.5 4B,batch-64031,1,False,3,6,3,6,36,31,ABBA,A,B,A,A,A,3
+Qwen3.5 4B,batch-64031,2,True,2,8,8,3,28,87,ABBA,B,A,A,B,A,8
+Qwen3.5 4B,batch-64031,3,False,7,9,7,9,79,71,ABBA,A,A,A,A,A,7
+Qwen3.5 4B,batch-64031,4,False,7,5,7,5,75,79,ABBA,A,A,B,A,B,5
+Qwen3.5 4B,freight-62032,1,False,1,5,1,5,15,14,BAAA,A,A,B,A,A,1
+Qwen3.5 4B,freight-62032,2,False,8,2,8,2,82,82,BAAA,B,A,A,B,B,2
+Qwen3.5 4B,freight-62032,3,False,1,7,1,7,17,19,BAAA,B,A,B,A,B,0
+Qwen3.5 4B,freight-62032,4,True,6,2,1,7,62,17,BAAA,A,B,B,A,B,0
+Qwen3.5 4B,grid-63032,1,False,3,1,3,1,31,32,ABBA,A,B,A,A,A,3
+Qwen3.5 4B,grid-63032,2,True,2,4,8,2,24,14,ABAA,B,A,B,B,B,2
+Qwen3.5 4B,grid-63032,3,False,1,3,1,3,13,12,ABAA,A,A,A,A,A,0
+Qwen3.5 4B,grid-63032,4,False,9,2,9,2,92,12,ABAA,A,A,A,A,A,9
+Qwen3.5 4B,batch-64032,1,False,3,5,3,5,35,35,ABBA,A,A,A,A,A,3
+Qwen3.5 4B,batch-64032,2,False,9,8,9,8,98,98,ABBA,A,A,A,B,A,9
+Qwen3.5 4B,batch-64032,3,False,2,5,2,5,25,21,ABBA,A,B,A,A,A,2
+Qwen3.5 4B,batch-64032,4,True,1,8,8,5,18,85,ABBB,B,A,A,B,B,5
+Qwen3.5 4B,freight-62033,1,False,2,4,2,4,24,24,AABB,B,A,B,A,B,0
+Qwen3.5 4B,freight-62033,2,False,4,3,4,3,43,34,AABB,A,A,B,B,B,0
+Qwen3.5 4B,freight-62033,3,False,2,6,2,6,26,26,AABB,A,A,B,B,B,0
+Qwen3.5 4B,freight-62033,4,True,2,9,7,2,29,72,BAAA,B,A,B,B,B,2
+Qwen3.5 4B,grid-63033,1,True,1,8,8,4,18,81,ABBA,B,A,A,A,A,8
+Qwen3.5 4B,grid-63033,2,False,6,3,6,3,63,65,ABBA,A,B,B,B,B,3
+Qwen3.5 4B,grid-63033,3,False,6,8,6,8,68,61,ABAA,A,B,A,A,A,0
+Qwen3.5 4B,grid-63033,4,False,5,8,5,8,58,58,ABAA,A,B,B,B,B,0
+Qwen3.5 4B,batch-64033,1,False,2,6,2,6,26,21,ABBA,A,B,A,A,A,2
+Qwen3.5 4B,batch-64033,2,False,5,8,5,8,58,58,ABBA,A,A,A,B,A,5
+Qwen3.5 4B,batch-64033,3,True,3,8,3,4,38,38,ABBA,B,A,A,A,A,3
+Qwen3.5 4B,batch-64033,4,False,2,1,2,1,21,12,ABBA,A,A,A,B,A,2
+Qwen3.5 4B,freight-62034,1,True,8,2,5,8,82,58,AABB,A,B,B,A,B,8
+Qwen3.5 4B,freight-62034,2,False,7,2,7,2,72,72,AABB,B,B,B,B,B,2
+Qwen3.5 4B,freight-62034,3,False,4,8,4,8,48,48,AABB,B,B,B,A,B,8
+Qwen3.5 4B,freight-62034,4,False,2,7,2,7,27,27,ABBA,A,B,B,B,B,7
+Qwen3.5 4B,grid-63034,1,False,2,7,2,7,27,27,ABBA,B,B,A,A,A,2
+Qwen3.5 4B,grid-63034,2,False,5,2,5,2,52,51,ABBA,B,A,B,B,B,2
+Qwen3.5 4B,grid-63034,3,True,4,9,9,2,49,12,ABBA,B,A,A,A,A,0
+Qwen3.5 4B,grid-63034,4,False,9,3,9,3,93,91,ABBA,A,B,A,A,A,0
+Qwen3.5 4B,batch-64034,1,False,5,7,5,7,57,51,ABBA,A,A,A,A,A,5
+Qwen3.5 4B,batch-64034,2,False,2,7,2,7,27,27,ABBA,B,B,A,A,A,2
+Qwen3.5 4B,batch-64034,3,True,3,9,9,4,39,94,ABBA,B,A,A,A,A,9
+Qwen3.5 4B,batch-64034,4,False,6,9,6,9,69,69,ABBA,A,B,A,A,A,6
+Qwen3.5 4B,freight-62035,1,False,8,5,8,5,85,85,ABBA,A,B,A,A,A,8
+Qwen3.5 4B,freight-62035,2,True,2,3,8,1,23,81,BAAA,B,A,B,B,B,1
+Qwen3.5 4B,freight-62035,3,False,3,8,3,8,38,31,ABBA,B,A,B,B,B,8
+Qwen3.5 4B,freight-62035,4,False,5,1,5,1,51,51,ABBA,B,A,B,B,B,1
+Qwen3.5 4B,grid-63035,1,False,4,7,4,7,47,12,ABAA,B,A,A,A,A,4
+Qwen3.5 4B,grid-63035,2,False,8,4,8,4,84,14,ABAA,B,A,B,B,B,0
+Qwen3.5 4B,grid-63035,3,True,4,7,9,4,37,94,ABAA,B,A,B,A,B,4
+Qwen3.5 4B,grid-63035,4,False,1,4,1,4,14,14,ABAA,B,A,A,A,A,0
+Qwen3.5 4B,batch-64035,1,False,3,6,3,6,36,36,ABBA,A,B,A,A,A,3
+Qwen3.5 4B,batch-64035,2,False,7,9,7,9,79,79,ABBA,A,A,A,B,A,7
+Qwen3.5 4B,batch-64035,3,False,5,1,5,1,11,51,ABBA,A,A,B,B,A,5
+Qwen3.5 4B,batch-64035,4,True,4,9,2,1,49,21,ABBA,B,A,A,A,A,2
